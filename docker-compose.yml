@@ -47,7 +47,7 @@ services:
       - rustfs_data:/data
 
   rustfs-create-bucket:
-    image: docker.io/amazon/aws-cli:2.40.3@sha256:33a16c53ea442e918b58df67301ad76a8fb57082c39f7e78753b898c3f3e87c2
+    image: docker.io/amazon/aws-cli:2.42.7@sha256:ada60c30ec4b9883051944b5bdc75a4cf3f7efd848b5e106a70bb4bdef373aa0
     depends_on:
       - rustfs
     restart: 'no'
