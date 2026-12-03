@@ -58,7 +58,7 @@ jobs:
     permissions:
       contents: read
       packages: read
-    uses: moritzbrantner/reusable-workflows/.github/workflows/coding-tooling-validation.yml@3b01b02c90cd295e6a395a15255ae540848bc714
+    uses: moritzbrantner/reusable-workflows/.github/workflows/coding-tooling-validation.yml@7f33df9a7a4e15d018b1d2834ada0c65cf659d07
     with:
       tier: fast
       strict: true
