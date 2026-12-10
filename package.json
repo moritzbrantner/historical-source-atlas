@@ -67,7 +67,7 @@
     "@mdx-js/mdx": "^3.1.1",
     "@moritzbrantner/app-pack": "workspace:*",
     "@moritzbrantner/app-pack-react": "workspace:*",
-    "@moritzbrantner/maps": "^0.1.4",
+    "@moritzbrantner/maps": "git+https://github.com/moritzbrantner/maps.git#de39696953559f46a2baf5fdd04736b75beca381",
     "@moritzbrantner/ui": "github:moritzbrantner/ui#a5a7be0c043a3bfd97d070d6c25682ddff4f6b49",
     "@next/mdx": "^16.2.6",
     "@react-email/components": "1.0.12",
@@ -130,6 +130,7 @@
     "vitest": "4.1.12"
   },
   "trustedDependencies": [
+    "@moritzbrantner/maps",
     "@moritzbrantner/ui"
   ]
 }
