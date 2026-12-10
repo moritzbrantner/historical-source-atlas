@@ -21,7 +21,7 @@ services:
       start_period: 10s
 
   mailpit:
-    image: axllent/mailpit:latest
+    image: axllent/mailpit:latest@sha256:1c0beb8db617aa61841cfcbb166529a6c246f606059038e3b0bf08d609fbfb3d
     container_name: historical-source-atlas-mailpit
     environment:
       MP_SMTP_AUTH_ACCEPT_ANY: 'true'
@@ -32,7 +32,7 @@ services:
 
   rustfs:
     # S3-compatible object storage (MinIO drop-in). Pinned by tag and digest.
-    image: docker.io/rustfs/rustfs:1.0.1@sha256:1803faef57627e2d9c2e7d89d655d712ddded5389040054987163043fecb6a3c
+    image: docker.io/rustfs/rustfs:1.0.7@sha256:69bd3c4d8d79b74723bfd68c9fbd9085155d4d4b44a5a136d87502f3075cc68c
     container_name: historical-source-atlas-rustfs
     restart: unless-stopped
     environment:
@@ -47,7 +47,7 @@ services:
       - rustfs_data:/data
 
   rustfs-create-bucket:
-    image: docker.io/amazon/aws-cli:2.37.12@sha256:ce44b800602264c12298bbf3399055a4cefdb9ed4a098abe564afe26e7071bce
+    image: docker.io/amazon/aws-cli:2.43.6@sha256:79f6b42c51f4a3666db5f387a68c997e68910d2f1224183381cf6f39e947bbb9
     depends_on:
       - rustfs
     restart: 'no'

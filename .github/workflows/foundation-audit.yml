@@ -1,16 +1,7 @@
 name: Foundation Fleet Audit
 
 on:
-  pull_request:
-    paths:
-      - .github/workflows/foundation-audit.yml
-      - .repository-environment.toml
-      - scripts/codex-environment.sh
-      - .coding-tooling.json
-      - conventions.json
-      - conventions.lock.json
-      - .conventions/**
-      - renovate.json
+  workflow_call:
   push:
     branches: [main]
     paths:
@@ -33,7 +24,7 @@ jobs:
   foundation:
     permissions:
       contents: read
-    uses: moritzbrantner/reusable-workflows/.github/workflows/coding-tooling-validation.yml@a11ca7f3feaca0936803308cf4b150b4150cb99c
+    uses: moritzbrantner/reusable-workflows/.github/workflows/coding-tooling-validation.yml@09bfba7d12616a02c02069e0ca2ff5eca0e7f918
     with:
       operation: foundation
       install_mode: none
