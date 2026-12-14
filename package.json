@@ -68,7 +68,7 @@
     "@moritzbrantner/app-pack": "workspace:*",
     "@moritzbrantner/app-pack-react": "workspace:*",
     "@moritzbrantner/maps": "^0.1.4",
-    "@moritzbrantner/ui": "github:moritzbrantner/ui#a5a7be0c043a3bfd97d070d6c25682ddff4f6b49",
+    "@moritzbrantner/ui": "github:moritzbrantner/ui#0966b687a9b7594d3de1fbf13358374df66f1082",
     "@next/mdx": "^16.2.6",
     "@react-email/components": "1.0.12",
     "@react-email/render": "2.3.2",
