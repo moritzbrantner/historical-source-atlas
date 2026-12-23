@@ -79,6 +79,32 @@ describe('sourceFiltering', () => {
     ).toEqual(sources.map((source) => source.id));
   });
 
+  it('relates sources with non-Latin labels only to the sources they name', () => {
+    const greekSources = [
+      sourceFixture({
+        id: 'iliad',
+        kind: 'manuscript',
+        label: 'Ἰλιάς',
+        references: [{ label: 'Κύπρια', note: '', relation: 'continues' }],
+      }),
+      sourceFixture({ id: 'cypria', kind: 'text', label: 'Κύπρια' }),
+      sourceFixture({ id: 'unrelated', kind: 'text', label: 'Alpha Tablet' }),
+    ];
+    const sourceKinds = createSourceKindFilters();
+    sourceKinds.text = {
+      all: false,
+      referenced: { depth: 1, enabled: true },
+      referencing: { depth: 1, enabled: false },
+    };
+
+    expect(
+      filterSources(
+        greekSources,
+        createFilters({ selectedSourceId: 'iliad', sourceKinds }),
+      ).map(ids),
+    ).toEqual(['iliad', 'cypria']);
+  });
+
   it('matches query text across source and relationship fields case-insensitively', () => {
     expect(
       filterSources(sources, createFilters({ query: ' alpha ' })).map(ids),

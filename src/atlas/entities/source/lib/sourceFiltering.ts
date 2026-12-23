@@ -34,10 +34,8 @@ export function filterSources(
   filters: SourceFilters,
 ) {
   const normalizedQuery = filters.query.trim().toLowerCase();
-  const relationGraph = createSourceRelationGraph(sources);
   const reachableSourceIds = getReachableSourceIdsByKind(
     sources,
-    relationGraph,
     filters.sourceKinds,
     filters.selectedSourceId,
   );
@@ -73,12 +71,13 @@ export function sortSourcesByTimeline(
 
 function getReachableSourceIdsByKind(
   sources: HistoricalSource[],
-  relationGraph: SourceRelationGraph,
   filters: SourceKindFilters,
   selectedSourceId: string | null,
 ) {
   const sourceIds = new Set<string>();
   const reachableByFilter = new Map<string, Set<string>>();
+  // Only relationship filters need the graph; the default filters do not.
+  let relationGraph: SourceRelationGraph | null = null;
 
   sources.forEach((source) => {
     const filter = filters[source.properties.kind];
@@ -91,6 +90,8 @@ function getReachableSourceIdsByKind(
     if (!selectedSourceId) {
       return;
     }
+
+    relationGraph ??= createSourceRelationGraph(sources);
 
     if (
       sourceMatchesRelationshipFilter(
@@ -150,18 +151,37 @@ function createSourceRelationGraph(
     outgoing: new Map(sources.map((source) => [source.id, new Set<string>()])),
   };
 
-  sources.forEach((source) => {
-    sources.forEach((candidate) => {
+  const normalizedSources = sources.map((source) => ({
+    id: source.id,
+    label: normalizeRelationshipValue(source.label),
+    referencedIn: source.properties.referencedIn.map((relationship) =>
+      normalizeRelationshipValue(relationship.label),
+    ),
+    references: source.properties.references.map((relationship) =>
+      normalizeRelationshipValue(relationship.label),
+    ),
+  }));
+
+  normalizedSources.forEach((source) => {
+    normalizedSources.forEach((candidate) => {
       if (source.id === candidate.id) {
         return;
       }
 
-      if (sourceReferencesCandidate(source, candidate)) {
+      if (
+        source.references.some((label) =>
+          relationshipLabelsMatch(label, candidate.label),
+        )
+      ) {
         graph.outgoing.get(source.id)?.add(candidate.id);
         graph.incoming.get(candidate.id)?.add(source.id);
       }
 
-      if (candidateReferencesSourceThroughReferencedIn(source, candidate)) {
+      if (
+        source.referencedIn.some((label) =>
+          relationshipLabelsMatch(label, candidate.label),
+        )
+      ) {
         graph.outgoing.get(candidate.id)?.add(source.id);
         graph.incoming.get(source.id)?.add(candidate.id);
       }
@@ -171,33 +191,16 @@ function createSourceRelationGraph(
   return graph;
 }
 
-function sourceReferencesCandidate(
-  source: HistoricalSource,
-  candidate: HistoricalSource,
+function relationshipLabelsMatch(
+  normalizedRelationship: string,
+  normalizedSourceLabel: string,
 ) {
-  return source.properties.references.some((relationship) =>
-    relationshipTargetsSource(relationship.label, candidate),
-  );
-}
-
-function candidateReferencesSourceThroughReferencedIn(
-  source: HistoricalSource,
-  candidate: HistoricalSource,
-) {
-  return source.properties.referencedIn.some((relationship) =>
-    relationshipTargetsSource(relationship.label, candidate),
-  );
-}
-
-function relationshipTargetsSource(
-  relationshipLabel: string,
-  source: HistoricalSource,
-) {
-  const normalizedRelationship = normalizeRelationshipValue(relationshipLabel);
-  const normalizedSourceLabel = normalizeRelationshipValue(source.label);
+  // Every string includes the empty one, so an empty label must match nothing.
+  if (!normalizedRelationship || !normalizedSourceLabel) {
+    return false;
+  }
 
   return (
-    normalizedRelationship === normalizedSourceLabel ||
     normalizedRelationship.includes(normalizedSourceLabel) ||
     normalizedSourceLabel.includes(normalizedRelationship)
   );
@@ -249,7 +252,8 @@ function normalizeRelationshipValue(value: string) {
   return value
     .trim()
     .toLowerCase()
-    .replace(/[^a-z0-9]+/g, ' ')
+    .normalize('NFC')
+    .replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }
