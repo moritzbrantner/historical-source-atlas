@@ -88,10 +88,8 @@ There is no root `release` or `publish` script. Package publishing is documented
 - `packages/*/dist/`, root `dist/`, `.next/`, `out/`, `.generated/`, `.artifacts/`, `coverage/`, `test-results/`, `playwright-report/`, `storybook-static/`, and `public/local-profile-images/`.
 - Environment files such as `.env` and `.env.local`; update examples instead when documenting required variables.
 
-## Search And Orientation
+## Where To Start
 
-- Prefer `rg --files` to list files and `rg "<term>"` to search source.
-- Use focused file reads after search results identify likely owners.
 - Useful starting points: `package.json`, `README.md`, `ARCHITECTURE.md`, `CONTEXT.md`, `DECISIONS.md`, `docs/agents/domain.md`, `app.manifest.ts`, and `.coding-tooling.json`.
 - For atlas modelling, start in `src/atlas/domain/` and follow call sites outward. Do not start from route categories and work inward to infer ontology.
 
