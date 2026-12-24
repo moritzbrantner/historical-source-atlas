@@ -5,7 +5,11 @@
 @import '@moritzbrantner/maps/styles.css';
 @import '@moritzbrantner/ui/styles.css';
 @import '@moritzbrantner/ui/atlas/styles.css';
-@import '@moritzbrantner/ui/component-sources.css';
+
+/* Generates the utilities used by the shared ui components. This replaces
+   '@moritzbrantner/ui/component-sources.css': Storybook's Vite pipeline inlines
+   that import and then resolves its relative paths against this folder. */
+@source '../node_modules/@moritzbrantner/ui/src/**/*.{ts,tsx}';
 
 :root {
   --background: #ffffff;
