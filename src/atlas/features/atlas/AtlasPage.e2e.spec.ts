@@ -67,13 +67,29 @@ test('search filters source list and can be cleared', async ({ page }) => {
   ).toBeVisible();
 });
 
+test('a search without matches offers a way back to all sources', async ({
+  page,
+}) => {
+  await page.goto('/');
+
+  await page.getByPlaceholder('Qumran, papyri, Iran...').fill('zzzz');
+  await expect(
+    page.getByText('No source matches your search, filters, and dates.'),
+  ).toBeVisible();
+
+  await page.getByRole('button', { name: 'Show all sources' }).click();
+  await expect(
+    page.getByText('4 visible sources', { exact: true }),
+  ).toBeVisible();
+});
+
 test('timeline mode can change and reset to full range', async ({ page }) => {
   await page.goto('/');
 
-  await page.getByLabel('Use').selectOption('source');
+  await page.getByLabel('Filter by').selectOption('source');
 
   await expect(page.getByText(/Source date timeline/)).toBeVisible();
-  await expect(page.getByText(/Sources dated by/)).toBeVisible();
+  await expect(page.getByText(/^Dated /)).toBeVisible();
   await page.getByRole('button', { name: 'Full range' }).click();
   await expect(
     page.getByText('4 visible sources', { exact: true }),
@@ -82,6 +98,7 @@ test('timeline mode can change and reset to full range', async ({ page }) => {
 
 test('source kind filters update the visible source list', async ({ page }) => {
   await page.goto('/');
+  await page.getByRole('button', { name: 'Show filters' }).click();
 
   const sourceTypeScope = page
     .locator('fieldset')
@@ -103,6 +120,7 @@ test('source kind filters update the visible source list', async ({ page }) => {
 
 test('reference direction filters update map link legend', async ({ page }) => {
   await page.goto('/');
+  await page.getByRole('button', { name: 'Show filters' }).click();
 
   const mapLinks = page.locator('fieldset').filter({ hasText: 'Map links' });
   await expect(
@@ -130,7 +148,9 @@ test('reference direction filters update map link legend', async ({ page }) => {
   ).toBeVisible();
 });
 
-test('filter controls can be minimized and restored', async ({ page }) => {
+test('filter controls start hidden and can be shown and hidden', async ({
+  page,
+}) => {
   await page.goto('/');
 
   const sourceTypeScope = page
@@ -138,19 +158,20 @@ test('filter controls can be minimized and restored', async ({ page }) => {
     .filter({ hasText: 'Source type scope' });
   const mapLinks = page.locator('fieldset').filter({ hasText: 'Map links' });
 
-  await expect(sourceTypeScope).toBeVisible();
-  await expect(mapLinks).toBeVisible();
-
-  await page.getByRole('button', { name: 'Minimize filters' }).click();
-
   await expect(page.getByPlaceholder('Qumran, papyri, Iran...')).toBeVisible();
   await expect(sourceTypeScope).toHaveCount(0);
   await expect(mapLinks).toHaveCount(0);
 
-  await page.getByRole('button', { name: 'Expand filters' }).click();
+  await page.getByRole('button', { name: 'Show filters' }).click();
 
   await expect(sourceTypeScope).toBeVisible();
   await expect(mapLinks).toBeVisible();
+
+  await page.getByRole('button', { name: 'Hide filters' }).click();
+
+  await expect(page.getByPlaceholder('Qumran, papyri, Iran...')).toBeVisible();
+  await expect(sourceTypeScope).toHaveCount(0);
+  await expect(mapLinks).toHaveCount(0);
 });
 
 test('source list selection updates details and source-page navigation', async ({
@@ -187,6 +208,7 @@ test('atlas has no serious or critical accessibility violations', async ({
 
   await expectNoA11yViolations(page);
 
+  await page.getByRole('button', { name: 'Show filters' }).click();
   await expect(
     page.locator('fieldset').filter({ hasText: 'Source type scope' }),
   ).toBeVisible();

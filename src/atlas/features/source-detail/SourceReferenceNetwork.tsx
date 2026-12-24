@@ -4,8 +4,8 @@ import {
   SurfaceHeader,
   SurfaceTitle,
 } from '@moritzbrantner/ui/shell';
-import Link from 'next/link';
 
+import { AtlasLink } from '../../app/AtlasLink';
 import { getEntityPath } from '../../app/entityRouting';
 import type { EntityType } from '../../domain/dataModel';
 import { sourceKindColors } from '../../entities/source/model/sourceConstants';
@@ -77,7 +77,7 @@ function ReferenceColumn({
               {item.relation}
             </span>
             {item.targetEntitySlug && item.targetEntityType ? (
-              <Link
+              <AtlasLink
                 className="text-sm font-bold text-slate-900 no-underline hover:text-teal-700"
                 href={getEntityPath({
                   agentKind: item.targetEntityAgentKind,
@@ -86,7 +86,7 @@ function ReferenceColumn({
                 })}
               >
                 {item.label}
-              </Link>
+              </AtlasLink>
             ) : (
               <strong className="text-sm text-slate-900">{item.label}</strong>
             )}

@@ -1,6 +1,5 @@
 'use client';
 
-import Link from 'next/link';
 import { Badge, Button, LoadingState } from '@moritzbrantner/ui';
 import {
   PageContent,
@@ -13,6 +12,7 @@ import {
   SurfaceTitle,
 } from '@moritzbrantner/ui/shell';
 
+import { AtlasLink } from '../../app/AtlasLink';
 import { getEntityPath } from '../../app/entityRouting';
 import type { EntityType } from '../../domain/dataModel';
 import { getEntityDisplayCategory } from '../../domain/atlasTaxonomy';
@@ -71,13 +71,6 @@ export function EntityPage({
     );
   }
 
-  const canonicalPath = getEntityPath({
-    agentKind:
-      detail.typed?.type === 'agent' ? detail.typed.agentKind : undefined,
-    slug: detail.entity.slug,
-    type: detail.entity.type,
-  });
-
   return (
     <PageShell className="min-h-screen" maxWidth="wide">
       <nav
@@ -87,12 +80,6 @@ export function EntityPage({
         <Button type="button" variant="secondary" onClick={onBackToAtlas}>
           Back to atlas
         </Button>
-        <Link
-          className="truncate text-sm font-semibold text-slate-500 no-underline"
-          href={canonicalPath}
-        >
-          {canonicalPath}
-        </Link>
       </nav>
 
       <PageHeader className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(300px,420px)]">
@@ -406,13 +393,13 @@ function MentionContext({ mention }: { mention: EntityMentionContext }) {
   return (
     <div className="flex flex-wrap gap-2 text-xs font-semibold uppercase text-slate-500">
       {contextItems.map((item) => (
-        <Link
+        <AtlasLink
           className="rounded-full bg-slate-100 px-2 py-1 text-slate-600 no-underline hover:bg-teal-50 hover:text-teal-700"
           href={item.href}
           key={`${item.prefix}-${item.href}`}
         >
           {item.prefix}: {item.label}
-        </Link>
+        </AtlasLink>
       ))}
     </div>
   );
@@ -566,12 +553,12 @@ function AliasesPanel({ detail }: { detail: AtlasEntityDetail }) {
 
 function EntitySummaryLink({ entity }: { entity: EntitySummary }) {
   return (
-    <Link
+    <AtlasLink
       className="text-sm font-semibold text-slate-900 no-underline hover:text-teal-700"
       href={summaryPath(entity)}
     >
       {entity.preferredLabel}
-    </Link>
+    </AtlasLink>
   );
 }
 

@@ -47,7 +47,7 @@ export function AtlasFilters({
   sourceKindFilters: SourceKindFilters;
 }) {
   const filterActionsId = useId();
-  const [filtersMinimized, setFiltersMinimized] = useState(false);
+  const [filtersMinimized, setFiltersMinimized] = useState(true);
   const [collapsedSourceKinds, setCollapsedSourceKinds] = useState<
     ReadonlySet<SourceKind>
   >(() => new Set());
@@ -57,167 +57,169 @@ export function AtlasFilters({
     referenceDirectionFilters.length === referenceDirectionOptions.length;
 
   return (
-    <FilterBar
-      className="w-full lg:w-auto"
-      searchPlaceholder="Qumran, papyri, Iran..."
-      searchValue={query}
-      onSearchChange={onQueryChange}
-      filters={[
-        {
-          id: 'sourceKinds',
-          label: 'Source type scope',
-          value: getSourceKindFilterLabel(sourceKindFilters),
-        },
-        {
-          id: 'referenceDirections',
-          label: 'Map links',
-          value: getReferenceDirectionFilterLabel(referenceDirectionFilters),
-        },
-      ]}
-      onClearFilter={(filterId) => {
-        if (filterId === 'sourceKinds') {
-          onSourceKindFiltersChange(createDefaultSourceKindFilters());
-        }
+    <div className="grid w-full gap-4 text-xs font-semibold text-slate-600">
+      <FilterBar
+        className="w-full"
+        searchPlaceholder="Qumran, papyri, Iran..."
+        searchValue={query}
+        onSearchChange={onQueryChange}
+        filters={[
+          ...(allSourceKinds.some((kind) =>
+            isCustomizedSourceKindFilter(sourceKindFilters[kind]),
+          )
+            ? [
+                {
+                  id: 'sourceKinds',
+                  label: 'Source type scope',
+                  value: getSourceKindFilterLabel(sourceKindFilters),
+                },
+              ]
+            : []),
+          ...(allReferenceDirectionsSelected
+            ? []
+            : [
+                {
+                  id: 'referenceDirections',
+                  label: 'Map links',
+                  value: getReferenceDirectionFilterLabel(
+                    referenceDirectionFilters,
+                  ),
+                },
+              ]),
+        ]}
+        onClearFilter={(filterId) => {
+          if (filterId === 'sourceKinds') {
+            onSourceKindFiltersChange(createDefaultSourceKindFilters());
+          }
 
-        if (filterId === 'referenceDirections') {
+          if (filterId === 'referenceDirections') {
+            onReferenceDirectionFiltersChange(
+              referenceDirectionOptions.map((option) => option.direction),
+            );
+          }
+        }}
+        onClearAll={() => {
+          onQueryChange('');
+          onSourceKindFiltersChange(createDefaultSourceKindFilters());
           onReferenceDirectionFiltersChange(
             referenceDirectionOptions.map((option) => option.direction),
           );
+        }}
+        actions={
+          <button
+            aria-controls={filterActionsId}
+            aria-expanded={!filtersMinimized}
+            className="min-h-10 rounded-md border border-slate-200 bg-white px-3 text-xs font-bold text-slate-700 shadow-sm shadow-slate-900/5"
+            type="button"
+            onClick={() => {
+              setFiltersMinimized((current) => !current);
+            }}
+          >
+            {filtersMinimized ? 'Show filters' : 'Hide filters'}
+          </button>
         }
-      }}
-      onClearAll={() => {
-        onQueryChange('');
-        onSourceKindFiltersChange(createDefaultSourceKindFilters());
-        onReferenceDirectionFiltersChange(
-          referenceDirectionOptions.map((option) => option.direction),
-        );
-      }}
-      actions={
-        <div className="grid min-w-full gap-3 text-xs font-semibold text-slate-600">
-          <div className="flex justify-end">
-            <button
-              aria-controls={filterActionsId}
-              aria-expanded={!filtersMinimized}
-              className="rounded-md border border-slate-200 bg-white px-2 py-1 text-[11px] font-bold text-slate-700 shadow-sm shadow-slate-900/5"
-              type="button"
-              onClick={() => {
-                setFiltersMinimized((current) => !current);
-              }}
-            >
-              {filtersMinimized ? 'Expand filters' : 'Minimize filters'}
-            </button>
-          </div>
+      >
+        <span className="sr-only">{resultCount} visible sources</span>
+      </FilterBar>
 
-          {filtersMinimized ? null : (
-            <div
-              className="grid gap-4 xl:grid-cols-[minmax(0,1fr)_220px]"
-              id={filterActionsId}
-            >
-              <fieldset className="grid gap-2">
-                <legend>Source type scope</legend>
-                <div className="flex items-center justify-between gap-3">
-                  <span className="text-[11px] font-bold uppercase text-slate-500">
-                    Per source type
-                  </span>
-                  <button
-                    className="rounded-md border border-slate-200 bg-white px-2 py-1 text-[11px] font-bold text-slate-700 shadow-sm shadow-slate-900/5"
-                    type="button"
-                    onClick={() => {
-                      onSourceKindFiltersChange(
-                        createDefaultSourceKindFilters(),
-                      );
-                    }}
-                  >
-                    Reset
-                  </button>
-                </div>
-                <div className="grid gap-2 md:grid-cols-2 2xl:grid-cols-3">
-                  {allSourceKinds.map((kind) => (
-                    <SourceKindScopeControl
-                      collapsed={collapsedSourceKinds.has(kind)}
-                      color={sourceKindColors[kind]}
-                      collapsedReferenceFilters={collapsedRelationshipFilters}
-                      filter={sourceKindFilters[kind]}
-                      kind={kind}
-                      key={kind}
-                      label={sourceKindLabels[kind]}
-                      onCollapsedChange={() => {
-                        setCollapsedSourceKinds((current) =>
-                          toggleSetValue(current, kind),
-                        );
-                      }}
-                      onFilterChange={(filter) => {
-                        onSourceKindFiltersChange(
-                          updateSourceKindFilter(
-                            sourceKindFilters,
-                            kind,
-                            filter,
-                          ),
-                        );
-                      }}
-                      onReferenceFilterCollapsedChange={(referenceKind) => {
-                        setCollapsedRelationshipFilters((current) =>
-                          toggleSetValue(
-                            current,
-                            getReferenceFilterCollapseKey(kind, referenceKind),
-                          ),
-                        );
-                      }}
-                    />
-                  ))}
-                </div>
-              </fieldset>
-
-              <fieldset className="grid gap-2">
-                <legend>Map links</legend>
-                <div className="flex flex-wrap gap-2">
-                  <FilterCheckbox
-                    checked={
-                      allReferenceDirectionsSelected
-                        ? true
-                        : referenceDirectionFilters.length > 0
-                          ? 'indeterminate'
-                          : false
-                    }
-                    label="All"
-                    onCheckedChange={(checked) => {
-                      onReferenceDirectionFiltersChange(
-                        checked
-                          ? referenceDirectionOptions.map(
-                              (option) => option.direction,
-                            )
-                          : [],
-                      );
-                    }}
-                  />
-                  {referenceDirectionOptions.map((option) => (
-                    <FilterCheckbox
-                      checked={referenceDirectionFilters.includes(
-                        option.direction,
-                      )}
-                      color={option.color}
-                      key={option.direction}
-                      label={option.label}
-                      onCheckedChange={(checked) => {
-                        onReferenceDirectionFiltersChange(
-                          getNextReferenceDirectionFilters(
-                            referenceDirectionFilters,
-                            option.direction,
-                            checked,
-                          ),
-                        );
-                      }}
-                    />
-                  ))}
-                </div>
-              </fieldset>
+      {filtersMinimized ? null : (
+        <div
+          className="grid gap-4 xl:grid-cols-[minmax(0,1fr)_220px]"
+          id={filterActionsId}
+        >
+          <fieldset className="grid gap-2">
+            <legend>Source type scope</legend>
+            <div className="flex items-center justify-between gap-3">
+              <span className="text-[11px] font-bold uppercase text-slate-500">
+                Per source type
+              </span>
+              <button
+                className="rounded-md border border-slate-200 bg-white px-2 py-1 text-[11px] font-bold text-slate-700 shadow-sm shadow-slate-900/5"
+                type="button"
+                onClick={() => {
+                  onSourceKindFiltersChange(createDefaultSourceKindFilters());
+                }}
+              >
+                Reset
+              </button>
             </div>
-          )}
+            <div className="grid gap-2 md:grid-cols-2 2xl:grid-cols-3">
+              {allSourceKinds.map((kind) => (
+                <SourceKindScopeControl
+                  collapsed={collapsedSourceKinds.has(kind)}
+                  color={sourceKindColors[kind]}
+                  collapsedReferenceFilters={collapsedRelationshipFilters}
+                  filter={sourceKindFilters[kind]}
+                  kind={kind}
+                  key={kind}
+                  label={sourceKindLabels[kind]}
+                  onCollapsedChange={() => {
+                    setCollapsedSourceKinds((current) =>
+                      toggleSetValue(current, kind),
+                    );
+                  }}
+                  onFilterChange={(filter) => {
+                    onSourceKindFiltersChange(
+                      updateSourceKindFilter(sourceKindFilters, kind, filter),
+                    );
+                  }}
+                  onReferenceFilterCollapsedChange={(referenceKind) => {
+                    setCollapsedRelationshipFilters((current) =>
+                      toggleSetValue(
+                        current,
+                        getReferenceFilterCollapseKey(kind, referenceKind),
+                      ),
+                    );
+                  }}
+                />
+              ))}
+            </div>
+          </fieldset>
+
+          <fieldset className="grid content-start gap-2">
+            <legend>Map links</legend>
+            <div className="flex flex-wrap gap-2">
+              <FilterCheckbox
+                checked={
+                  allReferenceDirectionsSelected
+                    ? true
+                    : referenceDirectionFilters.length > 0
+                      ? 'indeterminate'
+                      : false
+                }
+                label="All"
+                onCheckedChange={(checked) => {
+                  onReferenceDirectionFiltersChange(
+                    checked
+                      ? referenceDirectionOptions.map(
+                          (option) => option.direction,
+                        )
+                      : [],
+                  );
+                }}
+              />
+              {referenceDirectionOptions.map((option) => (
+                <FilterCheckbox
+                  checked={referenceDirectionFilters.includes(option.direction)}
+                  color={option.color}
+                  key={option.direction}
+                  label={option.label}
+                  onCheckedChange={(checked) => {
+                    onReferenceDirectionFiltersChange(
+                      getNextReferenceDirectionFilters(
+                        referenceDirectionFilters,
+                        option.direction,
+                        checked,
+                      ),
+                    );
+                  }}
+                />
+              ))}
+            </div>
+          </fieldset>
         </div>
-      }
-    >
-      <span className="sr-only">{resultCount} visible sources</span>
-    </FilterBar>
+      )}
+    </div>
   );
 }
 
@@ -342,7 +344,7 @@ function SourceKindScopeControl({
               getReferenceFilterCollapseKey(kind, 'referenced'),
             )}
             filter={filter.referenced}
-            label="Selected references"
+            label="Cited by the selected source"
             onCollapsedChange={() => {
               onReferenceFilterCollapsedChange('referenced');
             }}
@@ -359,7 +361,7 @@ function SourceKindScopeControl({
               getReferenceFilterCollapseKey(kind, 'referencing'),
             )}
             filter={filter.referencing}
-            label="References selected"
+            label="Citing the selected source"
             onCollapsedChange={() => {
               onReferenceFilterCollapsedChange('referencing');
             }}
@@ -393,7 +395,7 @@ function RelationshipDepthControl({
   const checkboxId = useId();
   const depthId = useId();
   const bodyId = useId();
-  const summary = filter.enabled ? `depth ${filter.depth}` : 'off';
+  const summary = filter.enabled ? 'on' : 'off';
 
   return (
     <div className="grid gap-2 rounded-md border border-slate-200 px-2 py-2">
@@ -410,7 +412,7 @@ function RelationshipDepthControl({
             }}
           />
           <label
-            className="min-w-0 cursor-pointer truncate text-xs font-semibold text-slate-800"
+            className="min-w-0 cursor-pointer text-xs font-semibold text-slate-800"
             htmlFor={checkboxId}
           >
             {label}
@@ -436,7 +438,7 @@ function RelationshipDepthControl({
           htmlFor={depthId}
           id={bodyId}
         >
-          Depth
+          Links away
           <input
             className="min-h-8 rounded-md border border-slate-300 bg-white px-2 text-xs font-semibold text-slate-900 disabled:bg-slate-100 disabled:text-slate-400"
             disabled={!filter.enabled}
@@ -549,11 +551,15 @@ function getSourceKindFilterScopeLabels(filter: SourceKindFilter) {
   }
 
   if (filter.referenced.enabled) {
-    scopes.push(`references depth ${filter.referenced.depth}`);
+    scopes.push(
+      `cited by the selected source (up to ${filter.referenced.depth} links away)`,
+    );
   }
 
   if (filter.referencing.enabled) {
-    scopes.push(`referrers depth ${filter.referencing.depth}`);
+    scopes.push(
+      `citing the selected source (up to ${filter.referencing.depth} links away)`,
+    );
   }
 
   return scopes;

@@ -15,7 +15,6 @@ import {
   SurfaceTitle,
 } from '@moritzbrantner/ui/shell';
 
-import { getSourcePath } from '../../app/routing';
 import {
   useAtlasSourcesQuery,
   useSourceQuery,
@@ -23,7 +22,6 @@ import {
 import type { SourceRepository } from '../../entities/source/api/sourceRepository';
 import { sourceKindLabels } from '../../entities/source/model/sourceConstants';
 import type { HistoricalSource } from '../../entities/source/model/sourceTypes';
-import { MetricStats } from '../../shared/ui/MetricStats';
 import { EmptyState } from '../../shared/ui/EmptyState';
 import { EvidenceReviewPanel } from '../evidence-review/EvidenceReviewPanel';
 import { RelatedSources } from './RelatedSources';
@@ -77,12 +75,6 @@ export function SourcePage({
         <Button type="button" variant="secondary" onClick={onBackToAtlas}>
           Back to atlas
         </Button>
-        <a
-          className="truncate text-sm font-semibold text-slate-500 no-underline"
-          href={getSourcePath(source.id)}
-        >
-          {getSourcePath(source.id)}
-        </a>
       </nav>
 
       <PageHeader className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(300px,470px)]">
@@ -117,19 +109,6 @@ export function SourcePage({
                 <p className="leading-7 text-slate-600">
                   {source.properties.discoveryContext}
                 </p>
-                <MetricStats
-                  stats={[
-                    { label: 'atlas weight', value: source.metrics.importance },
-                    {
-                      label: 'referenced by',
-                      value: source.properties.referencedIn.length,
-                    },
-                    {
-                      label: 'references',
-                      value: source.properties.references.length,
-                    },
-                  ]}
-                />
               </SurfaceContent>
             </Surface>
 
@@ -178,13 +157,13 @@ function SourceToolLinks({
           <SourceToolLink
             icon={<Network aria-hidden="true" size={18} />}
             label="Reference Network"
-            metric={`${source.properties.referencedIn.length} incoming · ${source.properties.references.length} outgoing`}
+            metric={`Cited by ${source.properties.referencedIn.length}, cites ${source.properties.references.length}`}
             onOpen={onOpenReferenceNetwork}
           />
           <SourceToolLink
             icon={<GitCompareArrows aria-hidden="true" size={18} />}
             label="Compare Sources"
-            metric={`${sourceKindLabels[source.properties.kind]} · ${source.properties.region}`}
+            metric="Put this source side by side with another one"
             onOpen={onOpenComparison}
           />
         </div>
