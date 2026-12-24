@@ -27,8 +27,8 @@ const excludedPaths = [
   'app/[locale]/(public)/verify-email',
   'app/[locale]/atlas/collections',
 ];
+// The locale home page only forwards to /atlas, so it is not scanned.
 const scannedRoutePaths = [
-  '',
   '/atlas',
   '/atlas/about',
   '/atlas/sources/dead-sea-scrolls',

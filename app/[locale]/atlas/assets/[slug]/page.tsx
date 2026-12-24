@@ -2,6 +2,8 @@ import { EntityRoute } from '@/src/atlas/app/EntityRoute';
 import { generateStaticEntityParams } from '@/src/atlas/app/staticEntityParams';
 import { resolveLocale } from '@/src/server/page-guards';
 
+export { generateEntityMetadata as generateMetadata } from '@/src/atlas/app/atlasMetadata';
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {

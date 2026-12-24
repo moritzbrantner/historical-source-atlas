@@ -1,7 +1,16 @@
 import { routing } from '@/i18n/routing';
+import { createSourceMetadata } from '@/src/atlas/app/atlasMetadata';
 import { SourceRoute } from '@/src/atlas/app/SourceRoute';
 import { historicalSources } from '@/src/atlas/entities/source/api/staticSourceData';
 import { resolveLocale } from '@/src/server/page-guards';
+
+export function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  return createSourceMetadata(params);
+}
 
 export function generateStaticParams() {
   return routing.locales.flatMap((locale) =>
