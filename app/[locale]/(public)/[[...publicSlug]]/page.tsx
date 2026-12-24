@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound, redirect } from 'next/navigation';
 
+import { StaticRedirectPage } from '@/components/static-redirect-page';
 import { routing } from '@/i18n/routing';
 import { I18nProvider } from '@/src/i18n';
 import { getMessages } from '@/src/i18n/messages';
@@ -10,6 +11,7 @@ import {
   generatePublicRouteParams,
   resolveEnabledPublicRoute,
 } from '@/src/app-config/public-route-resolver';
+import { isGithubPagesBuild } from '@/src/runtime/build-target';
 import { resolveLocale } from '@/src/server/page-guards';
 
 export function generateStaticParams() {
@@ -52,6 +54,11 @@ export default async function PublicPageResolver({
 
   if (!resolvedRoute) {
     notFound();
+  }
+
+  // On GitHub Pages the atlas is the home page of every language.
+  if (isGithubPagesBuild && resolvedRoute.page.id === 'home') {
+    return <StaticRedirectPage href="./atlas/" />;
   }
 
   const pageMessages = getMessages(locale, [resolvedRoute.page.namespace]);
