@@ -1,36 +1,31 @@
 import type { MetadataRoute } from 'next';
 
-import { routing } from '@/i18n/routing';
-import { listBlogPosts, listChangelogEntries } from '@/src/content/index';
+import { routing, withLocalePath } from '@/i18n/routing';
+import { getEntityPath } from '@/src/atlas/app/entityRouting';
+import { getSourcePath } from '@/src/atlas/app/routing';
+import { staticAtlasEntityDetails } from '@/src/atlas/entities/entity/api/staticEntityData';
+import { historicalSources } from '@/src/atlas/entities/source/api/staticSourceData';
 import { getPublicSiteConfig } from '@/src/site-config/service';
 
 export const dynamic = 'force-static';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const siteConfig = await getPublicSiteConfig();
-  const staticRoutes = ['', '/about', '/blog', '/changelog'];
-  const entries = await Promise.all(
-    routing.locales.map(async (locale) => {
-      const [blogPosts, changelogEntries] = await Promise.all([
-        listBlogPosts(locale),
-        listChangelogEntries(locale),
-      ]);
+  const { siteUrl } = await getPublicSiteConfig();
+  const paths = [
+    '/atlas',
+    '/atlas/about',
+    ...historicalSources.map((source) => getSourcePath(source.id)),
+    ...staticAtlasEntityDetails.map((detail) =>
+      getEntityPath({
+        agentKind:
+          detail.typed?.type === 'agent' ? detail.typed.agentKind : undefined,
+        slug: detail.entity.slug,
+        type: detail.entity.type,
+      }),
+    ),
+  ];
 
-      return [
-        ...staticRoutes.map((pathname) => ({
-          url: `${siteConfig.siteUrl}/${locale}${pathname}`,
-        })),
-        ...blogPosts.map((entry) => ({
-          url: `${siteConfig.siteUrl}${entry.href}`,
-          lastModified: entry.updatedAt ?? entry.publishedAt,
-        })),
-        ...changelogEntries.map((entry) => ({
-          url: `${siteConfig.siteUrl}${entry.href}`,
-          lastModified: entry.updatedAt ?? entry.publishedAt,
-        })),
-      ];
-    }),
+  return routing.locales.flatMap((locale) =>
+    paths.map((path) => ({ url: `${siteUrl}${withLocalePath(path, locale)}` })),
   );
-
-  return entries.flat();
 }

@@ -112,12 +112,12 @@ const SITE_CONFIG_TAG = 'site-config';
 const ACTIVE_ANNOUNCEMENTS_TAG = 'site-announcements';
 
 const siteConfigDefaults: Record<SiteSettingKey, string> = {
-  'site.name': 'Next Template',
+  'site.name': 'Historical Source Atlas',
   'site.url': getEnv().site.url,
-  'seo.defaultTitle': 'Next Template',
-  'seo.titleSuffix': ' | Next Template',
+  'seo.defaultTitle': 'Historical Source Atlas',
+  'seo.titleSuffix': ' | Historical Source Atlas',
   'seo.defaultDescription':
-    'Next.js application with auth, admin examples, and Drizzle/Postgres persistence.',
+    'See on a map where manuscripts, papyri, inscriptions, and ancient objects were found, when they were made, and what cites them.',
   'seo.defaultOgImage': '',
   'contact.supportEmail': 'support@example.com',
   'account.manualVerificationRequired': 'false',

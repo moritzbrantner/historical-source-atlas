@@ -4,27 +4,22 @@ import { AppHydrationMarker } from '@/components/app-hydration-marker';
 import { AppServiceWorker } from '@/components/app-service-worker';
 import { DocumentBootstrap } from '@/components/document-bootstrap';
 import { AppSettingsProvider } from '@/src/settings/provider';
+import { isGithubPagesBuild } from '@/src/runtime/build-target';
 import { loadDocumentContext } from '@/src/runtime/document-context';
+import { createPageMetadata } from '@/src/site-config/page-metadata';
 import { getPublicSiteConfig } from '@/src/site-config/service';
 
 import './globals.css';
 
 export async function generateMetadata(): Promise<Metadata> {
-  const siteConfig = await getPublicSiteConfig();
+  const { seo, siteUrl } = await getPublicSiteConfig();
 
   return {
-    metadataBase: new URL(siteConfig.siteUrl),
+    ...(await createPageMetadata({ title: seo.defaultTitle })),
+    metadataBase: new URL(siteUrl),
     title: {
-      default: siteConfig.seo.defaultTitle,
-      template: `%s${siteConfig.seo.titleSuffix}`,
-    },
-    description: siteConfig.seo.defaultDescription,
-    openGraph: {
-      title: siteConfig.seo.defaultTitle,
-      description: siteConfig.seo.defaultDescription,
-      images: siteConfig.seo.defaultOgImage
-        ? [siteConfig.seo.defaultOgImage]
-        : undefined,
+      default: seo.defaultTitle,
+      template: `%s${seo.titleSuffix}`,
     },
   };
 }
@@ -53,7 +48,8 @@ export default async function RootLayout({
       <body className="antialiased">
         <DocumentBootstrap />
         <AppHydrationMarker />
-        <AppServiceWorker />
+        {/* It only caches the profile blog editor, which Pages does not have. */}
+        {isGithubPagesBuild ? null : <AppServiceWorker />}
         <AppSettingsProvider initialSettings={documentContext.settings}>
           {children}
         </AppSettingsProvider>
