@@ -129,21 +129,6 @@ export function useAtlasViewModel(sources: HistoricalSource[]) {
     [referenceDirectionFilters, selectedSource],
   );
 
-  const sourceStats = useMemo(() => {
-    const regions = new Set(
-      visibleSources.map((source) => source.properties.region),
-    );
-    const manuscripts = visibleSources.filter(
-      (source) => source.properties.kind === 'manuscript',
-    ).length;
-
-    return {
-      manuscripts,
-      regions: regions.size,
-      total: visibleSources.length,
-    };
-  }, [visibleSources]);
-
   useEffect(() => {
     if (selectedSource || sortedVisibleSources.length === 0) {
       return;
@@ -177,6 +162,11 @@ export function useAtlasViewModel(sources: HistoricalSource[]) {
     entityOverlayLayers,
     query,
     referenceDirectionFilters,
+    resetFilters: () => {
+      setQuery('');
+      setSourceKindFilters(createDefaultSourceKindFilters());
+      setTimelineRanges({});
+    },
     selectedSource,
     selectedSourceId,
     selectedSourceReferenceFlows,
@@ -208,7 +198,6 @@ export function useAtlasViewModel(sources: HistoricalSource[]) {
     },
     sortedVisibleSources,
     sourceKindFilters,
-    sourceStats,
     timelineRange: activeTimelineRange,
     timelineRanges: resolvedTimelineRanges,
     timelineMode,
@@ -247,17 +236,25 @@ function getTimelineModes(
   return {
     discovery: {
       label: 'Discovery time',
-      maxYear: Math.max(...discoveryYears, 0),
-      minYear: Math.min(...discoveryYears, 0),
-      title: 'Sources known by',
+      maxYear: maxOrZero(discoveryYears),
+      minYear: minOrZero(discoveryYears),
+      title: 'Found',
     },
     source: {
       label: 'Source date',
-      maxYear: Math.max(...sourceYears, 0),
-      minYear: Math.min(...sourceYears, 0),
-      title: 'Sources dated by',
+      maxYear: maxOrZero(sourceYears),
+      minYear: minOrZero(sourceYears),
+      title: 'Dated',
     },
   };
+}
+
+function maxOrZero(years: number[]) {
+  return years.length > 0 ? Math.max(...years) : 0;
+}
+
+function minOrZero(years: number[]) {
+  return years.length > 0 ? Math.min(...years) : 0;
 }
 
 function getFullTimelineRange(min: number, max: number): YearRange {

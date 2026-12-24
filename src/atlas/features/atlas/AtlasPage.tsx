@@ -36,6 +36,9 @@ import { AtlasSidebar } from './AtlasSidebar';
 import { TimelineControl } from './TimelineControl';
 import { useAtlasViewModel } from './model/useAtlasViewModel';
 
+// The static export has no server, so visitors cannot sign in there.
+const accountsAvailable = process.env.NEXT_PUBLIC_ATLAS_DATA_MODE !== 'static';
+
 export function AtlasPage({
   onOpenSource,
   sourceRepository,
@@ -88,7 +91,7 @@ export function AtlasPage({
 
   return (
     <PageShell className="min-h-screen" maxWidth="full">
-      <PageHeader className="gap-4 lg:flex-row lg:items-end lg:justify-between">
+      <PageHeader className="gap-4">
         <div>
           <p className="mb-2 text-xs font-bold uppercase text-teal-700">
             Historical source atlas
@@ -96,12 +99,13 @@ export function AtlasPage({
           <PageTitle className="max-w-3xl">
             Map the places where texts and artifacts entered the record.
           </PageTitle>
-          <PageDescription className="sr-only">
-            Explore historical texts, artifacts, inscriptions, and manuscripts
-            by discovery location and date.
+          <PageDescription className="mt-3">
+            Manuscripts, papyri, inscriptions, and objects, each placed where it
+            was found. Choose one on the map or in the list to see its date, how
+            it was found, and what cites it.
           </PageDescription>
         </div>
-        <PageActions>
+        <PageActions className="w-full justify-start">
           <AtlasFilters
             query={atlas.query}
             referenceDirectionFilters={atlas.referenceDirectionFilters}
@@ -151,6 +155,7 @@ export function AtlasPage({
             onViewportBoundsChange={atlas.setMapBounds}
           />
           <AtlasSidebar
+            accountsAvailable={accountsAvailable}
             allSources={sources}
             sourceTagsAuthenticated={
               sourceTagsQuery.data?.authenticated ?? false
@@ -186,7 +191,6 @@ export function AtlasPage({
             sourceTagsSaving={replaceSourceTagsMutation.isPending}
             selectedSource={atlas.selectedSource}
             selectedSourceId={atlas.selectedSourceId}
-            sourceStats={atlas.sourceStats}
             sources={atlas.sortedVisibleSources}
             timelineMode={atlas.timelineMode}
             onAddSourceToCollection={(input) =>
@@ -196,6 +200,7 @@ export function AtlasPage({
               createCollectionMutation.mutateAsync(input)
             }
             onOpenSource={onOpenSource}
+            onResetFilters={atlas.resetFilters}
             onReplaceCollectionItems={(collectionId, items) =>
               replaceCollectionItemsMutation.mutateAsync({
                 collectionId,

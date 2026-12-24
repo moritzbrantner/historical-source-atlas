@@ -16,8 +16,6 @@ import {
   normalizeAtlasSourceTags,
   parseAtlasSourceTagInput,
 } from '../../entities/source-tags/model/sourceTags';
-import { EmptyState } from '../../shared/ui/EmptyState';
-import { MetricStats } from '../../shared/ui/MetricStats';
 import { AtlasCollectionsPanel } from './AtlasCollectionsPanel';
 import type { TimelineMode } from './model/atlasTypes';
 
@@ -26,6 +24,7 @@ const selectedSourceClassName =
 const emptySourceTags: readonly string[] = [];
 
 export function AtlasSidebar({
+  accountsAvailable,
   allSources,
   collections,
   collectionsAuthenticated,
@@ -36,6 +35,7 @@ export function AtlasSidebar({
   onCreateCollection,
   onOpenSource,
   onReplaceCollectionItems,
+  onResetFilters,
   onSelectSource,
   onUpdateCollection,
   onUpdateSourceTags,
@@ -47,9 +47,9 @@ export function AtlasSidebar({
   selectedSource,
   selectedSourceId,
   sources,
-  sourceStats,
   timelineMode,
 }: {
+  accountsAvailable: boolean;
   allSources: HistoricalSource[];
   collections: AtlasCollection[];
   collectionsAuthenticated: boolean;
@@ -72,6 +72,7 @@ export function AtlasSidebar({
     items: Array<{ note?: string | null; sourceId: string }>,
   ) => Promise<unknown>;
   onSelectSource: (sourceId: string) => void;
+  onResetFilters: () => void;
   onUpdateCollection: (
     collectionId: string,
     input: {
@@ -89,11 +90,6 @@ export function AtlasSidebar({
   selectedSource: HistoricalSource | undefined;
   selectedSourceId: string | undefined;
   sources: HistoricalSource[];
-  sourceStats: {
-    manuscripts: number;
-    regions: number;
-    total: number;
-  };
   timelineMode: TimelineMode;
 }) {
   return (
@@ -101,55 +97,23 @@ export function AtlasSidebar({
       className="grid gap-4 lg:sticky lg:top-4"
       aria-label="Source details"
     >
-      <MetricStats
-        stats={[
-          { label: 'visible sources', value: sourceStats.total },
-          { label: 'regions', value: sourceStats.regions },
-          { label: 'manuscripts', value: sourceStats.manuscripts },
-        ]}
-      />
-
-      <SourceDetail
-        source={selectedSource}
-        sourceTags={
-          selectedSource
-            ? (sourceTagsBySourceId.get(selectedSource.id) ?? emptySourceTags)
-            : emptySourceTags
-        }
-        sourceTagsAuthenticated={sourceTagsAuthenticated}
-        sourceTagsError={sourceTagsError}
-        sourceTagsLoading={sourceTagsLoading}
-        sourceTagsSaving={sourceTagsSaving}
-        onOpenPage={onOpenSource}
-        onUpdateSourceTags={onUpdateSourceTags}
-      />
-
-      <TaggedSourcesSummary
-        allSources={allSources}
-        sourceTagsBySourceId={sourceTagsBySourceId}
-        onSelectSource={onSelectSource}
-      />
-
-      <AtlasCollectionsPanel
-        authenticated={collectionsAuthenticated}
-        collections={collections}
-        error={collectionsError}
-        loading={collectionsLoading}
-        saving={collectionsSaving}
-        selectedSource={selectedSource}
-        sources={allSources}
-        onAddSource={onAddSourceToCollection}
-        onCreate={onCreateCollection}
-        onReplaceItems={onReplaceCollectionItems}
-        onSelectSource={onSelectSource}
-        onUpdate={onUpdateCollection}
-      />
-
       <Surface aria-label="Source list">
         <SurfaceHeader>
           <SurfaceTitle>Sources</SurfaceTitle>
         </SurfaceHeader>
         <SurfaceContent>
+          {sources.length === 0 ? (
+            <div className="grid gap-3 text-sm text-slate-600">
+              <p>No source matches your search, filters, and dates.</p>
+              <Button
+                type="button"
+                variant="secondary"
+                onClick={onResetFilters}
+              >
+                Show all sources
+              </Button>
+            </div>
+          ) : null}
           <div className="grid max-h-[330px] gap-2 overflow-auto pr-1">
             {sources.map((source) => (
               <Button
@@ -183,11 +147,51 @@ export function AtlasSidebar({
           </div>
         </SurfaceContent>
       </Surface>
+
+      <SourceDetail
+        accountsAvailable={accountsAvailable}
+        source={selectedSource}
+        sourceTags={
+          selectedSource
+            ? (sourceTagsBySourceId.get(selectedSource.id) ?? emptySourceTags)
+            : emptySourceTags
+        }
+        sourceTagsAuthenticated={sourceTagsAuthenticated}
+        sourceTagsError={sourceTagsError}
+        sourceTagsLoading={sourceTagsLoading}
+        sourceTagsSaving={sourceTagsSaving}
+        onOpenPage={onOpenSource}
+        onUpdateSourceTags={onUpdateSourceTags}
+      />
+
+      <TaggedSourcesSummary
+        allSources={allSources}
+        sourceTagsBySourceId={sourceTagsBySourceId}
+        onSelectSource={onSelectSource}
+      />
+
+      {accountsAvailable ? (
+        <AtlasCollectionsPanel
+          authenticated={collectionsAuthenticated}
+          collections={collections}
+          error={collectionsError}
+          loading={collectionsLoading}
+          saving={collectionsSaving}
+          selectedSource={selectedSource}
+          sources={allSources}
+          onAddSource={onAddSourceToCollection}
+          onCreate={onCreateCollection}
+          onReplaceItems={onReplaceCollectionItems}
+          onSelectSource={onSelectSource}
+          onUpdate={onUpdateCollection}
+        />
+      ) : null}
     </aside>
   );
 }
 
 function SourceDetail({
+  accountsAvailable,
   onOpenPage,
   onUpdateSourceTags,
   source,
@@ -197,6 +201,7 @@ function SourceDetail({
   sourceTagsLoading,
   sourceTagsSaving,
 }: {
+  accountsAvailable: boolean;
   onOpenPage: (sourceId: string) => void;
   onUpdateSourceTags: (sourceId: string, tags: string[]) => Promise<unknown>;
   source: HistoricalSource | undefined;
@@ -206,13 +211,9 @@ function SourceDetail({
   sourceTagsLoading: boolean;
   sourceTagsSaving: boolean;
 }) {
+  // The source list above already explains why nothing is selected.
   if (!source) {
-    return (
-      <EmptyState
-        title="No sources visible"
-        description="Move the timeline forward or adjust the type and search filters."
-      />
-    );
+    return null;
   }
 
   return (
@@ -230,6 +231,15 @@ function SourceDetail({
         <p className="text-sm leading-6 text-slate-600">
           {source.properties.summary}
         </p>
+        <Button
+          className="w-full"
+          type="button"
+          onClick={() => {
+            onOpenPage(source.id);
+          }}
+        >
+          Open source page
+        </Button>
         <dl className="grid gap-3">
           <Fact label="Found" value={source.properties.location} />
           <Fact label="Discovery" value={source.properties.discovered} />
@@ -242,15 +252,17 @@ function SourceDetail({
         <DetailSection title="How and where it was found">
           <p>{source.properties.discoveryContext}</p>
         </DetailSection>
-        <SourceTagsEditor
-          authenticated={sourceTagsAuthenticated}
-          error={sourceTagsError}
-          loading={sourceTagsLoading}
-          saving={sourceTagsSaving}
-          source={source}
-          tags={sourceTags}
-          onUpdateSourceTags={onUpdateSourceTags}
-        />
+        {accountsAvailable ? (
+          <SourceTagsEditor
+            authenticated={sourceTagsAuthenticated}
+            error={sourceTagsError}
+            loading={sourceTagsLoading}
+            saving={sourceTagsSaving}
+            source={source}
+            tags={sourceTags}
+            onUpdateSourceTags={onUpdateSourceTags}
+          />
+        ) : null}
         <SourceRelationList
           title="Where it is referenced"
           items={source.properties.referencedIn}
@@ -259,15 +271,6 @@ function SourceDetail({
           title="What it references"
           items={source.properties.references}
         />
-        <Button
-          className="w-full"
-          type="button"
-          onClick={() => {
-            onOpenPage(source.id);
-          }}
-        >
-          Open source page
-        </Button>
       </SurfaceContent>
     </Surface>
   );

@@ -1,6 +1,15 @@
+@layer properties, theme, base, components, utilities;
+
+/* Ships compiled utilities such as .relative. It must come first, or they
+   override this app's responsive variants such as xl:sticky. */
+@import '@moritzbrantner/maps/styles.css';
 @import '@moritzbrantner/ui/styles.css';
 @import '@moritzbrantner/ui/atlas/styles.css';
-@import '@moritzbrantner/maps/styles.css';
+
+/* Generates the utilities used by the shared ui components. This replaces
+   '@moritzbrantner/ui/component-sources.css': Storybook's Vite pipeline inlines
+   that import and then resolves its relative paths against this folder. */
+@source '../node_modules/@moritzbrantner/ui/src/**/*.{ts,tsx}';
 
 :root {
   --background: #ffffff;
@@ -174,6 +183,14 @@ html.dark
 
 html.dark .atlas-app :where(.text-slate-600, .text-slate-500) {
   color: #a1a1aa;
+}
+
+html.dark
+  .atlas-app
+  :where(.mb-maps__feature-popup, .mb-maps__feature-tooltip) {
+  background-color: #18181b;
+  border-color: #3f3f46;
+  color: #f4f4f5;
 }
 
 html.dark .atlas-app :where(input, select) {

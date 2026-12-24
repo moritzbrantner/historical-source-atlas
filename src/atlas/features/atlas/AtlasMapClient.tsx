@@ -28,6 +28,7 @@ import {
   type SourceReferenceFlowProperties,
 } from '../../entities/source/lib/sourceReferences';
 import { SourcePopup } from './SourcePopup';
+import { AtlasLink } from '../../app/AtlasLink';
 import type { AtlasMapProps } from './AtlasMap';
 
 export function AtlasMapClient({
@@ -87,13 +88,13 @@ export function AtlasMapClient({
 
   return (
     <div
-      className="source-map-panel relative min-w-0 overflow-hidden rounded-lg border border-slate-300 bg-slate-200 shadow-xl shadow-slate-900/10"
+      className="source-map-panel relative isolate min-w-0 overflow-hidden rounded-lg border border-slate-300 bg-slate-200 shadow-xl shadow-slate-900/10 xl:sticky xl:top-24"
       ref={mapPanelRef}
     >
       <MapView
         dataBounds={getBoundsFromPoints(sources)}
-        fitToData={false}
-        defaultViewState={{ center: [24, 35], zoom: 4 }}
+        fitBoundsPadding={72}
+        fitToData
         mapLabel="Map of historical source discovery locations"
         onMapReady={(map) => {
           mapRef.current = map;
@@ -201,7 +202,7 @@ export function AtlasMapClient({
 
         <MapControls
           aria-label="Entity overlay layers"
-          className="grid gap-2 rounded-md border border-slate-200 bg-white/95 p-2 text-xs font-semibold text-slate-700 shadow-lg shadow-slate-900/10"
+          className="grid gap-2 rounded-md border border-slate-200 bg-white p-2 text-xs font-semibold text-slate-700 shadow-lg shadow-slate-900/10"
           position="top-right"
         >
           {entityOverlayOptions.map((option) => (
@@ -239,12 +240,12 @@ export function AtlasMapClient({
       </MapView>
 
       <div
-        className="pointer-events-none absolute inset-x-4 bottom-4 z-[520] flex flex-wrap gap-2"
+        className="flex flex-wrap gap-2 p-3 sm:pointer-events-none sm:absolute sm:inset-x-4 sm:bottom-6 sm:z-[520] sm:p-0"
         aria-label="Map legend"
       >
         {visibleSourceKinds.map((kind) => (
           <span
-            className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/95 px-3 py-2 text-xs font-semibold text-slate-900 shadow-lg shadow-slate-900/10"
+            className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-900 shadow-lg shadow-slate-900/10"
             key={kind}
           >
             <i
@@ -264,7 +265,7 @@ export function AtlasMapClient({
           .filter((option) => entityOverlayLayers[option.category])
           .map((option) => (
             <span
-              className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/95 px-3 py-2 text-xs font-semibold text-slate-900 shadow-lg shadow-slate-900/10"
+              className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-900 shadow-lg shadow-slate-900/10"
               key={option.category}
             >
               <i
@@ -343,7 +344,7 @@ function SourceReferencePopup({
 
 function LegendLine({ color, label }: { color: string; label: string }) {
   return (
-    <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/95 px-3 py-2 text-xs font-semibold text-slate-900 shadow-lg shadow-slate-900/10">
+    <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-900 shadow-lg shadow-slate-900/10">
       <i className="h-0.5 w-2.5 rounded-full" style={{ background: color }} />
       {label}
     </span>
@@ -388,12 +389,12 @@ function EntityOverlayPointPopup({
       <span className="text-xs text-slate-500">
         {properties.linkedSourceCount} linked sources
       </span>
-      <a
+      <AtlasLink
         className="text-sm font-semibold text-teal-700 hover:text-teal-900"
         href={properties.routePath}
       >
-        Open entity
-      </a>
+        Open page
+      </AtlasLink>
     </div>
   );
 }
@@ -422,12 +423,12 @@ function CountryOverlayPopup({
       <span className="text-xs text-slate-500">
         {feature.properties.linkedSourceCount} linked sources
       </span>
-      <a
+      <AtlasLink
         className="text-sm font-semibold text-teal-700 hover:text-teal-900"
         href={feature.properties.routePath}
       >
-        Open entity
-      </a>
+        Open page
+      </AtlasLink>
     </div>
   );
 }

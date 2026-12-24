@@ -8,7 +8,6 @@ import {
   PageTitle,
 } from '@moritzbrantner/ui/shell';
 
-import { getSourcePath } from '../../app/routing';
 import {
   useAtlasSourcesQuery,
   useSourceQuery,
@@ -71,12 +70,6 @@ export function SourceToolPage({
         <Button type="button" variant="secondary" onClick={onBackToSource}>
           Back to source
         </Button>
-        <a
-          className="truncate text-sm font-semibold text-slate-500 no-underline"
-          href={getSourcePath(source.id)}
-        >
-          {getSourcePath(source.id)}
-        </a>
       </nav>
 
       <PageHeader className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(300px,470px)]">
