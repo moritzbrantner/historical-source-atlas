@@ -37,7 +37,10 @@
   "links": [
    "sennacherib-prism--leningrad-codex--contradicts",
    "sennacherib-prism--dead-sea-scrolls--same-event",
-   "sennacherib-prism--elephantine-papyri--same-person"
+   "sennacherib-prism--elephantine-papyri--same-person",
+   "lachish-reliefs--sennacherib-prism--same-event",
+   "lachish-reliefs--leningrad-codex--corroborates",
+   "siloam-inscription--sennacherib-prism--same-event"
   ]
  },
  {
@@ -51,7 +54,9 @@
    "pyrgi-tablets--rosetta-stone--same-genre",
    "pylos-linear-b-tablets--rosetta-stone--same-genre",
    "phaistos-disc--pylos-linear-b-tablets--same-genre",
-   "indus-seals--rosetta-stone--same-genre"
+   "indus-seals--rosetta-stone--same-genre",
+   "knossos-linear-b-tablets--pylos-linear-b-tablets--deciphered-with",
+   "palenque-inscriptions--landa-relacion--deciphered-with"
   ]
  },
  {
@@ -83,6 +88,60 @@
    "oxyrhynchus-papyri--cairo-geniza--same-way-of-survival",
    "diary-of-merer--oxyrhynchus-papyri--same-way-of-survival",
    "derveni-papyrus--herculaneum-papyri--same-way-of-survival"
+  ]
+ },
+ {
+  "id": "kings-of-israel",
+  "label": "Israel’s kings in stone",
+  "links": [
+   "kurkh-monolith--leningrad-codex--same-person",
+   "kurkh-monolith--mesha-stele--corroborates",
+   "black-obelisk--kurkh-monolith--same-person",
+   "black-obelisk--mesha-stele--corroborates",
+   "black-obelisk--tel-dan-stele--same-person",
+   "mesha-stele--tel-dan-stele--corroborates"
+  ]
+ },
+ {
+  "id": "gospel-texts",
+  "label": "Gospels that differ",
+  "links": [
+   "codex-washingtonianus--codex-vaticanus--contradicts",
+   "codex-bezae--codex-vaticanus--contradicts",
+   "codex-washingtonianus--codex-bezae--corroborates",
+   "chester-beatty-papyri--codex-washingtonianus--corroborates",
+   "bodmer-papyri--codex-vaticanus--corroborates",
+   "dura-parchment-24--syriac-sinaiticus--transmission"
+  ]
+ },
+ {
+  "id": "sea-raiders",
+  "label": "Raiders from the sea",
+  "links": [
+   "medinet-habu-inscriptions--ugarit-archives--corroborates",
+   "medinet-habu-inscriptions--merneptah-stele--corroborates",
+   "hattusa-archive--ugarit-archives--corroborates",
+   "strike-papyrus--medinet-habu-inscriptions--contradicts"
+  ]
+ },
+ {
+  "id": "to-india",
+  "label": "By sea to India",
+  "links": [
+   "muziris-papyrus--periplus-erythraean-sea--corroborates",
+   "tabula-peutingeriana--muziris-papyrus--corroborates",
+   "tabula-peutingeriana--periplus-erythraean-sea--corroborates",
+   "geniza-india-book--muziris-papyrus--same-journey",
+   "ezana-stone--periplus-erythraean-sea--corroborates",
+   "belitung-wreck--periplus-erythraean-sea--corroborates"
+  ]
+ },
+ {
+  "id": "early-quran",
+  "label": "The earliest Quran leaves",
+  "links": [
+   "sanaa-palimpsest--birmingham-quran--same-text",
+   "dome-of-the-rock-inscriptions--sanaa-palimpsest--same-text"
   ]
  }
 ]

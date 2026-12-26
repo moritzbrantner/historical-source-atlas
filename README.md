@@ -11,7 +11,7 @@ Ancient and medieval sources, the persons, peoples, places, buildings and events
 | `/sources/<id>/`           | One source: dates, travels, disputes, links and the pages it was checked against                                                                       |
 | `/people-and-places/`      | Every person, people, place, building and event the sources speak of                                                                                   |
 | `/people-and-places/<id>/` | One of them, with everything it is joined to and the page behind each claim                                                                            |
-| `/connections/`            | The shortest proven chain between any two records                                                                                                      |
+| `/connections/`            | The shortest chain of cited connections between two records                                                                                            |
 | `/infographics/`           | Seven interactive pages: rival tellings, first copies, papyri by year, manuscripts by century, Dead Sea Scrolls by book, textual variants, canon lists |
 | `/method/`                 | How the data was checked and what it cannot show                                                                                                       |
 

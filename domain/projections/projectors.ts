@@ -30,6 +30,12 @@ type ProjectionIndex = {
   readonly records: ReadonlyMap<string, ProjectionRecord>;
   readonly observations: ReadonlyMap<string, Observation>;
   readonly annotations: ReadonlyMap<string, Annotation>;
+  readonly bySubject: ReadonlyMap<string, readonly Assertion[]>;
+  readonly byObject: ReadonlyMap<string, readonly Assertion[]>;
+  readonly observationsOf: ReadonlyMap<string, readonly Observation[]>;
+  readonly annotationsOf: ReadonlyMap<string, readonly Annotation[]>;
+  /** The place of each piece of evidence in the model. */
+  readonly order: ReadonlyMap<ProjectionRecord, number>;
 };
 
 function isDocumentarySource(record: DocumentaryRecord): record is DocumentarySource {
@@ -60,6 +66,17 @@ function isPlaceRef(ref: ClaimObjectRef): ref is HistoricalRef<"place"> {
   return ref.space === "historical" && ref.kind === "place";
 }
 
+/** A model never changes once it is made, so its index is built once and not for every page. */
+const projectionIndexes = new WeakMap<AtlasEvidenceModel, ProjectionIndex>();
+
+function projectionIndex(model: AtlasEvidenceModel): ProjectionIndex {
+  const known = projectionIndexes.get(model);
+  if (known) return known;
+  const index = createProjectionIndex(model);
+  projectionIndexes.set(model, index);
+  return index;
+}
+
 function createProjectionIndex(model: AtlasEvidenceModel): ProjectionIndex {
   const records = new Map<string, ProjectionRecord>();
   const observations = new Map<string, Observation>();
@@ -84,7 +101,56 @@ function createProjectionIndex(model: AtlasEvidenceModel): ProjectionIndex {
     annotations.set(refKey(annotation.ref), annotation);
   }
 
-  return { records, observations, annotations };
+  const bySubject = new Map<string, Assertion[]>();
+  const byObject = new Map<string, Assertion[]>();
+  const observationsOf = new Map<string, Observation[]>();
+  const annotationsOf = new Map<string, Annotation[]>();
+  for (const assertion of model.assertions) {
+    file(bySubject, refKey(assertion.subject), assertion);
+    const objectKey = objectReferenceKey(assertion);
+    if (objectKey !== null) file(byObject, objectKey, assertion);
+  }
+  for (const observation of model.observations) {
+    file(observationsOf, refKey(observation.target), observation);
+  }
+  for (const annotation of model.annotations) {
+    file(annotationsOf, refKey(annotation.target), annotation);
+  }
+  const order = new Map(
+    [...model.assertions, ...model.observations, ...model.annotations].map((record, place) => [
+      record as ProjectionRecord,
+      place,
+    ]),
+  );
+
+  return {
+    records,
+    observations,
+    annotations,
+    bySubject,
+    byObject,
+    observationsOf,
+    annotationsOf,
+    order,
+  };
+}
+
+function file<T>(filed: Map<string, T[]>, key: string, record: T) {
+  const records = filed.get(key);
+  if (records) records.push(record);
+  else filed.set(key, [record]);
+}
+
+/** Each record once, in the order of the model. */
+function inModelOrder<T extends ProjectionRecord>(
+  index: ProjectionIndex,
+  records: readonly (T | undefined)[],
+): readonly T[] {
+  return Object.freeze(
+    [...new Set(records)]
+      .filter((record): record is T => record !== undefined)
+      .sort((left, right) => index.order.get(left)! - index.order.get(right)!),
+  );
 }
 
 function objectReferenceKey(assertion: Assertion): string | null {
@@ -99,21 +165,13 @@ function collectRelatedAssertions(
   readonly incoming: readonly Assertion[];
   readonly all: readonly Assertion[];
 } {
-  const outgoing = model.assertions.filter((assertion) => refs.has(refKey(assertion.subject)));
-  const incoming = model.assertions.filter((assertion) => {
-    const objectKey = objectReferenceKey(assertion);
-    return objectKey !== null && refs.has(objectKey);
-  });
-  const ids = new Set([
-    ...outgoing.map((assertion) => refKey(assertion.ref)),
-    ...incoming.map((assertion) => refKey(assertion.ref)),
-  ]);
-  const all = model.assertions.filter((assertion) => ids.has(refKey(assertion.ref)));
-
+  const index = projectionIndex(model);
+  const outgoing = [...refs].flatMap((key) => index.bySubject.get(key) ?? []);
+  const incoming = [...refs].flatMap((key) => index.byObject.get(key) ?? []);
   return {
-    outgoing: Object.freeze(outgoing),
-    incoming: Object.freeze(incoming),
-    all: Object.freeze(all),
+    outgoing: inModelOrder(index, outgoing),
+    incoming: inModelOrder(index, incoming),
+    all: inModelOrder(index, [...outgoing, ...incoming]),
   };
 }
 
@@ -140,7 +198,7 @@ export function projectEvidenceReview(
   model: AtlasEvidenceModel,
   refs: readonly AtlasDomainRef[],
 ): EvidenceReviewProjection {
-  const index = createProjectionIndex(model);
+  const index = projectionIndex(model);
   const relevantKeys = new Set(refs.map(refKey));
   const related = collectRelatedAssertions(model, relevantKeys);
   const provenanceKeys = new Set<string>();
@@ -154,22 +212,22 @@ export function projectEvidenceReview(
     }
   }
 
-  const observations = model.observations.filter(
-    (observation) =>
-      relevantKeys.has(refKey(observation.target)) || provenanceKeys.has(refKey(observation.ref)),
-  );
-  const annotations = model.annotations.filter(
-    (annotation) =>
-      relevantKeys.has(refKey(annotation.target)) || provenanceKeys.has(refKey(annotation.ref)),
-  );
+  const observations = inModelOrder(index, [
+    ...[...relevantKeys].flatMap((key) => index.observationsOf.get(key) ?? []),
+    ...[...provenanceKeys].map((key) => index.observations.get(key)),
+  ]);
+  const annotations = inModelOrder(index, [
+    ...[...relevantKeys].flatMap((key) => index.annotationsOf.get(key) ?? []),
+    ...[...provenanceKeys].map((key) => index.annotations.get(key)),
+  ]);
   const assertions: AssertionEvidenceProjection[] = related.all.map((assertion) => ({
     assertion,
     evidence: evidenceForAssertion(assertion, index),
   }));
 
   return Object.freeze({
-    observations: Object.freeze(observations),
-    annotations: Object.freeze(annotations),
+    observations,
+    annotations,
     assertions: Object.freeze(assertions),
   });
 }
@@ -359,7 +417,7 @@ function claimSearchText(assertion: Assertion, index: ProjectionIndex): string {
 export function projectSearchDocuments(
   model: AtlasEvidenceModel,
 ): readonly SearchDocumentProjection[] {
-  const index = createProjectionIndex(model);
+  const index = projectionIndex(model);
   const records: SearchProjectionRecord[] = [
     ...model.documentary,
     ...model.textual,
@@ -371,7 +429,7 @@ export function projectSearchDocuments(
   return Object.freeze(
     records.map((record) => {
       const key = refKey(record.ref);
-      const assertions = model.assertions.filter((assertion) => refKey(assertion.subject) === key);
+      const assertions = index.bySubject.get(key) ?? [];
       const searchableText = [
         recordLabel(record),
         recordSummary(record),

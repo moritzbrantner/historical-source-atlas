@@ -16,7 +16,7 @@ type MapSource = Pick<Card, "id" | "label" | "found">;
 /** The Americas would shrink the crowded middle of the map. */
 const onMap = ({ found }: MapSource) => found.lon > -30;
 
-/** Where the sources were found or the records belong. Labels that would overlap are left to the tooltip. */
+/** Where the sources were found, joined by their links. Labels that would overlap are left to the tooltip. */
 export function LinkMap({
   width,
   sources: all,

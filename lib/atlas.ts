@@ -228,21 +228,21 @@ const relationById = new Map(relations.map((relation) => [relationId(relation), 
 export const nodes: ReadonlyMap<string, Node> = new Map(
   [
     ...sources.map(({ id, label }) => ({ id, label, kind: "source" as const })),
-    ...subjects.map(({ id, label, kind }) => ({ id, label, kind })),
+    ...subjects.map(({ id, label, kind, also }) => ({ id, label, kind, also })),
   ].map((node) => [node.id, node]),
 );
 
 /** Relations and links between sources alike. Mere comparisons prove no contact and stay out. */
 export const edges: readonly Edge[] = [
-  ...relations.map(({ from, to, type, explanation, url }) => {
+  ...relations.map(({ from, to, type, strength, explanation, url }) => {
     const [says, back] = t.relations.types[type];
-    return { from, to, says, back, explanation, url };
+    return { from, to, says, back, strength, explanation, url };
   }),
   ...links
     .filter(({ strength }) => strength !== "thematic")
-    .map(({ from, to, type, explanation, url }) => {
+    .map(({ from, to, type, strength, explanation, url }) => {
       const says = t.link.types[type];
-      return { from, to, says, back: says, explanation, url };
+      return { from, to, says, back: says, strength, explanation, url };
     }),
 ];
 

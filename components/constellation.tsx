@@ -36,7 +36,7 @@ export function Constellation({
   const radius = Math.min(size / 2 - labelRoom, Math.max(92, (all.length * spacing) / 6));
   const half = radius + labelRoom;
   // A few names fit beside the ring; more have to point away from it.
-  const upright = shown.length <= 10;
+  const upright = shown.length <= (radius < 92 ? 8 : 10);
   const tall = upright ? radius + spacing : half;
   const letters = Math.floor((labelRoom - 24) / 6.7);
 
@@ -111,7 +111,13 @@ export function Constellation({
         </svg>
       )}
       {all.length > shown.length && (
-        <p className="quiet">{t.subject.more(all.length - shown.length)}</p>
+        <p className="quiet">
+          {onPick ? (
+            <Link href={recordHref(center)}>{t.connections.more(all.length - shown.length)}</Link>
+          ) : (
+            t.subject.more(all.length - shown.length)
+          )}
+        </p>
       )}
     </div>
   );

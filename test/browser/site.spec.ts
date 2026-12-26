@@ -99,8 +99,63 @@ test("a chain is found between two records and can be turned around", async ({ p
   await page.getByRole("button", { name: "Swap" }).click();
   await expect(chain.locator("h3").first()).toHaveText("Rosetta Stone");
   expect((await chain.locator("h3").allTextContents()).length).toBe(forth.length);
-  await page.goto("connections/?from=nope&to=nope");
+  await page.goto("connections/?from=constructor&to=__proto__");
   await expect(chain.locator("h3").first()).toHaveText("Tutankhamun");
+});
+
+test("a chain says how certain each step is", async ({ page }) => {
+  await page.goto("connections/?from=herodotus&to=thucydides");
+  await expect(page.locator(".joint").first()).toContainText(
+    /(Documented|Inferred by scholars|Told by tradition)\./,
+  );
+});
+
+test("a record is found by its other names, and a wrong name is refused", async ({ page }) => {
+  await page.goto("connections/");
+  const field = page.getByLabel("From", { exact: true });
+  await field.fill("cheops");
+  await field.press("Enter");
+  await expect(page).toHaveURL(/from=khufu/);
+  await expect(field).toHaveValue("Khufu");
+  await field.fill("zzz");
+  await field.press("Enter");
+  await expect(page.getByText("No entry has this name.")).toBeVisible();
+  await field.blur();
+  await expect(field).toHaveValue("Khufu");
+});
+
+test("typing a name does not stop at a shorter one", async ({ page }) => {
+  await page.goto("connections/");
+  const field = page.getByLabel("To", { exact: true });
+  await field.click();
+  await field.pressSequentially("Uruk", { delay: 40 });
+  await expect(page).not.toHaveURL(/to=/);
+  await field.press("Enter");
+  await expect(page).toHaveURL(/to=uruk$/);
+});
+
+test("the diagram keeps the keyboard focus nearby", async ({ page }) => {
+  await page.goto("connections/");
+  const diagram = page.getByRole("group", { name: "What is joined to Tutankhamun" });
+  await diagram.getByRole("button", { name: /^Howard Carter/ }).press("Enter");
+  await expect(
+    page.getByRole("heading", { name: "What is joined to Howard Carter" }),
+  ).toBeFocused();
+});
+
+test("a dot for several entries lists them", async ({ page }) => {
+  await page.goto("people-and-places/?view=map&kind=building");
+  await page.locator(".map .mark[role=button]").first().press("Enter");
+  await expect(page).toHaveURL(/near=/);
+  const list = page.getByRole("region", { name: /entries here$/ });
+  // Each step comes closer, until there are few enough to name.
+  for (let step = 0; step < 6 && !(await list.isVisible()); step++) {
+    await page.locator(".map .mark[role=button]").first().press("Enter");
+  }
+  await expect(list).toBeVisible();
+  expect(await list.getByRole("link").count()).toBeGreaterThan(1);
+  await list.getByRole("link").first().click();
+  await expect(page).toHaveURL(/\/people-and-places\/[a-z-]+\/$/);
 });
 
 test("the travels of a source can be followed", async ({ page }) => {
@@ -158,13 +213,13 @@ test("letters can be put into the middle of a search", async ({ page }) => {
 for (const path of ["./?view=map", "sources/?view=map", "people-and-places/?view=map"]) {
   test(`every dot on the map ${path} can be picked`, async ({ page }) => {
     await page.goto(path);
-    await expect(page.locator(".map .mark").nth(60)).toBeAttached();
+    await expect(page.locator(".map .mark").nth(12)).toBeAttached();
     const wrong = await page.locator(".map .mark").evaluateAll((marks) =>
       marks.flatMap((mark) => {
         mark.scrollIntoView({ block: "center", behavior: "instant" });
         const box = mark.querySelector("circle")!.getBoundingClientRect();
         const hit = document.elementFromPoint(box.x + box.width / 2, box.y + box.height / 2);
-        return hit?.closest(".mark") === mark ? [] : [mark.getAttribute("data-source")];
+        return hit?.closest(".mark") === mark ? [] : [mark.getAttribute("aria-label")];
       }),
     );
     expect(wrong).toEqual([]);

@@ -2,5 +2,6 @@
 export const examples = [
   ["tutankhamun", "alexander-the-great"],
   ["behistun-inscription", "papyrus-p52"],
-  ["homer", "cyrus-cylinder"],
+  ["sappho", "terracotta-army"],
+  ["charlemagne", "gautama-buddha"],
 ] as const;

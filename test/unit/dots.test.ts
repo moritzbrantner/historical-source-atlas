@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
 
-import { type Point, apart, areaAround, spread } from "../../lib/dots";
+import { type Point, apart, areaAround, cluster, spread } from "../../lib/dots";
 
 test("dots on one spot come apart, lone dots stay", () => {
   const dots = spread(
@@ -38,4 +38,17 @@ test("names on a line come apart, keep their order and stay within the ends", ()
     expect(place).toBeLessThanOrEqual(100.5);
     if (i) expect(place - places[i - 1]!).toBeGreaterThan(9);
   }
+});
+
+test("dots that would cover each other become one, and none is lost", () => {
+  const places: Point[] = [
+    [10, 10],
+    [10, 10],
+    [16, 10],
+    [200, 50],
+  ];
+  const joined = cluster(places.map((at, member) => ({ at, member })));
+  expect(joined.map(({ members }) => members.toSorted())).toEqual([[0, 1, 2], [3]]);
+  expect(joined[0]!.at[0]).toBeCloseTo(12);
+  expect(joined[1]!.at).toEqual([200, 50]);
 });
