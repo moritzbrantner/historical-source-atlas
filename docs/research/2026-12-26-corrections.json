@@ -1,0 +1,184 @@
+[
+ {
+  "sourceId": "amarna-letters",
+  "currentValue": "sourceYear: -1400",
+  "problem": "Too early. The letters cover about 25 years in the reigns of Amenhotep III and Akhenaten, in the middle and later 14th century BC. The record's own period says 14th century BC.",
+  "correction": "Use a range of about -1360 to -1332, or a single year of about -1350.",
+  "url": "https://dornsife.usc.edu/wsrp/el-amarna-tablets/"
+ },
+ {
+  "sourceId": "stele-hammurabi",
+  "currentValue": "sourceYear: -1754, period: 'c. 1754 BC'",
+  "problem": "Too precise for the evidence. The Louvre dates the stele only to the reign, 1792-1750 BC; the University of Münster gives c. 1755-1750 BC.",
+  "correction": "Show 'c. 1755-1750 BC' and state that it follows the middle chronology.",
+  "url": "https://www.uni-muenster.de/Altoriental/institut/sammlung/foyer/Kodex_Hammurapi.html"
+ },
+ {
+  "sourceId": "stele-hammurabi",
+  "currentValue": "region: 'Mesopotamia' with location 'Susa, Iran'",
+  "problem": "This mixes place of origin and find place. The coordinates are for Susa in Elam (Iran), while the stele was made in Babylonia.",
+  "correction": "Give Iran as the find region and record Babylonia, probably Sippar, separately as the place of origin.",
+  "url": "https://collections.louvre.fr/en/ark:/53355/cl010174436"
+ },
+ {
+  "sourceId": "stele-hammurabi",
+  "currentValue": "discovered: '1901'",
+  "problem": "Incomplete: the pieces came to light during the winter season of 1901-1902.",
+  "correction": "Use '1901-1902'.",
+  "url": "https://collections.louvre.fr/en/ark:/53355/cl010174436"
+ },
+ {
+  "sourceId": "behistun-inscription",
+  "currentValue": "discoveredYear: 1835",
+  "problem": "The monument was never lost, so 1835 is not a discovery year. It is the year Rawlinson began to copy it.",
+  "correction": "Leave the discovery year empty and record 1835-1847 as the years of copying.",
+  "url": "https://www.iranicaonline.org/articles/bisotun-iii"
+ },
+ {
+  "sourceId": "behistun-inscription",
+  "currentValue": "'The same royal message appears in three cuneiform languages.'",
+  "problem": "Simplified: the versions differ. The Babylonian text adds numbers of killed and captured enemies, and the last column exists only in Old Persian.",
+  "correction": "Say that three versions tell nearly the same story, with differences between them.",
+  "url": "https://www.iranicaonline.org/articles/bisotun-iii"
+ },
+ {
+  "sourceId": "nag-hammadi-codices",
+  "currentValue": "latitude 26.052, longitude 32.241",
+  "problem": "These coordinates fall on the town of Nag Hammadi, not on the reported find area at Jabal al-Tarif, which the same record names as the find place.",
+  "correction": "Use about 26.129, 32.216 for the Jabal al-Tarif cliff, and mark the exact find spot as unconfirmed.",
+  "url": "https://en.wikipedia.org/wiki/Jabal_al-Tarif"
+ },
+ {
+  "sourceId": "nag-hammadi-codices",
+  "currentValue": "discoveryContext: 'Local farmers uncovered a sealed jar containing papyrus codices near Jabal al-Tarif, north of Nag Hammadi.'",
+  "problem": "The record states the jar story as fact. The published versions conflict, and sifting the site in 1975 found no jar sherds and did not confirm the find spot.",
+  "correction": "Say that local farmers found the codices in 1945 near Jabal al-Tarif, reportedly in a jar, and that scholars dispute the details.",
+  "url": "https://brentnongbri.com/wp-content/uploads/2026/05/nongbri-finding-books-at-nag-hammadi-2016.pdf"
+ },
+ {
+  "sourceId": "dead-sea-scrolls",
+  "currentValue": "currentRepository: 'Israel Museum, Shrine of the Book and other collections'",
+  "problem": "The Israel Museum itself says that it is entrusted with the first seven scrolls, while most of the fragments are the property of the Israel Antiquities Authority.",
+  "correction": "Name the Israel Antiquities Authority first for most fragments, then the Shrine of the Book for the first seven scrolls, then Amman, Paris and private collections.",
+  "url": "http://dss.collections.imj.org.il/discovery"
+ },
+ {
+  "sourceId": "codex-sinaiticus",
+  "currentValue": "references note: 'Preserves much of the Septuagint and the complete New Testament.'",
+  "problem": "'Much of' is vague. The project says around half of the Old Testament and Apocrypha survives and that most of the historical books are missing.",
+  "correction": "Say: 'Preserves about half of the Greek Old Testament and the complete New Testament.'",
+  "url": "https://web.archive.org/web/20250118114532/https://www.codexsinaiticus.org/en/codex/content.aspx"
+ },
+ {
+  "sourceId": "codex-sinaiticus",
+  "currentValue": "discovered: '1844-1859'",
+  "problem": "This is incomplete rather than wrong. The four holders say that a visitor may have described the codex in 1761, and further leaves were found at the monastery in 1975.",
+  "correction": "Keep 1844-1859 for Tischendorf's visits and add the possible sighting of 1761 and the finds of 1975.",
+  "url": "https://web.archive.org/web/20240118064339/https://codexsinaiticus.org/en/codex/history.aspx"
+ },
+ {
+  "sourceId": "rosetta-stone",
+  "currentValue": "summary: 'A trilingual decree whose Greek, Demotic, and hieroglyphic text enabled the decipherment of Egyptian hieroglyphs.'",
+  "problem": "The stone has two languages, not three: hieroglyphs and Demotic both write Egyptian. (Many catalogues do use 'trilingual' loosely.)",
+  "correction": "A decree in two languages and three scripts (Egyptian in hieroglyphs and Demotic, and Greek), whose Greek version helped scholars decipher hieroglyphs.",
+  "url": "https://www.smithsonianmag.com/history/rosetta-stone-hieroglyphs-champollion-decherment-egypt-180980834/"
+ },
+ {
+  "sourceId": "rosetta-stone",
+  "currentValue": "latitude 31.404, longitude 30.417; location 'Rashid (Rosetta), Egypt'",
+  "problem": "The point marks the town. The record itself names Fort Julien as the find place, which lies about 5 km north-west of the town.",
+  "correction": "Use about 31.4397, 30.3894 and label it 'Fort Julien, near Rashid (Rosetta)'. Add that the stone was in secondary use there.",
+  "url": "https://en.wikipedia.org/wiki/Fort_Julien"
+ },
+ {
+  "sourceId": "antikythera-mechanism",
+  "currentValue": "sourceYear: -200",
+  "problem": "The single year does not fit the scholarly picture or the record's own period label '2nd-1st century BC'. It reads as a date of manufacture, but the evidence near 200 BC (205 BC) is only the start of the computed eclipse cycle.",
+  "correction": "Use a range of about 225-50 BC for the object, and state separately that the eclipse cycle starts in 205 BC.",
+  "url": "https://dlib.nyu.edu/awdl/isaw/isaw-papers/17"
+ },
+ {
+  "sourceId": "antikythera-mechanism",
+  "currentValue": "period: '2nd-1st century BC'",
+  "problem": "Too narrow at the early end: the letter forms allow a date from about 225 BC, in the late 3rd century.",
+  "correction": "Late 3rd to mid-1st century BC.",
+  "url": "https://dlib.nyu.edu/awdl/isaw/isaw-papers/17"
+ },
+ {
+  "sourceId": "antikythera-mechanism",
+  "currentValue": "discoveryContext: 'Sponge divers recovered corroded bronze fragments ...' with discovered: '1901'",
+  "problem": "Not wrong but incomplete: the salvage ran in 1900-1901, and the gears were not recognised until May 1902, in the Athens museum.",
+  "correction": "Add: salvaged 1900-1901 by divers from Symi under state supervision; gears first noticed by Spyridon Stais in the museum in May 1902.",
+  "url": "https://www.amphilsoc.org/sites/default/files/2019-03/attachments/Jones.pdf"
+ },
+ {
+  "sourceId": "antikythera-mechanism",
+  "currentValue": "latitude: 35.865, longitude: 23.307",
+  "problem": "The point is roughly 3 km south of the commonly published wreck position. The published figure was seen only in a search summary of Wikipedia.",
+  "correction": "About 35.8897, 23.3078, marked as approximate; confirm against an excavation report.",
+  "url": "https://en.wikipedia.org/wiki/Antikythera_wreck"
+ },
+ {
+  "sourceId": "vindolanda-tablets",
+  "currentValue": "sourceYear: 1",
+  "problem": "The timeline year is about 90 years too early. The tablets come from the pre-Hadrianic timber forts, and none of those in the first edition came from the earliest fort.",
+  "correction": "Use about AD 92-130 (for a single year, 100).",
+  "url": "https://romaninscriptionsofbritain.org/tabvindol/vol-I/introduction/ch1-a"
+ },
+ {
+  "sourceId": "derveni-papyrus",
+  "currentValue": "latitude 40.689, longitude 22.853",
+  "problem": "The point lies north-west of Thessaloniki, about 10 km from Derveni, which is north-east of the city near ancient Lete.",
+  "correction": "Use about 40.7203, 22.9714 (locality of Derveni) and mark it approximate.",
+  "url": "https://en.wikipedia.org/wiki/Derveni,_Thessaloniki"
+ },
+ {
+  "sourceId": "derveni-papyrus",
+  "currentValue": "summary: 'The oldest surviving European manuscript'",
+  "problem": "Too absolute. A papyrus from a grave at Daphni near Athens is reported to be about half a century older, although it fell to pieces and is not a readable book.",
+  "correction": "Say 'often called Europe's oldest book', and mention the Daphni papyrus.",
+  "url": "https://en.wikipedia.org/wiki/Derveni_papyrus"
+ },
+ {
+  "sourceId": "derveni-papyrus",
+  "currentValue": "discoveryContext: 'The charred roll was found in a cremation grave'",
+  "problem": "The roll was not in the grave. It lay among pyre remains on the slabs covering Tomb A, which matters for the debate on why it was burned.",
+  "correction": "Say it was found among the remains of a funeral pyre on top of the cover slabs of Tomb A.",
+  "url": "https://classics-at.chs.harvard.edu/wp-content/uploads/2021/05/Tzifopoulos.pdf"
+ },
+ {
+  "sourceId": "derveni-papyrus",
+  "currentValue": "sourceYear: -350, period: 'Late 4th century BC'",
+  "problem": "The two fields disagree with each other. The roll is usually dated 340-320 BC.",
+  "correction": "Use -340 to -320, and note that the text was composed earlier, around 400 BC.",
+  "url": "https://www-current.chs.harvard.edu/?p=171054"
+ },
+ {
+  "sourceId": "herculaneum-papyri",
+  "currentValue": "currentRepository: 'Biblioteca Nazionale Vittorio Emanuele III, Naples'",
+  "problem": "Incomplete. Rolls central to the recent readings are in Paris (PHerc. Paris. 4) and Oxford (PHerc. 172).",
+  "correction": "Name Naples as the main holder and add the Institut de France, Paris, and the Bodleian Library, Oxford.",
+  "url": "https://arxiv.org/pdf/2606.29085"
+ },
+ {
+  "sourceId": "herculaneum-papyri",
+  "currentValue": "sourceYear: -100, period: '1st century BC-1st century AD'",
+  "problem": "Some rolls are older. PHerc. 1667 is now placed in the late 3rd or early 2nd century BC.",
+  "correction": "Start the range in the late 3rd century BC and end it in AD 79.",
+  "url": "https://arxiv.org/pdf/2606.29085"
+ },
+ {
+  "sourceId": "oxyrhynchus-papyri",
+  "currentValue": "sourceYear: -300, period: 'Ptolemaic to early Islamic periods'",
+  "problem": "The Oxford project dates its texts from the 2nd century BC to the 7th century AD, so -300 is too early as a starting year.",
+  "correction": "Use about -200 to 700.",
+  "url": "https://oxyrhynchus.web.ox.ac.uk/"
+ },
+ {
+  "sourceId": "oxyrhynchus-papyri",
+  "currentValue": "summary: 'A vast papyrus archive'",
+  "problem": "The papyri are mostly discarded waste from town dumps, not one kept archive, so the word is misleading.",
+  "correction": "Say 'a vast collection of discarded papyri'.",
+  "url": "https://oxyrhynchus.web.ox.ac.uk/waste-paper-city"
+ }
+]

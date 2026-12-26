@@ -1,0 +1,88 @@
+[
+ {
+  "id": "rivals",
+  "label": "Rivals disagree",
+  "links": [
+   "mesha-stele--leningrad-codex--contradicts",
+   "tel-dan-stele--leningrad-codex--contradicts",
+   "sennacherib-prism--leningrad-codex--contradicts",
+   "anglo-saxon-chronicle--bayeux-tapestry--contradicts"
+  ]
+ },
+ {
+  "id": "halley",
+  "label": "Halley’s Comet",
+  "links": [
+   "bayeux-tapestry--anglo-saxon-chronicle--same-event",
+   "anglo-saxon-chronicle--bayeux-tapestry--contradicts",
+   "babylonian-astronomical-diaries--bayeux-tapestry--corroborates"
+  ]
+ },
+ {
+  "id": "persian-kings",
+  "label": "Cyrus and Cambyses",
+  "links": [
+   "cyrus-cylinder--nabonidus-chronicle--same-event",
+   "behistun-inscription--cyrus-cylinder--same-person",
+   "cyrus-cylinder--dead-sea-scrolls--same-person",
+   "behistun-inscription--elephantine-papyri--same-person",
+   "nabonidus-chronicle--behistun-inscription--same-person",
+   "cyrus-cylinder--leningrad-codex--same-person",
+   "almagest--nabonidus-chronicle--same-person"
+  ]
+ },
+ {
+  "id": "jerusalem-701",
+  "label": "Jerusalem, 701 BC",
+  "links": [
+   "sennacherib-prism--leningrad-codex--contradicts",
+   "sennacherib-prism--dead-sea-scrolls--same-event",
+   "sennacherib-prism--elephantine-papyri--same-person"
+  ]
+ },
+ {
+  "id": "dead-scripts",
+  "label": "Reading dead scripts",
+  "links": [
+   "philae-obelisk--rosetta-stone--deciphered-with",
+   "rosetta-stone--behistun-inscription--same-genre",
+   "landa-relacion--dresden-codex--deciphered-with",
+   "karatepe-bilingual--rosetta-stone--same-genre",
+   "pyrgi-tablets--rosetta-stone--same-genre",
+   "pylos-linear-b-tablets--rosetta-stone--same-genre",
+   "phaistos-disc--pylos-linear-b-tablets--same-genre",
+   "indus-seals--rosetta-stone--same-genre"
+  ]
+ },
+ {
+  "id": "babylonian-sky",
+  "label": "Babylonian sky, Greek science",
+  "links": [
+   "babylonian-astronomical-diaries--almagest--same-event",
+   "babylonian-astronomical-diaries--almagest--transmission",
+   "babylonian-astronomical-diaries--antikythera-mechanism--transmission",
+   "antikythera-mechanism--almagest--corroborates",
+   "oxyrhynchus-papyri--babylonian-astronomical-diaries--transmission"
+  ]
+ },
+ {
+  "id": "aurel-stein",
+  "label": "Aurel Stein in Dunhuang",
+  "links": [
+   "dunhuang-star-chart--diamond-sutra--same-findspot",
+   "dunhuang-star-chart--sogdian-ancient-letters--same-person",
+   "sogdian-ancient-letters--diamond-sutra--same-person"
+  ]
+ },
+ {
+  "id": "saved-by-accident",
+  "label": "Saved by accident",
+  "links": [
+   "cairo-geniza--diamond-sutra--same-way-of-survival",
+   "novgorod-birch-bark--vindolanda-tablets--same-way-of-survival",
+   "oxyrhynchus-papyri--cairo-geniza--same-way-of-survival",
+   "diary-of-merer--oxyrhynchus-papyri--same-way-of-survival",
+   "derveni-papyrus--herculaneum-papyri--same-way-of-survival"
+  ]
+ }
+]

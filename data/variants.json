@@ -1,0 +1,1510 @@
+[
+ {
+  "id": "mark-ending",
+  "reference": "Mark 16:9-20",
+  "title": "The ending of Mark",
+  "testament": "NT",
+  "about": "Does the Gospel end with the women fleeing in fear, or with appearances of the risen Jesus?",
+  "readings": [
+   {
+    "label": "Ends at 16:8",
+    "text": "No verses 9-20.",
+    "original": null,
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "Codex Sinaiticus",
+      "dateFrom": 325,
+      "dateTo": 425,
+      "dateText": "4th century (possibly early 5th)",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Codex Vaticanus",
+      "dateFrom": 300,
+      "dateTo": 400,
+      "dateText": "4th century",
+      "type": "Greek manuscript",
+      "note": "A blank column follows 16:8."
+     },
+     {
+      "name": "Syriac Sinaiticus",
+      "dateFrom": 300,
+      "dateTo": 400,
+      "dateText": "4th century",
+      "type": "translation"
+     },
+     {
+      "name": "Eusebius",
+      "dateFrom": 300,
+      "dateTo": 339,
+      "dateText": "lived about 265-339; wrote in the early 4th century",
+      "type": "church writer",
+      "note": "Says the accurate copies end here."
+     }
+    ],
+    "earliestWitnessYear": 300
+   },
+   {
+    "label": "Shorter ending",
+    "text": "\"But they reported briefly to Peter and those with him all that they had been told. ...\"",
+    "original": null,
+    "language": "translation only",
+    "witnesses": [
+     {
+      "name": "Codex Bobiensis (k)",
+      "dateFrom": 375,
+      "dateTo": 425,
+      "dateText": "4th or 5th century",
+      "type": "translation",
+      "note": "Old Latin; the only known copy with the shorter ending alone."
+     }
+    ],
+    "earliestWitnessYear": 375,
+    "witnessNote": "A few later Greek manuscripts have both endings."
+   },
+   {
+    "label": "Longer ending, 16:9-20",
+    "text": "Appearances, the commission and the ascension.",
+    "original": null,
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "Tatian, Diatessaron",
+      "dateFrom": 160,
+      "dateTo": 175,
+      "dateText": "160-175",
+      "type": "church writer",
+      "note": "Uses almost all of it."
+     },
+     {
+      "name": "Irenaeus",
+      "dateFrom": 180,
+      "dateTo": 184,
+      "dateText": "about 180",
+      "type": "church writer",
+      "note": "Quotes 16:19 as from the end of Mark."
+     },
+     {
+      "name": "Codex Alexandrinus",
+      "dateFrom": 400,
+      "dateTo": 500,
+      "dateText": "5th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Codex Bezae",
+      "dateFrom": 400,
+      "dateTo": 600,
+      "dateText": "5th or 6th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Codex Ephraemi",
+      "dateFrom": 400,
+      "dateTo": 500,
+      "dateText": "5th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Vulgate",
+      "dateFrom": 383,
+      "dateTo": 383,
+      "dateText": "383",
+      "type": "translation"
+     },
+     {
+      "name": "Peshitta",
+      "dateFrom": 400,
+      "dateTo": 435,
+      "dateText": "New Testament: early 5th century",
+      "type": "translation"
+     },
+     {
+      "name": "Byzantine majority",
+      "dateFrom": null,
+      "dateTo": null,
+      "dateText": "medieval majority text",
+      "type": "Greek manuscripts",
+      "note": "Over 1,500 manuscripts of Mark."
+     }
+    ],
+    "earliestWitnessYear": 160
+   },
+   {
+    "label": "Longer ending with the Freer Logion",
+    "text": "An added dialogue after 16:14.",
+    "original": null,
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "Codex Washingtonianus",
+      "dateFrom": 375,
+      "dateTo": 500,
+      "dateText": "late 4th or early 5th century",
+      "type": "Greek manuscript"
+     }
+    ],
+    "earliestWitnessYear": 375
+   }
+  ],
+  "majorityView": "Verses 9-20 were added later; scholars disagree whether 16:8 was the planned end or the real end is lost.",
+  "agreement": "broad",
+  "explanation": "The two oldest complete copies stop at verse 8, the step from verse 8 to 9 is abrupt, and the vocabulary differs. Yet the longer ending is quoted about 150 years before those copies were made.",
+  "dissent": "Nicholas Lunn (2014) argues that 16:9-20 is original. Bruce Terry calls the vocabulary argument indecisive, because other twelve-verse sections of Mark have a similar number of rare words.",
+  "url": "https://en.wikipedia.org/wiki/Mark_16",
+  "moreUrls": [
+   "https://en.wikipedia.org/wiki/Codex_Bobiensis"
+  ],
+  "note": null
+ },
+ {
+  "id": "adulteress",
+  "reference": "John 7:53-8:11",
+  "title": "The woman caught in adultery",
+  "testament": "NT",
+  "about": "\"Let him who is without sin cast the first stone\": missing from the oldest copies.",
+  "readings": [
+   {
+    "label": "Passage absent",
+    "text": "7:52 is followed by 8:12.",
+    "original": null,
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "Papyrus 66",
+      "dateFrom": 200,
+      "dateTo": 400,
+      "dateText": "about 200, or 4th century",
+      "type": "papyrus"
+     },
+     {
+      "name": "Papyrus 75",
+      "dateFrom": 200,
+      "dateTo": 400,
+      "dateText": "early 3rd century, or 4th century",
+      "type": "papyrus"
+     },
+     {
+      "name": "Codex Sinaiticus",
+      "dateFrom": 325,
+      "dateTo": 425,
+      "dateText": "4th century (possibly early 5th)",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Codex Vaticanus",
+      "dateFrom": 300,
+      "dateTo": 400,
+      "dateText": "4th century",
+      "type": "Greek manuscript",
+      "note": "Has a mark at the end of 7:52 that some take as a sign the variant was known."
+     },
+     {
+      "name": "Codex Washingtonianus",
+      "dateFrom": 375,
+      "dateTo": 500,
+      "dateText": "late 4th or early 5th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Codex Alexandrinus",
+      "dateFrom": 400,
+      "dateTo": 500,
+      "dateText": "5th century",
+      "type": "Greek manuscript",
+      "note": "\"Apparently\" lacks it: leaves are missing here."
+     },
+     {
+      "name": "Codex Ephraemi",
+      "dateFrom": 400,
+      "dateTo": 500,
+      "dateText": "5th century",
+      "type": "Greek manuscript",
+      "note": "\"Apparently\" lacks it."
+     }
+    ],
+    "earliestWitnessYear": 200
+   },
+   {
+    "label": "Passage after John 7:52",
+    "text": "The story in its usual place.",
+    "original": null,
+    "language": "Greek and Latin",
+    "witnesses": [
+     {
+      "name": "Codex Bezae",
+      "dateFrom": 400,
+      "dateTo": 600,
+      "dateText": "5th or 6th century",
+      "type": "Greek manuscript",
+      "note": "Oldest surviving Greek copy with the passage."
+     },
+     {
+      "name": "Vulgate",
+      "dateFrom": 383,
+      "dateTo": 383,
+      "dateText": "383",
+      "type": "translation"
+     },
+     {
+      "name": "Byzantine majority",
+      "dateFrom": null,
+      "dateTo": null,
+      "dateText": "medieval majority text",
+      "type": "Greek manuscripts",
+      "note": "About 1,350 manuscripts."
+     }
+    ],
+    "earliestWitnessYear": 383
+   },
+   {
+    "label": "Passage in another place",
+    "text": "After Luke 21:38, after John 21:25 or elsewhere.",
+    "original": null,
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "Family 13 (after Luke 21:38)",
+      "dateFrom": null,
+      "dateTo": null,
+      "dateText": "medieval minuscules",
+      "type": "Greek manuscripts"
+     },
+     {
+      "name": "Family 1 (after John 21:25)",
+      "dateFrom": null,
+      "dateTo": null,
+      "dateText": "medieval minuscules",
+      "type": "Greek manuscripts"
+     }
+    ],
+    "earliestWitnessYear": null
+   }
+  ],
+  "majorityView": "A later insertion into John, though many think it preserves an old story about Jesus.",
+  "agreement": "broad",
+  "explanation": "No surviving Greek copy before Bezae has it, and it moves around between manuscripts. The Didascalia tells a similar story in the 3rd century, so the story itself is older than its place in John.",
+  "dissent": "Hodges, Farstad and Robinson, who favour the Byzantine text, defend it as part of John. Robinson explains its absence by the church reading for Pentecost, which skipped these verses. Augustine already thought it had been removed out of fear that it excused adultery.",
+  "url": "https://en.wikipedia.org/wiki/Jesus_and_the_woman_taken_in_adultery",
+  "moreUrls": [],
+  "note": null
+ },
+ {
+  "id": "comma",
+  "reference": "1 John 5:7-8",
+  "title": "The heavenly witnesses (Johannine Comma)",
+  "testament": "NT",
+  "about": "The clearest statement of the Trinity in the older printed Bibles.",
+  "readings": [
+   {
+    "label": "Short text",
+    "text": "Spirit, water and blood only.",
+    "original": null,
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "Codex Sinaiticus",
+      "dateFrom": 325,
+      "dateTo": 425,
+      "dateText": "4th century (possibly early 5th)",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Codex Vaticanus",
+      "dateFrom": 300,
+      "dateTo": 400,
+      "dateText": "4th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Codex Alexandrinus",
+      "dateFrom": 400,
+      "dateTo": 500,
+      "dateText": "5th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Codex Fuldensis",
+      "dateFrom": 546,
+      "dateTo": 546,
+      "dateText": "546",
+      "type": "translation",
+      "note": "Latin; its prologue discusses the missing clause."
+     },
+     {
+      "name": "Syriac, Coptic, Ethiopic and early Armenian versions",
+      "dateFrom": null,
+      "dateTo": null,
+      "dateText": "several centuries",
+      "type": "translation"
+     }
+    ],
+    "earliestWitnessYear": 300
+   },
+   {
+    "label": "Long text",
+    "text": "\"... in heaven, are father word and spirit.\"",
+    "original": "et tres sunt, qui testimonium dicunt in caelo, pater verbum et spiritus",
+    "language": "Latin",
+    "witnesses": [
+     {
+      "name": "Priscillian (or a follower)",
+      "dateFrom": null,
+      "dateTo": 385,
+      "dateText": "before 385",
+      "type": "church writer",
+      "note": "First undisputed quotation."
+     },
+     {
+      "name": "Freising fragment and León palimpsest",
+      "dateFrom": 400,
+      "dateTo": 700,
+      "dateText": "5th to 7th century",
+      "type": "translation",
+      "note": "Oldest Latin manuscripts with it."
+     },
+     {
+      "name": "Minuscule 629",
+      "dateFrom": 1300,
+      "dateTo": 1500,
+      "dateText": "14th or 15th century",
+      "type": "Greek manuscript",
+      "note": "Oldest Greek manuscript with it."
+     },
+     {
+      "name": "Minuscule 61 (Montfortianus)",
+      "dateFrom": 1520,
+      "dateTo": 1520,
+      "dateText": "about 1520",
+      "type": "Greek manuscript"
+     }
+    ],
+    "earliestWitnessYear": 385
+   }
+  ],
+  "majorityView": "A Latin addition that entered Greek copies very late.",
+  "agreement": "near-unanimous",
+  "explanation": "It grew out of a comment on the three witnesses in the Latin church. Erasmus left it out in his first two editions and added it in 1522, after he was told of a Greek manuscript that had it.",
+  "dissent": "Defenders of the Textus Receptus and the King James Version keep it. They point to Cyprian (died 258), who writes \"And these three are one\"; others read this as his own interpretation of the undisputed verse.",
+  "url": "https://en.wikipedia.org/wiki/Johannine_Comma",
+  "moreUrls": [],
+  "note": "Absence from Sinaiticus, Vaticanus and Alexandrinus is derived from the page's statement that the earliest Greek manuscript with the clause is of the 14th century."
+ },
+ {
+  "id": "deut-32-8",
+  "reference": "Deuteronomy 32:8",
+  "title": "Sons of God or sons of Israel",
+  "testament": "OT",
+  "about": "By whose number did the Most High divide the nations?",
+  "readings": [
+   {
+    "label": "Sons of God",
+    "text": "according to the number of the sons of God",
+    "original": "בני אלוהים",
+    "language": "Hebrew",
+    "witnesses": [
+     {
+      "name": "4QDeut-j (4Q37)",
+      "dateFrom": 50,
+      "dateTo": 50,
+      "dateText": "about AD 50",
+      "type": "Dead Sea Scroll"
+     }
+    ],
+    "earliestWitnessYear": 50
+   },
+   {
+    "label": "Sons or angels (of God)",
+    "text": "\"sons\" or \"angels\" of God",
+    "original": "υἱῶν / ἀγγέλων",
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "Septuagint",
+      "dateFrom": -300,
+      "dateTo": -1,
+      "dateText": "translated in the last centuries BC; manuscripts from the 4th century AD",
+      "type": "translation",
+      "note": "Most manuscripts read \"angels\"; papyrus Fouad 266 (848) reads \"sons\"."
+     }
+    ],
+    "earliestWitnessYear": -300
+   },
+   {
+    "label": "Sons of Israel",
+    "text": "according to the number of the sons of Israel",
+    "original": "בני ישראל",
+    "language": "Hebrew",
+    "witnesses": [
+     {
+      "name": "Masoretic Text",
+      "dateFrom": 900,
+      "dateTo": 1008,
+      "dateText": "medieval codices, 10th century to 1008; the consonantal tradition is older",
+      "type": "Hebrew manuscript tradition"
+     }
+    ],
+    "earliestWitnessYear": 900
+   }
+  ],
+  "majorityView": "\"Sons of God\" is the older reading.",
+  "agreement": "broad",
+  "explanation": "Hendel and others think a scribe changed the line because it sounded polytheistic. Tov notes that only a few letters would be needed if the older text read \"sons of El\". Israel did not yet exist in the story of the divided nations.",
+  "dissent": "We found no scholarly defence of \"sons of Israel\" on an opened page; a popular article stresses only that the next verse speaks of Jacob as the Lord's share. Tigay, cited by Tov, takes \"sons of God\" to mean angels, not gods.",
+  "url": "https://www.thetorah.com/article/the-sons-of-israel-or-god-deuteronomy-32-8",
+  "moreUrls": [
+   "https://library.biblicalarchaeology.org/sidebar/deuteronomy-328/",
+   "https://biblia.com/books/fsb/article/SIDEBAR.DEUTERONOMY328ANDTHESONSOFGOD",
+   "https://biblehub.com/q/how_does_deut._32_8_align_with_ancient_texts.htm",
+   "http://dssenglishbible.com/scroll4Q37.htm"
+  ],
+  "note": null
+ },
+ {
+  "id": "goliath-length",
+  "reference": "1 Samuel 17-18",
+  "title": "The long and the short David story",
+  "testament": "OT",
+  "about": "The Greek Bible lacks 39 of the 88 verses.",
+  "readings": [
+   {
+    "label": "Short version",
+    "text": "Has 17:1-11, 32-40, 42-48a, 49, 51-54.",
+    "original": null,
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "Codex Vaticanus",
+      "dateFrom": 300,
+      "dateTo": 400,
+      "dateText": "4th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Septuagint",
+      "dateFrom": -300,
+      "dateTo": -1,
+      "dateText": "translated in the last centuries BC; manuscripts from the 4th century AD",
+      "type": "translation",
+      "note": "The old Greek translation behind it."
+     }
+    ],
+    "earliestWitnessYear": -300
+   },
+   {
+    "label": "Long version",
+    "text": "Adds 17:12-31, 41, 48b, 50, 55-58 and much of chapter 18.",
+    "original": null,
+    "language": "Hebrew",
+    "witnesses": [
+     {
+      "name": "Masoretic Text",
+      "dateFrom": 900,
+      "dateTo": 1008,
+      "dateText": "medieval codices, 10th century to 1008; the consonantal tradition is older",
+      "type": "Hebrew manuscript tradition"
+     },
+     {
+      "name": "4QSam-a (4Q51)",
+      "dateFrom": -100,
+      "dateTo": -50,
+      "dateText": "about 50 BC, or 100-50 BC",
+      "type": "Dead Sea Scroll",
+      "note": "Lists 17:41 and 18:4-5 among its contents, verses that the short version lacks. This inference is ours, from two opened pages; the scroll is very fragmentary."
+     }
+    ],
+    "earliestWitnessYear": -100
+   }
+  ],
+  "majorityView": "No majority. The Greek translator probably worked from a shorter Hebrew text.",
+  "agreement": "divided",
+  "explanation": "The short text avoids contradictions: in the long text Saul already knows David, then asks who he is. Either the long text joined two stories (addition), or the short text cut out the contradictions (omission).",
+  "dissent": "McCarter and Klein prefer the short text. Wellhausen and Driver thought that it smooths over contradictions. A newer proposal on TheTorah.com says that neither explains everything and that two parallel stories were combined.",
+  "url": "https://thetorah.com/article/why-is-david-and-goliaths-story-40-longer-in-the-mt-than-in-the-lxx",
+  "moreUrls": [
+   "https://biblia.com/bible/gs-netbible/1Sa17.1",
+   "https://en.wikipedia.org/wiki/1_Samuel_17",
+   "http://dssenglishbible.com/scroll4Q51.htm"
+  ],
+  "note": null
+ },
+ {
+  "id": "goliath-height",
+  "reference": "1 Samuel 17:4",
+  "title": "How tall was Goliath?",
+  "testament": "OT",
+  "about": "About 2 metres or about 3 metres.",
+  "readings": [
+   {
+    "label": "Four cubits and a span",
+    "text": "about 6 ft 9 in (2.06 m)",
+    "original": "τεσσάρων πήχεων καὶ σπιθαμῆς",
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "4QSam-a (4Q51)",
+      "dateFrom": -100,
+      "dateTo": -50,
+      "dateText": "about 50 BC, or 100-50 BC",
+      "type": "Dead Sea Scroll"
+     },
+     {
+      "name": "Septuagint",
+      "dateFrom": -300,
+      "dateTo": -1,
+      "dateText": "translated in the last centuries BC; manuscripts from the 4th century AD",
+      "type": "translation"
+     },
+     {
+      "name": "Josephus",
+      "dateFrom": 1,
+      "dateTo": 100,
+      "dateText": "1st century AD",
+      "type": "Jewish writer"
+     },
+     {
+      "name": "Codex Vaticanus",
+      "dateFrom": 300,
+      "dateTo": 400,
+      "dateText": "4th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Codex Alexandrinus",
+      "dateFrom": 400,
+      "dateTo": 500,
+      "dateText": "5th century",
+      "type": "Greek manuscript"
+     }
+    ],
+    "earliestWitnessYear": -300
+   },
+   {
+    "label": "Six cubits and a span",
+    "text": "about 9 ft 9 in (2.97 m)",
+    "original": null,
+    "language": "Hebrew",
+    "witnesses": [
+     {
+      "name": "Masoretic Text",
+      "dateFrom": 900,
+      "dateTo": 1008,
+      "dateText": "medieval codices, 10th century to 1008; the consonantal tradition is older",
+      "type": "Hebrew manuscript tradition"
+     },
+     {
+      "name": "Symmachus",
+      "dateFrom": 200,
+      "dateTo": 300,
+      "dateText": "3rd century AD",
+      "type": "translation"
+     }
+    ],
+    "earliestWitnessYear": 200
+   }
+  ],
+  "majorityView": "Four cubits is older; the number grew in copying.",
+  "agreement": "broad",
+  "explanation": "A scribe's eye may have slipped to the \"six hundred shekels\" in verse 7.",
+  "dissent": "Billington suggests that both numbers mean the same height, given in different cubits. A few think that a larger number was reduced.",
+  "url": "https://en.wikipedia.org/wiki/Goliath",
+  "moreUrls": [
+   "https://en.wikipedia.org/wiki/1_Samuel_17",
+   "https://en.wikipedia.org/wiki/The_Samuel_Scroll",
+   "http://dssenglishbible.com/scroll4Q51.htm"
+  ],
+  "note": null
+ },
+ {
+  "id": "nahash",
+  "reference": "1 Samuel 10:27-11:1",
+  "title": "The lost paragraph about Nahash",
+  "testament": "OT",
+  "about": "Why does the Ammonite king want to gouge out right eyes?",
+  "readings": [
+   {
+    "label": "With the paragraph",
+    "text": "Nahash had already blinded the Gadites and Reubenites in the right eye; 7,000 men escaped to Jabesh-Gilead.",
+    "original": null,
+    "language": "Hebrew",
+    "witnesses": [
+     {
+      "name": "4QSam-a (4Q51)",
+      "dateFrom": -100,
+      "dateTo": -50,
+      "dateText": "about 50 BC, or 100-50 BC",
+      "type": "Dead Sea Scroll"
+     },
+     {
+      "name": "Josephus",
+      "dateFrom": 1,
+      "dateTo": 100,
+      "dateText": "1st century AD",
+      "type": "Jewish writer",
+      "note": "Tells the story, without the 7,000 men."
+     }
+    ],
+    "earliestWitnessYear": -100
+   },
+   {
+    "label": "Without the paragraph",
+    "text": "The siege begins without an explanation.",
+    "original": null,
+    "language": "Hebrew and Greek",
+    "witnesses": [
+     {
+      "name": "Masoretic Text",
+      "dateFrom": 900,
+      "dateTo": 1008,
+      "dateText": "medieval codices, 10th century to 1008; the consonantal tradition is older",
+      "type": "Hebrew manuscript tradition"
+     },
+     {
+      "name": "Septuagint",
+      "dateFrom": -300,
+      "dateTo": -1,
+      "dateText": "translated in the last centuries BC; manuscripts from the 4th century AD",
+      "type": "translation"
+     }
+    ],
+    "earliestWitnessYear": -300
+   }
+  ],
+  "majorityView": "Open. The editors of the scroll and the NRSV treat it as original.",
+  "agreement": "divided",
+  "explanation": "The editors think a scribe jumped from one \"Nahash\" to the next and dropped a paragraph.",
+  "dissent": "Pisano and Rofé defend the shorter Masoretic text. A 2013 study calls the paragraph an interpretive expansion meant to reconcile the story with Judges 21, where the people of Jabesh had been killed.",
+  "url": "https://en.wikipedia.org/wiki/1_Samuel_11",
+  "moreUrls": [
+   "https://orion-bibliography.huji.ac.il/node/58367",
+   "https://orion-bibliography.huji.ac.il/node/63487",
+   "https://www.biblicalarchaeology.org/reviews/qumran-cave-4-xii-1-2-samuel-discoveries-in-the-judaean-desert-series-xvii/",
+   "http://dssenglishbible.com/scroll4Q51.htm"
+  ],
+  "note": null
+ },
+ {
+  "id": "isa-53-11",
+  "reference": "Isaiah 53:11",
+  "title": "The servant sees light",
+  "testament": "OT",
+  "about": "One short word in the song of the suffering servant.",
+  "readings": [
+   {
+    "label": "He shall see light",
+    "text": "he shall see light",
+    "original": "יראה אור",
+    "language": "Hebrew",
+    "witnesses": [
+     {
+      "name": "1QIsa-a",
+      "dateFrom": -125,
+      "dateTo": -125,
+      "dateText": "about 125 BC",
+      "type": "Dead Sea Scroll"
+     },
+     {
+      "name": "1QIsa-b",
+      "dateFrom": -30,
+      "dateTo": 68,
+      "dateText": "30 BC-AD 68",
+      "type": "Dead Sea Scroll",
+      "note": "Usually very close to the Masoretic Text, but not here."
+     },
+     {
+      "name": "4QIsa-d (4Q58)",
+      "dateFrom": 30,
+      "dateTo": 68,
+      "dateText": "AD 30-68",
+      "type": "Dead Sea Scroll",
+      "note": "The word is damaged."
+     },
+     {
+      "name": "Septuagint",
+      "dateFrom": -300,
+      "dateTo": -1,
+      "dateText": "translated in the last centuries BC; manuscripts from the 4th century AD",
+      "type": "translation",
+      "note": "δεῖξαι αὐτῷ φῶς, \"to show him light\"."
+     }
+    ],
+    "earliestWitnessYear": -300
+   },
+   {
+    "label": "He shall see",
+    "text": "he shall see (no object)",
+    "original": "יראה",
+    "language": "Hebrew",
+    "witnesses": [
+     {
+      "name": "Masoretic Text",
+      "dateFrom": 900,
+      "dateTo": 1008,
+      "dateText": "medieval codices, 10th century to 1008; the consonantal tradition is older",
+      "type": "Hebrew manuscript tradition"
+     },
+     {
+      "name": "Aquila",
+      "dateFrom": 100,
+      "dateTo": 200,
+      "dateText": "2nd century AD",
+      "type": "translation"
+     },
+     {
+      "name": "Theodotion",
+      "dateFrom": 1,
+      "dateTo": 100,
+      "dateText": "probably 1st century AD",
+      "type": "translation"
+     },
+     {
+      "name": "Symmachus",
+      "dateFrom": 200,
+      "dateTo": 300,
+      "dateText": "3rd century AD",
+      "type": "translation"
+     },
+     {
+      "name": "Vulgate",
+      "dateFrom": 390,
+      "dateTo": 405,
+      "dateText": "Jerome's translation from the Hebrew, about 390-405",
+      "type": "translation"
+     },
+     {
+      "name": "Peshitta (Old Testament)",
+      "dateFrom": null,
+      "dateTo": 200,
+      "dateText": "by the 2nd century",
+      "type": "translation"
+     }
+    ],
+    "earliestWitnessYear": 1
+   }
+  ],
+  "majorityView": "\"Light\" is older and dropped out by accident.",
+  "agreement": "broad",
+  "explanation": "The word for light looks like the end of the word before it, so a copyist could skip it. Three scrolls and the Greek agree although they belong to different branches.",
+  "dissent": "The ESV and NASB keep the shorter text. All later Jewish Greek translations support it, so the loss, if it was one, happened early.",
+  "url": "https://textandcanon.org/part-5-the-servant-who-sees-light-after-anguish/",
+  "moreUrls": [
+   "https://evangelicaltextualcriticism.blogspot.com/2020/04/he-will-see-light-in-isaiah-5311.html",
+   "https://en.wikipedia.org/wiki/Isaiah_53",
+   "https://en.wikipedia.org/wiki/Jerome"
+  ],
+  "note": null
+ },
+ {
+  "id": "ps-145-nun",
+  "reference": "Psalm 145:13b",
+  "title": "The missing N verse",
+  "testament": "OT",
+  "about": "An alphabet psalm without the letter nun.",
+  "readings": [
+   {
+    "label": "With the nun verse",
+    "text": "\"Faithful is God in His sayings, and Honest in all His works\"",
+    "original": "נאמן אלוהים בדבריו וחסיד בכל מעשיו",
+    "language": "Hebrew",
+    "witnesses": [
+     {
+      "name": "11QPs-a (11Q5)",
+      "dateFrom": 30,
+      "dateTo": 50,
+      "dateText": "AD 30-50",
+      "type": "Dead Sea Scroll"
+     },
+     {
+      "name": "Septuagint",
+      "dateFrom": -300,
+      "dateTo": -1,
+      "dateText": "translated in the last centuries BC; manuscripts from the 4th century AD",
+      "type": "translation"
+     },
+     {
+      "name": "Vulgate",
+      "dateFrom": 386,
+      "dateTo": 389,
+      "dateText": "386-389 (Gallican Psalter, from the Greek)",
+      "type": "translation"
+     },
+     {
+      "name": "Peshitta (Old Testament)",
+      "dateFrom": null,
+      "dateTo": 200,
+      "dateText": "by the 2nd century",
+      "type": "translation"
+     }
+    ],
+    "earliestWitnessYear": -300
+   },
+   {
+    "label": "Without it",
+    "text": "Verse 13 (mem) is followed by verse 14 (samekh).",
+    "original": null,
+    "language": "Hebrew",
+    "witnesses": [
+     {
+      "name": "Masoretic Text",
+      "dateFrom": 900,
+      "dateTo": 1008,
+      "dateText": "medieval codices, 10th century to 1008; the consonantal tradition is older",
+      "type": "Hebrew manuscript tradition"
+     },
+     {
+      "name": "Aquila",
+      "dateFrom": 100,
+      "dateTo": 200,
+      "dateText": "2nd century AD",
+      "type": "translation"
+     },
+     {
+      "name": "Symmachus",
+      "dateFrom": 200,
+      "dateTo": 300,
+      "dateText": "3rd century AD",
+      "type": "translation"
+     },
+     {
+      "name": "Theodotion",
+      "dateFrom": 1,
+      "dateTo": 100,
+      "dateText": "probably 1st century AD",
+      "type": "translation"
+     },
+     {
+      "name": "Rabbi Johanan in the Talmud",
+      "dateFrom": 200,
+      "dateTo": 300,
+      "dateText": "3rd century AD",
+      "type": "Jewish writer",
+      "note": "Asks why the verse is missing."
+     }
+    ],
+    "earliestWitnessYear": 1
+   }
+  ],
+  "majorityView": "Commonly held to be a verse lost in copying; the NRSV and others print it.",
+  "agreement": "contested",
+  "explanation": "Each verse starts with the next letter, so a gap suggests a loss.",
+  "dissent": "Kimelman and others think it was added to fill the gap: apart from the first word it repeats verse 17, it uses a name for God found nowhere else in the psalm, and Psalms 25 and 34 also have imperfect alphabets.",
+  "url": "https://en.wikipedia.org/wiki/Psalm_145",
+  "moreUrls": [
+   "http://dssenglishbible.com/scroll11Q5.htm",
+   "https://en.wikipedia.org/wiki/Vulgate"
+  ],
+  "note": null
+ },
+ {
+  "id": "ps-22-17",
+  "reference": "Psalm 22:17 (22:16)",
+  "title": "Pierced, or like a lion",
+  "testament": "OT",
+  "about": "A difference of one letter with a long history of dispute.",
+  "readings": [
+   {
+    "label": "Like a lion",
+    "text": "like a lion my hands and my feet",
+    "original": "כארי ידי ורגלי",
+    "language": "Hebrew",
+    "witnesses": [
+     {
+      "name": "Masoretic Text",
+      "dateFrom": 900,
+      "dateTo": 1008,
+      "dateText": "medieval codices, 10th century to 1008; the consonantal tradition is older",
+      "type": "Hebrew manuscript tradition",
+      "note": "A minority of its manuscripts has the other reading."
+     }
+    ],
+    "earliestWitnessYear": 900
+   },
+   {
+    "label": "They dug / pierced",
+    "text": "they dug my hands and feet",
+    "original": "ὤρυξαν χεῖράς μου καὶ πόδας",
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "Septuagint",
+      "dateFrom": -300,
+      "dateTo": -1,
+      "dateText": "translated in the last centuries BC; manuscripts from the 4th century AD",
+      "type": "translation"
+     },
+     {
+      "name": "Nahal Hever Psalms",
+      "dateFrom": 50,
+      "dateTo": 100,
+      "dateText": "AD 50-100",
+      "type": "Dead Sea Scroll",
+      "note": "Hebrew כארו; often read as \"they dug\"."
+     }
+    ],
+    "earliestWitnessYear": -300
+   },
+   {
+    "label": "They bound",
+    "text": "they have bound my hands and feet",
+    "original": null,
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "Aquila",
+      "dateFrom": 100,
+      "dateTo": 200,
+      "dateText": "2nd century AD",
+      "type": "translation",
+      "note": "His second version; his first had \"they disfigured\"."
+     },
+     {
+      "name": "Symmachus",
+      "dateFrom": 200,
+      "dateTo": 300,
+      "dateText": "3rd century AD",
+      "type": "translation"
+     }
+    ],
+    "earliestWitnessYear": 100
+   }
+  ],
+  "majorityView": "No agreement. The Hebrew of the Masoretic Text lacks a verb, and the word in the scroll is not normal Hebrew.",
+  "agreement": "divided",
+  "explanation": "The letters yod and waw look alike, so one reading can come from the other.",
+  "dissent": "Strawn defends \"like a lion\", since lions appear elsewhere in the psalm. Critics add that the Nahal Hever scribe makes other spelling mistakes in the same line. Craigie reads \"were exhausted\", Vall \"they bound\".",
+  "url": "https://en.wikipedia.org/wiki/They_have_pierced_my_hands_and_my_feet",
+  "moreUrls": [
+   "http://dssenglishbible.com/scrollnhpsalms.htm",
+   "http://dssenglishbible.com/scroll4Q88.htm"
+  ],
+  "note": "4QPs-f (4Q88, 100-25 BC) contains the verse, but the deciding letter is lost."
+ },
+ {
+  "id": "jeremiah-length",
+  "reference": "Book of Jeremiah",
+  "title": "Two editions of Jeremiah",
+  "testament": "OT",
+  "about": "The Greek book is about one eighth shorter and ordered differently.",
+  "readings": [
+   {
+    "label": "Shorter edition",
+    "text": "About one eighth shorter; the oracles against the nations stand in another place.",
+    "original": null,
+    "language": "Hebrew and Greek",
+    "witnesses": [
+     {
+      "name": "Septuagint",
+      "dateFrom": -300,
+      "dateTo": -1,
+      "dateText": "translated in the last centuries BC; manuscripts from the 4th century AD",
+      "type": "translation"
+     },
+     {
+      "name": "4QJer-b (4Q71)",
+      "dateFrom": -250,
+      "dateTo": -150,
+      "dateText": "250-150 BC",
+      "type": "Dead Sea Scroll",
+      "note": "Short and ordered like the Greek in chapter 10."
+     },
+     {
+      "name": "4QJer-d (4Q72a)",
+      "dateFrom": -250,
+      "dateTo": -150,
+      "dateText": "250-150 BC",
+      "type": "Dead Sea Scroll",
+      "note": "Shorter in several details."
+     }
+    ],
+    "earliestWitnessYear": -300
+   },
+   {
+    "label": "Longer edition",
+    "text": "The text of Jewish and western Christian Bibles.",
+    "original": null,
+    "language": "Hebrew",
+    "witnesses": [
+     {
+      "name": "Masoretic Text",
+      "dateFrom": 900,
+      "dateTo": 1008,
+      "dateText": "medieval codices, 10th century to 1008; the consonantal tradition is older",
+      "type": "Hebrew manuscript tradition"
+     }
+    ],
+    "earliestWitnessYear": 900
+   }
+  ],
+  "majorityView": "The short edition is older; the long one grew from it or from a close relative.",
+  "agreement": "broad",
+  "explanation": "Both kinds of Hebrew text were found in the same cave, so the difference was not made by the Greek translator.",
+  "dissent": "Tov's article points to David Noel Freedman (\"Caution: Bible Critic at Work\") for a counter-view, which we could not open. The two short scrolls preserve only parts of chapters 9-10 and 43, so they cannot prove a complete short edition.",
+  "url": "https://en.wikipedia.org/wiki/Book_of_Jeremiah",
+  "moreUrls": [
+   "https://library.biblicalarchaeology.org/article/the-book-of-jeremiah-a-work-in-progress/",
+   "http://dssenglishbible.com/scroll4Q71.htm",
+   "http://dssenglishbible.com/scroll4Q72a.htm"
+  ],
+  "note": "The remark about the small extent of the two scrolls is ours, from their listed contents (9:23-10:21 and 43:2-10)."
+ },
+ {
+  "id": "john-1-18",
+  "reference": "John 1:18",
+  "title": "The only Son, or the only God",
+  "testament": "NT",
+  "about": "Is Jesus called God at the end of the prologue?",
+  "readings": [
+   {
+    "label": "Only God",
+    "text": "the only God",
+    "original": "μονογενὴς θεός",
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "Papyrus 66",
+      "dateFrom": 200,
+      "dateTo": 400,
+      "dateText": "about 200, or 4th century",
+      "type": "papyrus"
+     },
+     {
+      "name": "Papyrus 75",
+      "dateFrom": 200,
+      "dateTo": 400,
+      "dateText": "early 3rd century, or 4th century",
+      "type": "papyrus"
+     },
+     {
+      "name": "Codex Sinaiticus",
+      "dateFrom": 325,
+      "dateTo": 425,
+      "dateText": "4th century (possibly early 5th)",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Codex Vaticanus",
+      "dateFrom": 300,
+      "dateTo": 400,
+      "dateText": "4th century",
+      "type": "Greek manuscript"
+     }
+    ],
+    "earliestWitnessYear": 200
+   },
+   {
+    "label": "Only Son",
+    "text": "the only Son",
+    "original": "ὁ μονογενὴς υἱός",
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "Codex Alexandrinus",
+      "dateFrom": 400,
+      "dateTo": 500,
+      "dateText": "5th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Byzantine majority",
+      "dateFrom": null,
+      "dateTo": null,
+      "dateText": "medieval majority text",
+      "type": "Greek manuscripts"
+     }
+    ],
+    "earliestWitnessYear": 400
+   }
+  ],
+  "majorityView": "\"God\" is older according to most modern scholars.",
+  "agreement": "broad",
+  "explanation": "\"Only Son\" is a common phrase in John, so a copyist would more easily change \"God\" to \"Son\" than the reverse (Carson).",
+  "dissent": "Opinions are divided: \"Son\" has more manuscripts and a wider spread among text types, while \"God\" is mostly Alexandrian.",
+  "url": "https://en.wikipedia.org/wiki/John_1:18",
+  "moreUrls": [
+   "https://en.wikipedia.org/wiki/Monogen%C4%93s"
+  ],
+  "note": null
+ },
+ {
+  "id": "luke-22-43",
+  "reference": "Luke 22:43-44",
+  "title": "Sweat like drops of blood",
+  "testament": "NT",
+  "about": "An angel and the agony in the garden.",
+  "readings": [
+   {
+    "label": "Verses absent",
+    "text": "No angel, no sweat like blood.",
+    "original": null,
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "Papyrus 69",
+      "dateFrom": 200,
+      "dateTo": 300,
+      "dateText": "3rd century",
+      "type": "papyrus"
+     },
+     {
+      "name": "Papyrus 75",
+      "dateFrom": 200,
+      "dateTo": 400,
+      "dateText": "early 3rd century, or 4th century",
+      "type": "papyrus"
+     },
+     {
+      "name": "Codex Vaticanus",
+      "dateFrom": 300,
+      "dateTo": 400,
+      "dateText": "4th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Codex Alexandrinus",
+      "dateFrom": 400,
+      "dateTo": 500,
+      "dateText": "5th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Codex Washingtonianus",
+      "dateFrom": 375,
+      "dateTo": 500,
+      "dateText": "late 4th or early 5th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Syriac Sinaiticus",
+      "dateFrom": 300,
+      "dateTo": 400,
+      "dateText": "4th century",
+      "type": "translation"
+     }
+    ],
+    "earliestWitnessYear": 200
+   },
+   {
+    "label": "Verses present",
+    "text": "An angel strengthens him; his sweat falls like drops of blood.",
+    "original": null,
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "Justin",
+      "dateFrom": 160,
+      "dateTo": 160,
+      "dateText": "about 160",
+      "type": "church writer"
+     },
+     {
+      "name": "Irenaeus",
+      "dateFrom": 180,
+      "dateTo": 184,
+      "dateText": "about 180",
+      "type": "church writer"
+     },
+     {
+      "name": "Uncial 0171",
+      "dateFrom": 175,
+      "dateTo": 325,
+      "dateText": "about 300; some date it to the late 2nd or early 3rd century",
+      "type": "Greek manuscript",
+      "note": "Begins at 22:44, so only verse 44 is preserved."
+     },
+     {
+      "name": "Codex Sinaiticus, first hand",
+      "dateFrom": 325,
+      "dateTo": 425,
+      "dateText": "4th century (possibly early 5th)",
+      "type": "Greek manuscript",
+      "note": "A first corrector marked them for removal; a second restored them."
+     },
+     {
+      "name": "Codex Bezae",
+      "dateFrom": 400,
+      "dateTo": 600,
+      "dateText": "5th or 6th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Vulgate",
+      "dateFrom": 383,
+      "dateTo": 383,
+      "dateText": "383",
+      "type": "translation"
+     },
+     {
+      "name": "Peshitta",
+      "dateFrom": 400,
+      "dateTo": 435,
+      "dateText": "New Testament: early 5th century",
+      "type": "translation"
+     }
+    ],
+    "earliestWitnessYear": 160
+   },
+   {
+    "label": "Verses moved",
+    "text": "After Matthew 26:39.",
+    "original": null,
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "Family 13",
+      "dateFrom": null,
+      "dateTo": null,
+      "dateText": "medieval minuscules",
+      "type": "Greek manuscripts"
+     }
+    ],
+    "earliestWitnessYear": null
+   }
+  ],
+  "majorityView": "Usually judged an early addition; editions print it in double brackets.",
+  "agreement": "contested",
+  "explanation": "Metzger and Ehrman think it was added to show, against those who denied it, that Jesus truly suffered.",
+  "dissent": "Lincoln Blumell argues for deliberate removal: every witness from the 2nd century knows the verses, and copies without them appear only in the 3rd.",
+  "url": "https://en.wikipedia.org/wiki/Luke_22:43%E2%80%9344",
+  "moreUrls": [
+   "https://en.wikipedia.org/wiki/Uncial_0171",
+   "https://en.wikipedia.org/wiki/Papyrus_69"
+  ],
+  "note": null
+ },
+ {
+  "id": "acts-8-37",
+  "reference": "Acts 8:37",
+  "title": "The confession of the Ethiopian",
+  "testament": "NT",
+  "about": "\"I believe that Jesus Christ is the Son of God.\"",
+  "readings": [
+   {
+    "label": "Verse absent",
+    "text": "Verse 36 is followed by 38.",
+    "original": null,
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "Papyrus 45",
+      "dateFrom": 200,
+      "dateTo": 300,
+      "dateText": "3rd century",
+      "type": "papyrus"
+     },
+     {
+      "name": "Papyrus 74",
+      "dateFrom": 600,
+      "dateTo": 700,
+      "dateText": "7th century",
+      "type": "papyrus"
+     },
+     {
+      "name": "Codex Sinaiticus",
+      "dateFrom": 325,
+      "dateTo": 425,
+      "dateText": "4th century (possibly early 5th)",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Codex Vaticanus",
+      "dateFrom": 300,
+      "dateTo": 400,
+      "dateText": "4th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Codex Alexandrinus",
+      "dateFrom": 400,
+      "dateTo": 500,
+      "dateText": "5th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Codex Ephraemi",
+      "dateFrom": 400,
+      "dateTo": 500,
+      "dateText": "5th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Peshitta",
+      "dateFrom": 400,
+      "dateTo": 435,
+      "dateText": "New Testament: early 5th century",
+      "type": "translation"
+     }
+    ],
+    "earliestWitnessYear": 200
+   },
+   {
+    "label": "Verse present",
+    "text": "\"If you believe with all your heart, you may.\" ... \"I believe that Jesus Christ is the Son of God.\"",
+    "original": null,
+    "language": "Greek and Latin",
+    "witnesses": [
+     {
+      "name": "Irenaeus",
+      "dateFrom": 180,
+      "dateTo": 184,
+      "dateText": "about 180",
+      "type": "church writer"
+     },
+     {
+      "name": "Cyprian",
+      "dateFrom": 250,
+      "dateTo": 258,
+      "dateText": "about 250",
+      "type": "church writer"
+     },
+     {
+      "name": "Codex Laudianus",
+      "dateFrom": 500,
+      "dateTo": 700,
+      "dateText": "6th or 7th century",
+      "type": "Greek manuscript",
+      "note": "Oldest Greek manuscript with the verse."
+     },
+     {
+      "name": "Vulgate",
+      "dateFrom": 384,
+      "dateTo": 400,
+      "dateText": "late 4th century; outside the Gospels the reviser is unknown",
+      "type": "translation"
+     }
+    ],
+    "earliestWitnessYear": 180
+   }
+  ],
+  "majorityView": "An early addition from baptismal practice.",
+  "agreement": "near-unanimous",
+  "explanation": "Copyists supplied the confession that they expected before a baptism. Erasmus took it from the margin of a manuscript, and it passed into the King James Version.",
+  "dissent": "J. A. Alexander (1857) held it to be genuine and thought that scribes dropped it when it became usual to delay baptism.",
+  "url": "https://en.wikipedia.org/wiki/Acts_8",
+  "moreUrls": [
+   "https://en.wikipedia.org/wiki/List_of_New_Testament_verses_not_included_in_modern_English_translations",
+   "https://en.wikipedia.org/wiki/Confession_of_the_Ethiopian_Eunuch",
+   "https://en.wikipedia.org/wiki/Papyrus_45",
+   "https://en.wikipedia.org/wiki/Papyrus_74",
+   "https://en.wikipedia.org/wiki/Vulgate"
+  ],
+  "note": null
+ },
+ {
+  "id": "1tim-3-16",
+  "reference": "1 Timothy 3:16",
+  "title": "Who, or God, was revealed in the flesh",
+  "testament": "NT",
+  "about": "Two small strokes turn \"who\" into \"God\" in the old script.",
+  "readings": [
+   {
+    "label": "Who was revealed",
+    "text": "he who was manifested",
+    "original": "ὅς ἐφανερώθη",
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "Codex Sinaiticus, first hand",
+      "dateFrom": 325,
+      "dateTo": 425,
+      "dateText": "4th century (possibly early 5th)",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Codex Alexandrinus, first hand",
+      "dateFrom": 400,
+      "dateTo": 500,
+      "dateText": "5th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Codex Ephraemi, first hand",
+      "dateFrom": 400,
+      "dateTo": 500,
+      "dateText": "5th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Origen (Latin)",
+      "dateFrom": 200,
+      "dateTo": 253,
+      "dateText": "3rd century; survives in Latin",
+      "type": "church writer"
+     }
+    ],
+    "earliestWitnessYear": 200
+   },
+   {
+    "label": "Which was revealed",
+    "text": "which was manifested",
+    "original": "ὅ ἐφανερώθη",
+    "language": "Greek and Latin",
+    "witnesses": [
+     {
+      "name": "Codex Claromontanus, first hand",
+      "dateFrom": 500,
+      "dateTo": 600,
+      "dateText": "6th century",
+      "type": "Greek manuscript"
+     },
+     {
+      "name": "Vulgate",
+      "dateFrom": 384,
+      "dateTo": 400,
+      "dateText": "late 4th century; outside the Gospels the reviser is unknown",
+      "type": "translation"
+     }
+    ],
+    "earliestWitnessYear": 384
+   },
+   {
+    "label": "God was revealed",
+    "text": "God was manifested",
+    "original": "θεός ἐφανερώθη",
+    "language": "Greek",
+    "witnesses": [
+     {
+      "name": "Gregory of Nyssa",
+      "dateFrom": 300,
+      "dateTo": 400,
+      "dateText": "4th century",
+      "type": "church writer"
+     },
+     {
+      "name": "Codex Athous Lavrensis",
+      "dateFrom": 850,
+      "dateTo": 950,
+      "dateText": "late 9th or early 10th century",
+      "type": "Greek manuscript",
+      "note": "Among the oldest manuscripts with it in the first hand."
+     },
+     {
+      "name": "Byzantine majority",
+      "dateFrom": null,
+      "dateTo": null,
+      "dateText": "medieval majority text",
+      "type": "Greek manuscripts"
+     },
+     {
+      "name": "Correctors of Sinaiticus, Alexandrinus and Ephraemi",
+      "dateFrom": null,
+      "dateTo": null,
+      "dateText": "later; in Sinaiticus 12th century",
+      "type": "correction"
+     }
+    ],
+    "earliestWitnessYear": 300
+   }
+  ],
+  "majorityView": "\"Who\" is original.",
+  "agreement": "near-unanimous",
+  "explanation": "ΟΣ (who) was misread as ΘΣ, the short form of \"God\", or changed on purpose to give the verbs a subject. Ehrman suspects a point against those who denied Christ's divinity.",
+  "dissent": "Supporters of the Textus Receptus still defend \"God\". Woide disputed that Alexandrinus first read \"who\".",
+  "url": "https://en.wikipedia.org/wiki/God_manifested_in_the_flesh",
+  "moreUrls": [
+   "https://en.wikipedia.org/wiki/Textual_variants_in_the_New_Testament",
+   "https://en.wikipedia.org/wiki/Vulgate"
+  ],
+  "note": null
+ }
+]

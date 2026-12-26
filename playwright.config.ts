@@ -1,39 +1,21 @@
-import { defineConfig } from '@playwright/test';
-import { createE2EEnvironment, getE2EBaseURL } from '@/scripts/e2e/environment';
+import { defineConfig, devices } from "@playwright/test";
 
-const baseURL = getE2EBaseURL();
-const e2eEnvironment = createE2EEnvironment(baseURL);
-const port = Number(new URL(baseURL).port);
-const workers = process.env.PLAYWRIGHT_WORKERS
-  ? Number(process.env.PLAYWRIGHT_WORKERS)
-  : process.env.CI
-    ? 1
-    : 1;
-
-Object.assign(process.env, e2eEnvironment);
+const port = process.env.PORT ?? "4173";
+const url = `http://localhost:${port}/historical-source-atlas/`;
 
 export default defineConfig({
-  tsconfig: './playwright.tsconfig.json',
-  globalSetup: './scripts/e2e/global-setup.ts',
-  globalTeardown: './scripts/e2e/global-teardown.ts',
-  testDir: '.',
-  testMatch: '**/*.e2e.spec.ts',
-  timeout: 120_000,
-  workers,
-  use: {
-    baseURL,
-    channel: 'chrome',
-  },
+  testDir: "test/browser",
+  timeout: 20_000,
+  forbidOnly: Boolean(process.env.CI),
+  use: { baseURL: url, actionTimeout: 5_000 },
+  projects: [
+    { name: "desktop", use: { ...devices["Desktop Chrome"] } },
+    { name: "phone", use: { ...devices["Pixel 7"] } },
+  ],
   webServer: {
-    command: `./scripts/e2e/start-playwright-server.sh ${port}`,
-    env: {
-      ...e2eEnvironment,
-      PLAYWRIGHT_TEST: '1',
-    },
-    port,
-    timeout: 180_000,
+    command: "bun run preview",
+    env: { PORT: port },
+    url,
     reuseExistingServer: false,
-    stdout: 'pipe',
-    stderr: 'pipe',
   },
 });

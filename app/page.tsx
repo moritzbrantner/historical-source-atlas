@@ -1,13 +1,17 @@
-import { redirect } from 'next/navigation';
+import type { Metadata } from "next";
 
-import { StaticRedirectPage } from '@/components/static-redirect-page';
-import { routing, withLocalePath } from '@/i18n/routing';
-import { isGithubPagesBuild } from '@/src/runtime/build-target';
+import { WebOfLinks } from "../components/web-of-links";
+import { sourceById, sourceCards } from "../lib/atlas";
+import { links, threads } from "../lib/records";
+import { t } from "../lib/text";
 
-export default function RootRedirectPage() {
-  if (isGithubPagesBuild) {
-    return <StaticRedirectPage href={`./${routing.defaultLocale}/atlas/`} />;
-  }
+export const metadata: Metadata = { title: { absolute: t.site }, description: t.description };
 
-  redirect(withLocalePath('/atlas', routing.defaultLocale));
+export default function Page() {
+  // The search text stays out: this page does not search, and it would double the download.
+  const sources = sourceCards().map(({ text: _text, ...card }) => ({
+    ...card,
+    summary: sourceById.get(card.id)!.summary,
+  }));
+  return <WebOfLinks sources={sources} links={links} threads={threads} />;
 }

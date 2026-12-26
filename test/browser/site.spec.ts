@@ -1,0 +1,204 @@
+import { type Page, expect, test } from "@playwright/test";
+
+const problems = new WeakMap<Page, string[]>();
+
+test.beforeEach(({ page }) => {
+  const found: string[] = [];
+  problems.set(page, found);
+  page.on("pageerror", (error) => found.push(error.message));
+  page.on("console", (message) => {
+    if (message.type() === "error") found.push(message.text());
+  });
+});
+
+async function expectSound(page: Page) {
+  expect(problems.get(page)).toEqual([]);
+  const overflow = await page.evaluate(
+    () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+  );
+  expect(overflow).toBeLessThanOrEqual(0);
+}
+test.afterEach(({ page }) => expectSound(page));
+
+test.describe.configure({ mode: "parallel" });
+
+const figures = (page: Page) => page.getByRole("status").first();
+
+test("a source in the chart shows its links, then its own page", async ({ page }) => {
+  await page.goto("./");
+  await expect(page.locator(".arc-on")).toHaveCount(4);
+  await page.getByRole("button", { name: "Rosetta Stone", exact: true }).click();
+  await expect(page).toHaveURL(/\?source=rosetta-stone$/);
+  await expect(page.getByRole("heading", { level: 2, name: "Rosetta Stone" })).toBeInViewport();
+  const links = await page.locator(".arc-on").count();
+  expect(links).toBeGreaterThan(2);
+  await page.getByRole("link", { name: "Open its page" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Rosetta Stone" })).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: `${links} links to other sources` }),
+  ).toBeVisible();
+});
+
+test("the chart works from the keyboard and the search box", async ({ page }) => {
+  await page.goto("./?view=map");
+  await page.getByRole("button", { name: "Mesha Stele (Moabite Stone)" }).press("Enter");
+  await expect(page).toHaveURL(/source=mesha-stele/);
+  await page.getByLabel("Find a source").fill("ashoka");
+  await page.getByLabel("Find a source").press("Enter");
+  await expect(page).toHaveURL(/source=(kandahar-bilingual|ashoka-edicts)/);
+});
+
+test("only documented links are left when asked", async ({ page }) => {
+  await page.goto("./");
+  await page.getByRole("switch", { name: "Documented links only" }).click();
+  await expect(page.getByRole("heading", { name: "Rivals disagree: 3 links" })).toBeVisible();
+  await expect(page.locator(".arc-on")).toHaveCount(3);
+});
+
+test("sources can be searched by what is claimed about them", async ({ page }) => {
+  await page.goto("sources/");
+  await expect(page.getByRole("status")).toHaveText("66 sources");
+  await page.getByRole("searchbox", { name: "Search" }).fill("halley");
+  await expect(page.getByRole("status")).toHaveText(/^[2-9] of 66 sources$/);
+  await expect(page.getByRole("link", { name: "Bayeux Tapestry" })).toBeVisible();
+  await page.getByRole("searchbox", { name: "Search" }).fill("zzz");
+  await expect(page.getByText("No source matches.")).toBeVisible();
+  await page.getByRole("searchbox", { name: "Search" }).fill("");
+  await page.getByLabel("Kind").selectOption("archive");
+  await expect(page).toHaveURL(/\?kind=archive$/);
+  await expect(page.getByRole("link", { name: "Amarna Letters" })).toBeVisible();
+});
+
+test("the travels of a source can be followed", async ({ page }) => {
+  await page.goto("sources/leningrad-codex/");
+  const map = page.getByRole("img", { name: /Map of its travels/ });
+  await expect(map).toHaveAccessibleName(/Fustat/);
+  await page.getByRole("button", { name: /^1935/ }).click();
+  await expect(map).toHaveAccessibleName(/Leipzig/);
+});
+
+test("the papyri fill up with the years and depend on whose dates count", async ({ page }) => {
+  await page.goto("infographics/papyri/");
+  await expect(figures(page)).toContainText("53%");
+  await page.getByRole("slider", { name: "Year" }).press("Home");
+  await expect(page).toHaveURL(/year=100/);
+  await expect(figures(page)).toContainText("0%");
+  await page.goto("infographics/papyri/?year=200");
+  await expect(figures(page)).toContainText("under 1%");
+  await page.getByLabel("Dates from").selectOption("earliest");
+  await expect(figures(page)).toContainText("43%");
+  await page.getByRole("button", { name: "John", exact: true }).click();
+  await page.getByRole("region", { name: "John" }).getByRole("button", { name: "P52" }).click();
+  await expect(page.getByRole("region", { name: "P52" })).toContainText("John 18:31–33");
+  await expect(page.getByRole("region", { name: "P52" })).toContainText("125 to 175");
+});
+
+test("playing moves the year until it is paused", async ({ page }) => {
+  await page.goto("infographics/papyri/");
+  await page.getByRole("button", { name: "Play" }).click();
+  await expect(page).toHaveURL(/year=350/);
+  await page.getByRole("button", { name: "Pause" }).click();
+  await expect(page.getByRole("button", { name: "Play" })).toBeVisible();
+});
+
+test("a work in the gap chart explains its copies", async ({ page }) => {
+  await page.goto("infographics/first-copies/");
+  await page.getByRole("button", { name: /^Herodotus, Histories/ }).click();
+  const note = page.getByRole("region", { name: "Herodotus, Histories" });
+  await expect(note).toContainText("Caution: The date of the earliest scrap is disputed");
+  await page.getByLabel("Sort by").selectOption("age");
+  await expect(page.locator("button.gap-row").first()).toContainText("Gilgamesh");
+});
+
+test("the century line counts the copies before it", async ({ page }) => {
+  await page.goto("infographics/medieval-pile/");
+  await expect(figures(page)).toContainText("102 of 5,677 up to the 4th century");
+  await page.getByRole("button", { name: /^18th century/ }).click();
+  await expect(figures(page)).toContainText("5,677 of 5,677 up to the 18th century");
+});
+
+test("each scroll names itself, also from the keyboard", async ({ page }) => {
+  await page.goto("infographics/desert-scrolls/");
+  const first = page.getByRole("button", { name: /^4Q1 Genesis-Exodus/ }).first();
+  await first.focus();
+  await page.keyboard.press("ArrowRight");
+  await page.keyboard.press("ArrowLeft");
+  await page.keyboard.press("Enter");
+  await expect(page.getByRole("heading", { name: /^4Q1 Genesis-Exodus/ })).toBeVisible();
+  // It holds two books, so it lights up twice.
+  await expect(page.locator('.scrolls [aria-pressed="true"]')).toHaveCount(2);
+});
+
+test("a reading loses its oldest witness when its kind is switched off", async ({ page }) => {
+  await page.goto("infographics/variants/");
+  const longer = page.getByRole("region", { name: "Longer ending, 16:9-20" });
+  await expect(longer).toContainText("Oldest dated witness: Tatian");
+  await page.getByRole("button", { name: "Writers who quote it" }).click();
+  await expect(longer).toContainText("Oldest witness left: Vulgate");
+  await expect(page).toHaveURL(/without=writers/);
+  await page
+    .getByLabel("Passage")
+    .selectOption({ label: "John 7:53-8:11: The woman caught in adultery" });
+  await expect(page.getByRole("region", { name: "Passage absent" })).toContainText("Papyrus 66");
+});
+
+test("a square in the canon chart says why", async ({ page }) => {
+  await page.goto("infographics/canon/");
+  await page.getByRole("button", { name: "Shepherd of Hermas in Muratorian fragment" }).click();
+  await expect(page.getByText("Shepherd of Hermas: outside the canon.")).toBeVisible();
+  await expect(page.getByText("May be read privately")).toBeVisible();
+});
+
+test("the theme is remembered", async ({ page }) => {
+  await page.emulateMedia({ colorScheme: "dark" });
+  await page.goto("./");
+  await expect(page.locator("html")).toHaveClass(/dark/);
+  await page.getByRole("switch", { name: "Theme" }).click();
+  await page.reload();
+  await expect(page.locator("html")).not.toHaveClass(/dark/);
+});
+
+test("a broken query shows the default", async ({ page }) => {
+  await page.goto("./?thread=nope&source=nope&view=nope");
+  await expect(page.getByRole("heading", { name: "Rivals disagree: 4 links" })).toBeVisible();
+  await page.goto("infographics/papyri/?year=9999&dates=nope&show=Matthew%2099");
+  await expect(figures(page)).toContainText("53%");
+  await expect(page.getByText("Select a book, a chapter")).toBeVisible();
+});
+
+test("addresses of the first version still lead somewhere", async ({ page }) => {
+  await page.goto("en/atlas/sources/rosetta-stone/");
+  await expect(page).toHaveURL(/\/historical-source-atlas\/sources\/rosetta-stone\/$/);
+  await page.goto("de/atlas/");
+  await expect(page).toHaveURL(/\/historical-source-atlas\/$/);
+});
+
+test("an unknown address says so", async ({ page }) => {
+  await page.goto("nowhere/");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("There is no page here");
+  // The browser itself reports the missing page as an error.
+  problems.get(page)!.length = 0;
+});
+
+test("every page is sound", async ({ page }) => {
+  for (const path of [
+    "infographics/",
+    "infographics/rival-tellings/",
+    "method/",
+    "sources/?view=map",
+  ]) {
+    await page.goto(path);
+    await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+    await expectSound(page);
+  }
+});
+
+test("a page has its content before any script runs", async ({ browser, baseURL }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false, baseURL });
+  const page = await context.newPage();
+  await page.goto("./");
+  await expect(page.getByRole("heading", { name: "Rivals disagree: 4 links" })).toBeVisible();
+  await page.goto("infographics/variants/");
+  await expect(page.getByRole("region", { name: "Ends at 16:8" })).toBeVisible();
+  await context.close();
+});

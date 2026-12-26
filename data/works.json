@@ -1,0 +1,997 @@
+[
+ {
+  "id": "gilgamesh",
+  "work": "Epic of Gilgamesh (Babylonian versions)",
+  "author": null,
+  "composedStart": -1800,
+  "composedEnd": null,
+  "composedBasis": "Old Babylonian version, 18th century BCE; the Standard Babylonian version is later and is given no firm date in the sources used. Earlier Sumerian poems are separate works",
+  "earliestWitness": {
+   "name": "Old Babylonian tablets, including the pair in Philadelphia and Yale",
+   "startYear": -1800,
+   "endYear": -1700,
+   "extent": "Eleven pieces; several disconnected episodes in a little over 600 lines"
+  },
+  "earliestNearCompleteWitness": null,
+  "witnessCount": 218,
+  "countBasis": "Pieces of the Babylonian poem of all periods, as used by A. R. George in his 2003 edition (R. Campbell Thompson's earlier edition used 112). Many are small fragments",
+  "countAsOf": 2003,
+  "howSurvived": "Clay tablets, many from the seventh-century BCE royal library at Nineveh; read again from the 1870s after a long break in transmission.",
+  "singleManuscript": "no",
+  "note": "No complete copy exists. George puts the Standard Babylonian poem at about two-thirds recovered, of roughly 3,600 lines. He also stresses that there is no single epic: parts of different versions survive. New pieces have been identified since 2003, so the count is a minimum.",
+  "urls": [
+   "https://assets.cambridge.org/97805218/80947/excerpt/9780521880947_excerpt.pdf",
+   "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh"
+  ],
+  "caution": null
+ },
+ {
+  "id": "iliad",
+  "work": "Iliad",
+  "author": "Homer (traditional)",
+  "composedStart": -750,
+  "composedEnd": -650,
+  "composedBasis": "Late eighth or early seventh century BCE is the common estimate; disputed",
+  "earliestWitness": {
+   "name": "Ptolemaic papyri",
+   "startYear": -300,
+   "endYear": -200,
+   "extent": "Fragments; the oldest papyri are third century BCE"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Venetus A (Marcianus gr. 454, now 822)",
+   "startYear": 900,
+   "endYear": 1000
+  },
+  "witnessCount": 1757,
+  "countBasis": "1,569 papyri catalogued by M. L. West (2001) plus 188 medieval items listed by T. W. Allen (1931), added together by Clay Jones. Most papyri are fragments. The two parts were compiled 70 years apart. Excludes 142 Homeric papyri such as glossaries and 47 quoting papyri that West lists separately",
+  "countAsOf": 2001,
+  "howSurvived": "Copied through antiquity and in Byzantium; finds in Egypt preserved many ancient pieces.",
+  "singleManuscript": "no",
+  "note": "The older figure of 643, still common in popular charts, is out of date. Early papyri contain extra lines and lack others, so they show variation as well as age. Venetus A is described as the oldest complete text; the tenth-century manuscript D (Laurentianus 32.15) is of similar age.",
+  "urls": [
+   "https://www.equip.org/articles/the-bibliographical-test-updated/",
+   "https://chs.harvard.edu/homer-the-papyri-introduction/",
+   "https://en.wikipedia.org/wiki/Venetus_A",
+   "https://en.wikipedia.org/wiki/Homer"
+  ],
+  "caution": null
+ },
+ {
+  "id": "sappho",
+  "work": "Poems",
+  "author": "Sappho",
+  "composedStart": -630,
+  "composedEnd": -570,
+  "composedBasis": "Author's lifetime, not a date for the work itself",
+  "earliestWitness": {
+   "name": "Cologne papyrus and the Florence potsherd (fragment 2)",
+   "startYear": -300,
+   "endYear": -100,
+   "extent": "Parts of a few poems; the Cologne papyrus is dated to the early third century BCE, the potsherd to the third or second"
+  },
+  "earliestNearCompleteWitness": null,
+  "witnessCount": 24,
+  "countBasis": "Published papyri that carry text of Sappho, up to 2014; eight more carry commentary or related matter. Quotations by later writers are not counted",
+  "countAsOf": 2014,
+  "howSurvived": "The collected poems were lost in the Middle Ages. Quotations in other authors and finds in Egypt since 1879 are what remain.",
+  "singleManuscript": "no",
+  "note": "About 650 of an estimated 10,000 lines survive, and only one poem, the Ode to Aphrodite, is known to be complete. No near-complete copy exists.",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Sappho",
+   "https://en.wikipedia.org/wiki/Poetry_of_Sappho",
+   "https://classics-at.chs.harvard.edu/classics4-jurgen-hammerstaedt-discovery-and-textual-constitution/"
+  ],
+  "caution": null
+ },
+ {
+  "id": "sophocles",
+  "work": "Seven surviving tragedies",
+  "author": "Sophocles",
+  "composedStart": -497,
+  "composedEnd": -405,
+  "composedBasis": "Author's lifetime, not a date for the work itself",
+  "earliestWitness": {
+   "name": "Papyrus fragments",
+   "startYear": -300,
+   "endYear": -200,
+   "extent": "Some fragments from the third century BCE"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Laurentianus 32.9 (L)",
+   "startYear": 940,
+   "endYear": 960
+  },
+  "witnessCount": 193,
+  "countBasis": "Manuscripts of the tragedies, from A. Turyn's study as cited by Clay Jones. Papyri do not appear to be included",
+  "countAsOf": 1970,
+  "howSurvived": "Seven plays were copied in Byzantium; the rest are known from fragments and quotations.",
+  "singleManuscript": "no",
+  "note": "Laurentianus 32.9 also holds the earliest extensive text of Aeschylus. P. J. Finglass notes that other medieval copies do not all descend from it, so they still matter.",
+  "urls": [
+   "https://www.equip.org/articles/the-bibliographical-test-updated/",
+   "https://www.cambridge.org/core/journals/new-surveys-in-the-classics/article/abs/3-survival-and-rediscovery/43738625E28831FCC14BD68ADA915339",
+   "https://en.wikipedia.org/wiki/Sophocles"
+  ],
+  "caution": null
+ },
+ {
+  "id": "herodotus",
+  "work": "Histories",
+  "author": "Herodotus",
+  "composedStart": -484,
+  "composedEnd": -425,
+  "composedBasis": "Author's lifetime, not a date for the work itself",
+  "earliestWitness": {
+   "name": "P.Duk. inv. 756 + P.Mil.Vogl. inv. 1358 (two parts of one roll)",
+   "startYear": -150,
+   "endYear": -50,
+   "extent": "Scraps of book 4 (from chapters 144-147). Date disputed: 150-50 BCE (Soldati) or first to second century CE (Hatzilambrou)"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Laurentianus 70.3 (A)",
+   "startYear": 901,
+   "endYear": 1000
+  },
+  "witnessCount": 109,
+  "countBasis": "49 papyrus fragments (Leuven Database of Ancient Books, 2011) plus about 60 other manuscripts, added here from the two figures given by Clay Jones",
+  "countAsOf": 2011,
+  "howSurvived": "Copied in Byzantium in two main manuscript families; papyri from Egypt cover small passages.",
+  "singleManuscript": "no",
+  "note": "Apart from this disputed roll, at least six papyri form the earliest group, around 100 CE, among them P.Oxy. XLVIII 3380 (Histories 5.30, about 75-125 CE). Dates rest on handwriting. The first part of Laurentianus 70.3 has been suspected of being a later restoration. Charts that give Herodotus only eight copies use an old figure.",
+  "urls": [
+   "https://www.equip.org/articles/the-bibliographical-test-updated/",
+   "https://bazhum.muzhp.pl/media/texts/the-journal-of-juristic-papyrology/2011-tom-41/the_journal_of_juristic_papyrology-r2011-t41-s93-101.pdf",
+   "https://doi.org/10.25446/oxford.21168187",
+   "https://iiif.biblissima.fr/collections/manifest/55b6d0425f4cc7afc7c8a39299d101bb69540042",
+   "https://en.wikipedia.org/wiki/Herodotus",
+   "https://bazhum.muzhp.pl/media/texts/the-journal-of-juristic-papyrology/2010-tom-40/the_journal_of_juristic_papyrology-r2010-t40-s153-160.pdf"
+  ],
+  "caution": "The date of the earliest scrap is disputed; it may be from about AD 100."
+ },
+ {
+  "id": "thucydides",
+  "work": "History of the Peloponnesian War",
+  "author": "Thucydides",
+  "composedStart": -460,
+  "composedEnd": -400,
+  "composedBasis": "Author's lifetime, not a date for the work itself",
+  "earliestWitness": {
+   "name": "Papyrus fragments",
+   "startYear": -300,
+   "endYear": -200,
+   "extent": "Fragments; the third-century BCE date is reported by one secondary source and no papyrus number was confirmed"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Laurentianus 69.2 (C)",
+   "startYear": 900,
+   "endYear": 1000
+  },
+  "witnessCount": 96,
+  "countBasis": "Papyrus and parchment witnesses in the Leuven Database of Ancient Books. This is a count of ancient and early copies, not of the medieval manuscripts; no careful total for those was found",
+  "countAsOf": 2011,
+  "howSurvived": "Copied in Byzantium; editors work mainly from eight medieval manuscripts.",
+  "singleManuscript": "no",
+  "note": "The count cannot be compared with rows that count medieval copies. The eight are the copies editors use, not all that exist. The exact extent of Laurentianus 69.2 was not checked.",
+  "urls": [
+   "https://www.equip.org/articles/the-bibliographical-test-updated/",
+   "https://pinakes.irht.cnrs.fr/notices/cote/getPdf/16529",
+   "https://en.wikipedia.org/wiki/History_of_the_Peloponnesian_War",
+   "https://en.wikipedia.org/wiki/Thucydides"
+  ],
+  "caution": "The earliest papyri rest on one secondary source."
+ },
+ {
+  "id": "plato",
+  "work": "Dialogues",
+  "author": "Plato",
+  "composedStart": -428,
+  "composedEnd": -347,
+  "composedBasis": "Author's lifetime, not a date for the work itself",
+  "earliestWitness": {
+   "name": "Papyri of the Phaedo, Laches, Sophist and a letter",
+   "startYear": -300,
+   "endYear": -250,
+   "extent": "Four fragments from the early third century BCE"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Venice, Marcianus append. class. 4.1 (T): the first seven groups of four dialogues and part of the eighth",
+   "startYear": 940,
+   "endYear": 960
+  },
+  "witnessCount": 210,
+  "countBasis": "Medieval manuscripts containing Plato, from the Yale Plato Microfilm Project index (Brumbaugh and Wells, 1968), spurious works left out. A 2024 search of the Pinakes database by Roger Pearse gave 439 shelfmarks, which includes any manuscript with some Plato",
+  "countAsOf": 1968,
+  "howSurvived": "Copied in Byzantium from a collection arranged in groups of four dialogues; papyri.info listed 95 papyrus fragments in 2024.",
+  "singleManuscript": "no",
+  "note": "The two totals differ because they count different things. Most later copies derive from known earlier ones, so editors use only a few. No single early manuscript holds everything. Two are older than T but cover less: Codex Clarkianus (895) has the first six groups and Parisinus gr. 1807 (about 900) only the last two.",
+  "urls": [
+   "https://www.roger-pearse.com/weblog/2024/05/11/how-did-the-works-of-plato-reach-us-the-textual-tradition-of-the-dialogues/",
+   "https://www.equip.org/articles/the-bibliographical-test-updated/"
+  ],
+  "caution": null
+ },
+ {
+  "id": "aristotle",
+  "work": "Surviving treatises",
+  "author": "Aristotle",
+  "composedStart": -384,
+  "composedEnd": -322,
+  "composedBasis": "Author's lifetime, not a date for the work itself",
+  "earliestWitness": {
+   "name": "Papyrus of the Rhetoric from Oxyrhynchus",
+   "startYear": -100,
+   "endYear": -1,
+   "extent": "Fragment of one work, \"likely\" first century BCE according to the research project that prepared its publication; the papyrus number was not confirmed"
+  },
+  "earliestNearCompleteWitness": null,
+  "witnessCount": 1000,
+  "countBasis": "Approximate number of Greek Aristotle manuscripts to be described by the Aristoteles Graecus project at the Aristotle Archive, Berlin. A manuscript may hold one work or many",
+  "countAsOf": null,
+  "howSurvived": "Lecture-style treatises edited in antiquity, then copied in Byzantium and partly translated into Latin and Syriac.",
+  "singleManuscript": "no",
+  "note": "The figure covers a whole library of works, so it is not comparable with the count for one book. Parisinus gr. 1853 (E), early tenth century, is the other key early codex. The earliest codex is Vindobonensis phil. gr. 100 (J), ninth century, a collection of treatises and not the whole corpus. The Constitution of the Athenians has its own row.",
+  "urls": [
+   "https://www.geisteswissenschaften.fu-berlin.de/en/we02/forschung/aristoteles_archiv.html",
+   "https://aristotelica.cnr.it/ojs/index.php/A/article/view/912",
+   "https://plato.stanford.edu/entries/aristotle-text/",
+   "https://cordis.europa.eu/project/id/235745/reporting"
+  ],
+  "caution": "The earliest papyrus is known only from a project report."
+ },
+ {
+  "id": "athenian-constitution",
+  "work": "Constitution of the Athenians",
+  "author": "Aristotle or a pupil",
+  "composedStart": -329,
+  "composedEnd": -322,
+  "composedBasis": "From events mentioned in the text",
+  "earliestWitness": {
+   "name": "London papyrus (P.Lond.Lit. 108)",
+   "startYear": 78,
+   "endYear": 100,
+   "extent": "Four rolls with most of the work; the beginning is missing"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "London papyrus (P.Lond.Lit. 108)",
+   "startYear": 78,
+   "endYear": 100
+  },
+  "witnessCount": 2,
+  "countBasis": "Direct witnesses: the London rolls and two leaves of a papyrus codex in Berlin",
+  "countAsOf": null,
+  "howSurvived": "Dropped out of medieval copying. Two leaves turned up in the Fayum in 1879 and the London rolls were bought in Egypt in 1890.",
+  "singleManuscript": "yes",
+  "note": "The work hangs almost entirely on the London papyrus. A rare case where the earliest witness and the nearly complete one are the same object.",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Aristotle)",
+   "https://searcharchives.bl.uk/catalog/040-002104511"
+  ],
+  "caution": null
+ },
+ {
+  "id": "euclid",
+  "work": "Elements",
+  "author": "Euclid",
+  "composedStart": -300,
+  "composedEnd": -300,
+  "composedBasis": "About 300 BCE",
+  "earliestWitness": {
+   "name": "Six ostraca from Elephantine",
+   "startYear": -300,
+   "endYear": -200,
+   "extent": "Notes on two propositions of Book 13; not a copy of the text"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Bodleian MS. D'Orville 301",
+   "startYear": 888,
+   "endYear": 888
+  },
+  "witnessCount": null,
+  "countBasis": "No careful count found",
+  "countAsOf": null,
+  "howSurvived": "Copied in Byzantium mostly in the edition by Theon of Alexandria (fourth century CE); also passed on through Arabic translations.",
+  "singleManuscript": "no",
+  "note": "The earliest papyrus with the text itself is P.Oxy. 29, redated by some to 75-125 CE. Vaticanus gr. 190 lacks Theon's edition and is therefore important; sources place it in the ninth or tenth century. D'Orville 301 carries its own date.",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Euclid%27s_Elements",
+   "https://historyofinformation.com/detail.php?id=208",
+   "https://en.wikipedia.org/wiki/Papyrus_Oxyrhynchus_29"
+  ],
+  "caution": null
+ },
+ {
+  "id": "archimedes-method",
+  "work": "The Method of Mechanical Theorems",
+  "author": "Archimedes",
+  "composedStart": -287,
+  "composedEnd": -212,
+  "composedBasis": "Author's lifetime, not a date for the work itself",
+  "earliestWitness": {
+   "name": "Archimedes Palimpsest",
+   "startYear": 900,
+   "endYear": 1000,
+   "extent": "The only known copy, scraped and overwritten with a prayer book finished in 1229"
+  },
+  "earliestNearCompleteWitness": null,
+  "witnessCount": 1,
+  "countBasis": "Known copies of this work",
+  "countAsOf": null,
+  "howSurvived": "Survived by accident under a Christian prayer book; recognised by J. L. Heiberg in the early twentieth century.",
+  "singleManuscript": "yes",
+  "note": "Hangs on a single manuscript. The palimpsest is damaged, so its extent is recorded here as the only copy and not as a complete one.",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Archimedes_Palimpsest"
+  ],
+  "caution": null
+ },
+ {
+  "id": "caesar-gallic-war",
+  "work": "Gallic War",
+  "author": "Julius Caesar",
+  "composedStart": -58,
+  "composedEnd": -50,
+  "composedBasis": "The years of the war; the exact date of writing is debated",
+  "earliestWitness": {
+   "name": "Paris lat. 5763",
+   "startYear": 800,
+   "endYear": 825,
+   "extent": "Medieval copy; no ancient fragment is mentioned in the sources used"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Paris lat. 5763 or Amsterdam 73, both ninth century",
+   "startYear": 800,
+   "endYear": 850
+  },
+  "witnessCount": 251,
+  "countBasis": "Latin manuscripts, as reported by Clay Jones citing Virginia Brown (1979). Wikipedia gives some 240",
+  "countAsOf": 1979,
+  "howSurvived": "Two families: one with the Gallic War alone, one with all the war commentaries. Most copies are from the fifteenth century.",
+  "singleManuscript": "no",
+  "note": "Popular charts give ten copies. That number matches the few early copies editors use, not all that exist. Exact completeness of the two early copies was not checked against a catalogue.",
+  "urls": [
+   "https://www.equip.org/articles/the-bibliographical-test-updated/",
+   "https://www.roger-pearse.com/weblog/2011/01/08/the-manuscripts-of-caesars-works",
+   "https://en.wikipedia.org/wiki/Commentarii_de_Bello_Gallico"
+  ],
+  "caution": null
+ },
+ {
+  "id": "lucretius",
+  "work": "De rerum natura",
+  "author": "Lucretius",
+  "composedStart": -59,
+  "composedEnd": -50,
+  "composedBasis": "The 50s BCE",
+  "earliestWitness": {
+   "name": "Codex Oblongus (Leiden, Voss. Lat. F. 30)",
+   "startYear": 800,
+   "endYear": 835,
+   "extent": "The poem, nearly complete"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Codex Oblongus (Leiden, Voss. Lat. F. 30)",
+   "startYear": 800,
+   "endYear": 835
+  },
+  "witnessCount": 53,
+  "countBasis": "About 50 Renaissance copies (University of Minnesota Libraries, 2024) plus three ninth-century witnesses, added here; approximate",
+  "countAsOf": 2024,
+  "howSurvived": "Three ninth-century witnesses survive; the poem then almost vanished until Poggio Bracciolini found a copy in 1417.",
+  "singleManuscript": "no",
+  "note": "The Italian copies go back to Poggio's find, which is lost, so editors give most weight to the ninth-century ones. The third early witness survives only as leaves in Copenhagen and Vienna.",
+  "urls": [
+   "https://en.wikipedia.org/wiki/De_rerum_natura",
+   "https://libnews.umn.edu/2024/07/something-ancient-something-new",
+   "https://bmcr.brynmawr.edu/2014/2014.10.21"
+  ],
+  "caution": null
+ },
+ {
+  "id": "catullus",
+  "work": "Poems",
+  "author": "Catullus",
+  "composedStart": -84,
+  "composedEnd": -54,
+  "composedBasis": "Author's lifetime, not a date for the work itself",
+  "earliestWitness": {
+   "name": "Codex Thuaneus (Paris lat. 8071)",
+   "startYear": 800,
+   "endYear": 900,
+   "extent": "One poem only (poem 62), in an anthology"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Codex Oxoniensis (Bodleian, Canon. Class. Lat. 30)",
+   "startYear": 1367,
+   "endYear": 1400
+  },
+  "witnessCount": 117,
+  "countBasis": "Manuscripts written before 1510, counted for the 2024 Lyell Lectures in Oxford",
+  "countAsOf": 2024,
+  "howSurvived": "Apart from poem 62, everything goes back to one manuscript that surfaced in Verona soon after 1300 and was lost again.",
+  "singleManuscript": "lost single source",
+  "note": "More than a hundred copies, yet nearly all of the text rests on one lost book. The number of copies and the number of independent witnesses are far apart here.",
+  "urls": [
+   "https://media.podcasts.ox.ac.uk/bodlib/bodcast/lyell-2024/2024-04-23-bod-lyell-3-catullus.srt",
+   "https://en.wikipedia.org/wiki/Catullus",
+   "https://en.wikipedia.org/wiki/Catullus_62"
+  ],
+  "caution": null
+ },
+ {
+  "id": "cicero-republic",
+  "work": "De re publica",
+  "author": "Cicero",
+  "composedStart": -54,
+  "composedEnd": -51,
+  "composedBasis": "Written between 54 and 51 BCE",
+  "earliestWitness": {
+   "name": "Vatican palimpsest (Vat. lat. 5757)",
+   "startYear": 375,
+   "endYear": 425,
+   "extent": "Large but incomplete parts, under a text by Augustine; books 4 and 5 survive only in scraps"
+  },
+  "earliestNearCompleteWitness": null,
+  "witnessCount": 1,
+  "countBasis": "Direct manuscripts of the main text. The Dream of Scipio, from book 6, is not counted: it was copied separately with Macrobius's commentary",
+  "countAsOf": null,
+  "howSurvived": "Erased and reused; found in 1819 and published in 1822.",
+  "singleManuscript": "yes",
+  "note": "Apart from the Dream of Scipio and quotations, the work hangs on a single manuscript, and no complete copy exists. The lower writing is dated to the late fourth or early fifth century.",
+  "urls": [
+   "https://en.wikipedia.org/wiki/De_re_publica",
+   "https://spotlight.vatlib.it/palimpsests/about/vat-lat-5757-inf"
+  ],
+  "caution": null
+ },
+ {
+  "id": "virgil-aeneid",
+  "work": "Aeneid",
+  "author": "Virgil",
+  "composedStart": -29,
+  "composedEnd": -19,
+  "composedBasis": "Written between 29 and 19 BCE; unfinished at Virgil's death",
+  "earliestWitness": {
+   "name": "P. Hawara 24",
+   "startYear": 1,
+   "endYear": 100,
+   "extent": "Writing exercise repeating lines"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Codex Mediceus (Florence, Laur. 39.1)",
+   "startYear": 450,
+   "endYear": 494
+  },
+  "witnessCount": 1000,
+  "countBasis": "Lower limit: 'more than 1,000' manuscripts of the Eclogues, Georgics and Aeneid together, mainly Renaissance copies (Manuscripta Vergiliana, Pisa)",
+  "countAsOf": null,
+  "howSurvived": "A school text from the start, so it was never out of use. Several books from late antiquity survive.",
+  "singleManuscript": "no",
+  "note": "Among the best-attested Latin classics, with a nearly complete copy only about five centuries after the author. The count covers three works, not the Aeneid alone.",
+  "urls": [
+   "https://manuscriptavergiliana.sns.it/?p=351",
+   "https://manuscriptavergiliana.sns.it/?p=361",
+   "https://real.mtak.hu/245916/1/068-article-p63%20%281%29.pdf",
+   "https://www.historyofinformation.com/detail.php?id=3309",
+   "https://en.wikipedia.org/wiki/Aeneid"
+  ],
+  "caution": null
+ },
+ {
+  "id": "livy",
+  "work": "History of Rome (Ab urbe condita)",
+  "author": "Livy",
+  "composedStart": -27,
+  "composedEnd": -9,
+  "composedBasis": "Written between 27 and 9 BCE",
+  "earliestWitness": {
+   "name": "P.Oxy. XI 1379 (Bodleian MS. Lat. class. f. 5)",
+   "startYear": 300,
+   "endYear": 400,
+   "extent": "Scrap of book 1, 5.7 to 6.1"
+  },
+  "earliestNearCompleteWitness": null,
+  "witnessCount": 450,
+  "countBasis": "Lower limit for manuscripts of any part of the work, without translations, as stated by the Totus Livius project in Padua (read in a search extract)",
+  "countAsOf": null,
+  "howSurvived": "Copied in groups of ten books with separate histories. Only 35 of 142 books survive.",
+  "singleManuscript": "part (books 41-45)",
+  "note": "No copy holds everything that survives. Books 41-45 exist only in one fifth-century manuscript from Lorsch, now in Vienna (Cod. 15). Clay Jones, citing L. D. Reynolds, gives about 100 manuscripts plus more than 60 copies, a much lower figure.",
+  "urls": [
+   "https://phaidra.cab.unipd.it/collections/totus_livius",
+   "https://bibliotheca-laureshamensis-digital.de/view/onb_cod15",
+   "https://en.wikipedia.org/wiki/Ab_urbe_condita_(Livy)",
+   "https://papyri.info/dclp/61430",
+   "https://www.equip.org/articles/the-bibliographical-test-updated/"
+  ],
+  "caution": null
+ },
+ {
+  "id": "velleius",
+  "work": "Roman History",
+  "author": "Velleius Paterculus",
+  "composedStart": 30,
+  "composedEnd": 30,
+  "composedBasis": "Dedicated to Marcus Vinicius, consul in 30 CE",
+  "earliestWitness": {
+   "name": "Murbach manuscript, now lost",
+   "startYear": null,
+   "endYear": null,
+   "extent": "Known through copies and notes made in Basel after its discovery in 1515"
+  },
+  "earliestNearCompleteWitness": null,
+  "witnessCount": 1,
+  "countBasis": "Medieval manuscripts known to have reached modern times; it is now lost",
+  "countAsOf": null,
+  "howSurvived": "One manuscript found at Murbach in 1515, printed in 1520, then lost.",
+  "singleManuscript": "yes (lost)",
+  "note": "Hangs on a single manuscript that no longer exists. The text rests on the first printed edition, a copy by B. Amerbach and a list of readings.",
+  "urls": [
+   "https://livius.org/articles/person/velleius-paterculus/paterculus-roman-history",
+   "https://iris.unive.it/retrieve/e4239ddc-047f-7180-e053-3705fe0a3322/Calvelli_2016_RCCM.pdf"
+  ],
+  "caution": null
+ },
+ {
+  "id": "pliny-elder",
+  "work": "Natural History",
+  "author": "Pliny the Elder",
+  "composedStart": 77,
+  "composedEnd": 79,
+  "composedBasis": "First ten books in 77 CE, revised until his death in 79",
+  "earliestWitness": {
+   "name": "Codex Moneus (St. Paul in Carinthia 3.1)",
+   "startYear": 400,
+   "endYear": 500,
+   "extent": "Large parts of books 11-15, as erased lower writing"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Leiden, Lipsius 7 (F), books 1-37",
+   "startYear": 800,
+   "endYear": 850
+  },
+  "witnessCount": 120,
+  "countBasis": "Lower limit: 'over 120' manuscripts with a continuous text, some 70 of them from fifteenth-century Italy (M. D. Reeve, 2021, as reported in a review). Clay Jones gives about 200; the two may count different things",
+  "countAsOf": 2021,
+  "howSurvived": "Read and excerpted without a break; remains of five ancient books survive, mostly as reused parchment.",
+  "singleManuscript": "part (the ending)",
+  "note": "The nearly complete copies have small gaps. One ninth-century manuscript in Bamberg is the only one to keep the ending.",
+  "urls": [
+   "https://www.roger-pearse.com/weblog/2013/06/22/the-manuscripts-of-pliny-the-elders-natural-history/",
+   "https://www.cambridge.org/core/journals/journal-of-roman-studies/article/michael-d-reeve-the-transmission-of-plinys-natural-history-sussidi-eruditi-101-rome-edizioni-di-storia-e-letteratura-2021-pp-xiii-409-isbn-9788893595582-6500/076357760D64643DE760072B683CDF24",
+   "https://www.equip.org/articles/the-bibliographical-test-updated/"
+  ],
+  "caution": null
+ },
+ {
+  "id": "josephus-war",
+  "work": "The Jewish War",
+  "author": "Josephus",
+  "composedStart": 75,
+  "composedEnd": 79,
+  "composedBasis": "After the dedication of the Temple of Peace in 75 and before the death of Vespasian in 79",
+  "earliestWitness": {
+   "name": "Vienna papyrus G 29810 (P.Rain. 3.36)",
+   "startYear": 200,
+   "endYear": 300,
+   "extent": "One damaged leaf, book 2, 20.6-7"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Parisinus gr. 1425 (P), Ambrosianus D 50 sup. (A) and others",
+   "startYear": 900,
+   "endYear": 1100
+  },
+  "witnessCount": null,
+  "countBasis": "No careful count found; Schreckenberg's catalogue lists all known witnesses but the sources used give no total",
+  "countAsOf": null,
+  "howSurvived": "Kept and copied by Christians; also widely read in Latin and in reworked versions.",
+  "singleManuscript": "no",
+  "note": "The oldest Greek copies are from the tenth or eleventh century, about 900 years after the author. Their exact extent was not checked.",
+  "urls": [
+   "https://brentnongbri.com/2025/06/20/manuscripts-of-the-jewish-war-by-josephus/",
+   "https://josephus.orinst.ox.ac.uk/wp-content/uploads/2014/08/Taylor_Joan.pdf",
+   "https://tertullian.org/rpearse/manuscripts/josephus_jewish_war.htm"
+  ],
+  "caution": null
+ },
+ {
+  "id": "josephus-antiquities",
+  "work": "Jewish Antiquities",
+  "author": "Josephus",
+  "composedStart": 93,
+  "composedEnd": 94,
+  "composedBasis": "Thirteenth year of Domitian",
+  "earliestWitness": {
+   "name": "Codex Palatinus gr. 14 (books 11-17)",
+   "startYear": 800,
+   "endYear": 1000,
+   "extent": "Part of the second half"
+  },
+  "earliestNearCompleteWitness": null,
+  "witnessCount": null,
+  "countBasis": "No careful count found",
+  "countAsOf": null,
+  "howSurvived": "Kept by Christian copyists in two halves (books 1-10 and 11-20) with separate histories.",
+  "singleManuscript": "no",
+  "note": "Contains the much-discussed passage on Jesus in book 18, for which Ambrosianus F 128 (eleventh century, books 11-20) is a main early Greek witness. Manuscripts with all twenty books are late.",
+  "urls": [
+   "https://tertullian.org/rpearse/manuscripts/josephus_antiquities.htm",
+   "https://tertullian.org/rpearse/manuscripts/josephus_all.htm",
+   "https://en.wikipedia.org/wiki/Antiquities_of_the_Jews"
+  ],
+  "caution": null
+ },
+ {
+  "id": "tacitus-annals-1-6",
+  "work": "Annals 1-6",
+  "author": "Tacitus",
+  "composedStart": 113,
+  "composedEnd": 117,
+  "composedBasis": "After 113 CE; well under way by 116",
+  "earliestWitness": {
+   "name": "Codex Mediceus I (Florence, Laur. 68.1)",
+   "startYear": 850,
+   "endYear": 1100,
+   "extent": "Books 1-6, with parts of books 5 and 6 missing"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Codex Mediceus I (Florence, Laur. 68.1)",
+   "startYear": 850,
+   "endYear": 1100
+  },
+  "witnessCount": 1,
+  "countBasis": "Surviving manuscripts",
+  "countAsOf": null,
+  "howSurvived": "One copy made in Germany, probably at Fulda, kept at Corvey, stolen by 1508 and printed in 1515.",
+  "singleManuscript": "yes",
+  "note": "Hangs on a single manuscript. It is usually dated to about 850; the library's own page was reported in 2019 to say 1000-1100, so both limits are given. Books 7-10 are lost.",
+  "urls": [
+   "https://www.tertullian.org/rpearse/tacitus/index.htm",
+   "https://www.historyofinformation.com/detail.php?id=3742",
+   "https://www.equip.org/articles/the-bibliographical-test-updated/",
+   "https://en.wikipedia.org/wiki/Annals_(Tacitus)",
+   "https://www.cambridge.org/core/journals/new-surveys-in-the-classics/article/v-tacitus/D7A0079151F0F234349A00F22D4868F0"
+  ],
+  "caution": null
+ },
+ {
+  "id": "tacitus-annals-11-16",
+  "work": "Annals 11-16",
+  "author": "Tacitus",
+  "composedStart": 113,
+  "composedEnd": 117,
+  "composedBasis": "After 113 CE; well under way by 116",
+  "earliestWitness": {
+   "name": "Codex Mediceus II (Florence, Laur. 68.2)",
+   "startYear": 1000,
+   "endYear": 1100,
+   "extent": "Books 11-16 with gaps, together with Histories 1-5"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Codex Mediceus II (Florence, Laur. 68.2)",
+   "startYear": 1000,
+   "endYear": 1100
+  },
+  "witnessCount": 32,
+  "countBasis": "One eleventh-century manuscript plus about 31 later Italian copies that descend from it",
+  "countAsOf": 1983,
+  "howSurvived": "Written at Monte Cassino, perhaps in 1038-1055; in Florence by the late fourteenth century.",
+  "singleManuscript": "yes (all others derive from it)",
+  "note": "Hangs in effect on a single manuscript: the 31 later copies are generally held to add no independent evidence.",
+  "urls": [
+   "https://www.tertullian.org/rpearse/tacitus/index.htm",
+   "https://www.historyofinformation.com/detail.php?id=3742",
+   "https://www.equip.org/articles/the-bibliographical-test-updated/",
+   "https://en.wikipedia.org/wiki/Annals_(Tacitus)",
+   "https://www.cambridge.org/core/journals/new-surveys-in-the-classics/article/v-tacitus/D7A0079151F0F234349A00F22D4868F0"
+  ],
+  "caution": null
+ },
+ {
+  "id": "hebrew-bible",
+  "work": "Hebrew Bible",
+  "author": null,
+  "composedStart": -800,
+  "composedEnd": -164,
+  "composedBasis": "Rough span: some traditions are thought to have been written down from the eighth century BCE, and the visions in Daniel reflect 167-164 BCE. Strongly disputed",
+  "earliestWitness": {
+   "name": "4QExod-Lev-f (4Q17) and 4QSam-b (4Q52) from Qumran",
+   "startYear": -250,
+   "endYear": -200,
+   "extent": "Fragments of single books. Older still, the Ketef Hinnom silver amulets (about 600 BCE) carry a version of the priestly blessing but are not a copy of a biblical book"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Codex Sassoon (S1, formerly Sassoon 1053)",
+   "startYear": 875,
+   "endYear": 925
+  },
+  "witnessCount": null,
+  "countBasis": "No careful total exists. Emanuel Tov's 'more than six thousand' for medieval manuscripts was, by his own reported comment, a mere guess. Reported part counts: about 2,700 dated medieval Hebrew manuscripts of all kinds (Beit-Arie); more than 200 biblical scrolls from Qumran and 25 from other desert sites (Tov)",
+  "countAsOf": null,
+  "howSurvived": "Copied by Jewish scribes under strict rules; the Qumran caves preserved scrolls a thousand years older than the medieval books.",
+  "singleManuscript": "no",
+  "note": "Codex Sassoon is carbon dated to the late ninth or early tenth century (years here are a rendering of that phrase); it holds almost all of the 24 books, but twelve leaves are missing and many are damaged. The oldest complete copy is the Leningrad Codex (Firkovich B 19 A) of 1008-1009. The Aleppo Codex (about 920-930) is older but has lost roughly 40 percent since 1947. The scrolls show both texts very close to the medieval one and texts that differ from it, and scholars draw on them for both points. A 2025 study with radiocarbon and handwriting analysis proposes older dates for some scrolls.",
+  "urls": [
+   "https://lists.ibiblio.org/sympa/arc/b-hebrew/2007-04/msg00001.html",
+   "https://cris.huji.ac.il/en/publications/understanding-the-text-of-the-bible-65-years-after-the-discovery-/",
+   "https://en.wikipedia.org/wiki/Leningrad_Codex",
+   "https://en.wikipedia.org/wiki/Aleppo_Codex",
+   "https://en.wikipedia.org/wiki/Ketef_Hinnom_scrolls",
+   "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
+   "https://en.wikipedia.org/wiki/Hebrew_Bible",
+   "https://en.wikipedia.org/wiki/Book_of_Daniel",
+   "https://en.wikipedia.org/wiki/Codex_Sassoon_1053",
+   "http://dssenglishbible.com/scroll4Q17.htm",
+   "http://dssenglishbible.com/scroll4Q52.htm"
+  ],
+  "caution": null
+ },
+ {
+  "id": "new-testament",
+  "work": "New Testament (Greek)",
+  "author": null,
+  "composedStart": 48,
+  "composedEnd": 110,
+  "composedBasis": "Common estimates from Paul's first letters to 2 Peter; some scholars put all books before 70, others some books later than 110",
+  "earliestWitness": {
+   "name": "Rylands Papyrus P52",
+   "startYear": 100,
+   "endYear": 200,
+   "extent": "Credit-card-sized scrap with parts of John 18"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Codex Sinaiticus",
+   "startYear": 325,
+   "endYear": 425
+  },
+  "witnessCount": 5700,
+  "countBasis": "Greek manuscripts of any part, including tiny fragments and lectionaries, as given by the INTF in Muenster in 2023. Taking off destroyed and missing items, the INTF gives 5,541. Translations are not included",
+  "countAsOf": 2023,
+  "howSurvived": "Copied in very large numbers for church use; early pieces come mostly from Egypt.",
+  "singleManuscript": "no",
+  "note": "The dating of P52 rests on handwriting alone: proposals include 100-150 and 125-175, and Brent Nongbri argues that later dates cannot be ruled out. Most manuscripts are medieval: Bart Ehrman puts 94 percent after the ninth century. Dan Wallace stresses the wealth of evidence for recovering the text; Ehrman replies that numbers do not close the gap before the first copies; Jacob Peterson warns against leaning on exact totals. Both sides treat the counts as evidence about how the wording was passed on; they are not a test of whether the events told took place.",
+  "urls": [
+   "https://evangelicaltextualcriticism.blogspot.com/2023/10/how-many-greek-nt-manuscripts-are-there.html",
+   "https://evangelicaltextualcriticism.blogspot.com/2023/11/peterson-recounting-of-my-accounting-of.html",
+   "https://ehrmanblog.org/the-text-of-the-new-testament-are-the-textual-traditions-of-other-ancient-works-relevant-a-blast-from-the-past/",
+   "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
+   "https://en.wikipedia.org/wiki/Codex_Sinaiticus",
+   "https://en.wikipedia.org/wiki/Dating_the_Bible",
+   "https://www.biblicalarchaeology.org/daily/dating-the-oldest-new-testament-christian-manuscripts/"
+  ],
+  "caution": null
+ },
+ {
+  "id": "quran",
+  "work": "Qur'an",
+  "author": null,
+  "composedStart": 610,
+  "composedEnd": 632,
+  "composedBasis": "Traditional dates of the revelations; the standard written text is traditionally placed around 650",
+  "earliestWitness": {
+   "name": "Birmingham leaves (Mingana 1572a)",
+   "startYear": 568,
+   "endYear": 645,
+   "extent": "Two leaves with parts of suras 18-20"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Codex Mashhad (Astan-i Quds MSS 18 and 4116)",
+   "startYear": 660,
+   "endYear": 772
+  },
+  "witnessCount": 60,
+  "countBasis": "Lower limit: 'more than 60' fragments, with more than 2,000 leaves, from before 800 CE (Corpus Coranicum, as reported by Wikipedia). Later copies are not counted and no careful total for them was found",
+  "countAsOf": null,
+  "howSurvived": "Recited and written side by side from the start; early parchment leaves survive in several old mosque collections.",
+  "singleManuscript": "no",
+  "note": "The radiocarbon ranges date the parchment, not the ink (95.4 percent probability). Codex Mashhad holds more than 90 percent of the text. A range gives limits for the parchment, not a single year.",
+  "urls": [
+   "https://birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/what-is",
+   "https://islamic-awareness.org/quran/text/mss/codexmashhad",
+   "https://en.wikipedia.org/wiki/Codex_Mashhad",
+   "https://en.wikipedia.org/wiki/Early_Quranic_manuscripts",
+   "https://en.wikipedia.org/wiki/Quran"
+  ],
+  "caution": "The range dates the parchment, and it starts before the traditional date of the text."
+ },
+ {
+  "id": "rigveda",
+  "work": "Rigveda",
+  "author": null,
+  "composedStart": -1500,
+  "composedEnd": -1000,
+  "composedBasis": "Second half of the second millennium BCE on language evidence; disputed",
+  "earliestWitness": {
+   "name": "Bhandarkar Institute MS 5/1882-83, the oldest dated copy in that collection",
+   "startYear": 1464,
+   "endYear": 1464,
+   "extent": "Extent not confirmed. Older copies may exist elsewhere"
+  },
+  "earliestNearCompleteWitness": null,
+  "witnessCount": 80,
+  "countBasis": "Lower limit from Wikipedia: manuscripts known to the editors of the Pune edition 'must surpass perhaps eighty at least'. Thirty are in the Bhandarkar Institute collection listed by UNESCO in 2007",
+  "countAsOf": null,
+  "howSurvived": "Passed on mainly by exact memorisation for some two to three thousand years; writing came late and was long secondary.",
+  "singleManuscript": "no",
+  "note": "The manuscript gap says little about this text, because its main carrier was speech. Wikipedia's claim of Rigveda copies from Nepal dated about 1040 does not fit Michael Witzel, who describes the Nepalese item of 1040 as a law digest and the oldest Veda copy (about 1150) as a different Veda.",
+  "urls": [
+   "https://rohini.substack.com/p/rigvedic-manuscripts-in-unescos-memory",
+   "https://list.indology.info/pipermail/indology/attachments/20231020/4e6355f0/attachment.pdf",
+   "https://en.wikipedia.org/wiki/Rigveda",
+   "https://media.unesco.org/sites/default/files/webform/mow001/india_rigveda.pdf"
+  ],
+  "caution": null
+ },
+ {
+  "id": "avesta",
+  "work": "Avesta",
+  "author": null,
+  "composedStart": null,
+  "composedEnd": null,
+  "composedBasis": "Composed orally over centuries, from perhaps the second millennium BCE into Achaemenid times; no firm limits",
+  "earliestWitness": {
+   "name": "Manuscript K7",
+   "startYear": 1258,
+   "endYear": 1288,
+   "extent": "Date debated and possibly a later copy; the oldest securely dated copies are from 1323"
+  },
+  "earliestNearCompleteWitness": null,
+  "witnessCount": 135,
+  "countBasis": "Manuscripts used by K. F. Geldner for his edition of 1886-1895; not a total of all that exist",
+  "countAsOf": 1895,
+  "howSurvived": "Oral for most of its history, written down under the Sasanian kings (224-651 CE), then kept by Zoroastrian priests in Iran and India.",
+  "singleManuscript": "lost single source",
+  "note": "All copies are thought to go back to one lost manuscript of the ninth or tenth century. Only a fraction of the Sasanian collection survives.",
+  "urls": [
+   "https://www.iranicaonline.org/articles/avesta-holy-book",
+   "https://en.wikipedia.org/wiki/Avestan_manuscripts",
+   "https://en.wikipedia.org/wiki/Avesta"
+  ],
+  "caution": null
+ },
+ {
+  "id": "buddhist-gandhari",
+  "work": "Buddhist texts in Gandhari",
+  "author": null,
+  "composedStart": null,
+  "composedEnd": null,
+  "composedBasis": "Many different works; no single date",
+  "earliestWitness": {
+   "name": "Avadana manuscript of the 'Split' collection",
+   "startYear": -184,
+   "endYear": -46,
+   "extent": "Around 300 fragments of one collection of tales"
+  },
+  "earliestNearCompleteWitness": null,
+  "witnessCount": null,
+  "countBasis": "No careful total found. Two part counts: 27 birch-bark scrolls in the British Library group; at least 50 to 60 scrolls or pieces in the Islamabad Museum group (rough estimate, 2022)",
+  "countAsOf": null,
+  "howSurvived": "Birch-bark scrolls kept in clay jars and ruins in what is now Pakistan and Afghanistan.",
+  "singleManuscript": "no",
+  "note": "These are the oldest Buddhist manuscripts known. They are not copies of the Pali Canon, though some have parallels there. Several collections came through the art market, so their find-spots are uncertain.",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Gandh%C4%81ran_Buddhist_texts",
+   "https://gandhari-texts.sydney.edu.au/gandhari-manuscripts/"
+  ],
+  "caution": null
+ },
+ {
+  "id": "pali-canon",
+  "work": "Pali Canon",
+  "author": null,
+  "composedStart": null,
+  "composedEnd": null,
+  "composedBasis": "Oral at first; tradition places the writing down in 29 BCE",
+  "earliestWitness": {
+   "name": "Vinaya leaves in the National Archives, Kathmandu",
+   "startYear": 700,
+   "endYear": 900,
+   "extent": "Four folios. Quotations in inscriptions and Pyu finds from Burma are older or of similar age but are not book copies"
+  },
+  "earliestNearCompleteWitness": null,
+  "witnessCount": null,
+  "countBasis": "No careful count found",
+  "countAsOf": null,
+  "howSurvived": "Copied on palm leaf in Sri Lanka and Southeast Asia, where the climate destroys books quickly, so old copies are rare.",
+  "singleManuscript": "no",
+  "note": "Apart from the Kathmandu leaves, the oldest known manuscripts are from the late fifteenth century, and little is older than the eighteenth. Late copies reflect climate and constant recopying, and do not by themselves date the texts.",
+  "urls": [
+   "https://en.wikipedia.org/wiki/P%C4%81li_Canon",
+   "https://ci.nii.ac.jp/ncid/BA14407870"
+  ],
+  "caution": null
+ },
+ {
+  "id": "daodejing",
+  "work": "Daodejing (Laozi)",
+  "author": "Laozi (traditional)",
+  "composedStart": -450,
+  "composedEnd": -300,
+  "composedBasis": "Sayings probably written down from the later fifth century BCE and gathered in the fourth (Alan Chan)",
+  "earliestWitness": {
+   "name": "Guodian bamboo slips",
+   "startYear": -300,
+   "endYear": -300,
+   "extent": "About 2,000 characters, matching 31 chapters in whole or part"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Mawangdui silk copies A and B",
+   "startYear": -200,
+   "endYear": -168
+  },
+  "witnessCount": null,
+  "countBasis": "No careful count found",
+  "countAsOf": null,
+  "howSurvived": "Later copies were handed down with commentaries; three finds from tombs or collections since 1973 brought much older ones.",
+  "singleManuscript": "no",
+  "note": "Few ancient works have a nearly complete copy so close in time. The Mawangdui tomb was closed in 168 BCE; script and wording place copy A around 200-190 BCE and copy B around 180-170 BCE. The Guodian date is approximate. A third, nearly complete copy at Peking University came from the market and its authenticity has been disputed and defended.",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Tao_Te_Ching",
+   "https://en.wikipedia.org/wiki/Mawangdui_Silk_Texts",
+   "https://en.wikipedia.org/wiki/Guodian_Chu_Slips",
+   "https://www.cambridge.org/core/product/0CFFFE9DCB366886481848438E895431/core-reader"
+  ],
+  "caution": null
+ },
+ {
+  "id": "beowulf",
+  "work": "Beowulf",
+  "author": null,
+  "composedStart": 700,
+  "composedEnd": 1025,
+  "composedBasis": "Eighth century to the date of the manuscript; strongly disputed",
+  "earliestWitness": {
+   "name": "Nowell Codex (British Library, Cotton Vitellius A. xv)",
+   "startYear": 975,
+   "endYear": 1025,
+   "extent": "The whole poem, 3,182 lines, with fire damage at the edges"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Nowell Codex (British Library, Cotton Vitellius A. xv)",
+   "startYear": 975,
+   "endYear": 1025
+  },
+  "witnessCount": 1,
+  "countBasis": "Surviving manuscripts",
+  "countAsOf": null,
+  "howSurvived": "One book, damaged in the Ashburnham House fire of 1731.",
+  "singleManuscript": "yes",
+  "note": "Hangs on a single manuscript. Scholars use the same book to argue for a poem centuries older (Michael Lapidge and others) and for one written at about the same time (Kevin Kiernan).",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Beowulf",
+   "https://ora.ox.ac.uk/objects/uuid:0062e122-3ae0-4e6a-931d-53064b2efc86",
+   "https://www.uky.edu/~kiernan/Wiglaf"
+  ],
+  "caution": null
+ },
+ {
+  "id": "poetic-edda",
+  "work": "Poetic Edda (poems of the Codex Regius)",
+  "author": null,
+  "composedStart": null,
+  "composedEnd": null,
+  "composedBasis": "Poems of different ages; no agreed limits",
+  "earliestWitness": {
+   "name": "Codex Regius (GKS 2365 4to)",
+   "startYear": 1270,
+   "endYear": 1280,
+   "extent": "31 poems on 45 leaves; eight leaves are missing"
+  },
+  "earliestNearCompleteWitness": {
+   "name": "Codex Regius (GKS 2365 4to)",
+   "startYear": 1270,
+   "endYear": 1280
+  },
+  "witnessCount": 1,
+  "countBasis": "Manuscripts of the collection. Some poems also appear in other books such as AM 748 I 4to, and in quotations",
+  "countAsOf": null,
+  "howSurvived": "Unknown until it reached Bishop Brynjolfur Sveinsson in 1643; returned from Copenhagen to Iceland in 1971.",
+  "singleManuscript": "yes (for most poems)",
+  "note": "The only source for most of the poems it holds.",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Codex_Regius",
+   "https://en.wikipedia.org/wiki/Poetic_Edda"
+  ],
+  "caution": null
+ }
+]

@@ -1,58 +1,36 @@
-import type { Metadata } from 'next';
+import { showcaseThemeScript } from "@moritzbrantner/ui/server";
+import type { Metadata } from "next";
+import { Alegreya, Alegreya_Sans } from "next/font/google";
+import type { ReactNode } from "react";
 
-import { AppHydrationMarker } from '@/components/app-hydration-marker';
-import { AppServiceWorker } from '@/components/app-service-worker';
-import { DocumentBootstrap } from '@/components/document-bootstrap';
-import { AppSettingsProvider } from '@/src/settings/provider';
-import { isGithubPagesBuild } from '@/src/runtime/build-target';
-import { loadDocumentContext } from '@/src/runtime/document-context';
-import { createPageMetadata } from '@/src/site-config/page-metadata';
-import { getPublicSiteConfig } from '@/src/site-config/service';
+import { SiteFrame } from "../components/site-frame";
+import { language, t } from "../lib/text";
+import "./globals.css";
 
-import './globals.css';
+const serif = Alegreya({ subsets: ["latin", "latin-ext", "greek"], variable: "--font-serif" });
+const sans = Alegreya_Sans({
+  subsets: ["latin", "latin-ext", "greek"],
+  weight: ["400", "500", "700"],
+  variable: "--font-sans",
+});
 
-export async function generateMetadata(): Promise<Metadata> {
-  const { seo, siteUrl } = await getPublicSiteConfig();
+export const metadata: Metadata = {
+  title: { default: t.site, template: `%s | ${t.site}` },
+  description: t.description,
+};
 
-  return {
-    ...(await createPageMetadata({ title: seo.defaultTitle })),
-    metadataBase: new URL(siteUrl),
-    title: {
-      default: seo.defaultTitle,
-      template: `%s${seo.titleSuffix}`,
-    },
-  };
-}
-
-export default async function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  const documentContext = await loadDocumentContext();
-
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html
-      lang="en"
-      className={documentContext.theme}
-      data-background={documentContext.settings.background}
-      data-density={
-        documentContext.settings.compactSpacing ? 'compact' : 'comfortable'
-      }
-      data-motion={documentContext.settings.reducedMotion ? 'reduced' : 'full'}
-      data-hotkey-hints={
-        documentContext.settings.showHotkeyHints ? 'visible' : 'hidden'
-      }
+      lang={language}
+      className={`dark ${serif.variable} ${sans.variable}`}
       suppressHydrationWarning
     >
-      <body className="antialiased">
-        <DocumentBootstrap />
-        <AppHydrationMarker />
-        {/* It only caches the profile blog editor, which Pages does not have. */}
-        {isGithubPagesBuild ? null : <AppServiceWorker />}
-        <AppSettingsProvider initialSettings={documentContext.settings}>
-          {children}
-        </AppSettingsProvider>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: showcaseThemeScript }} />
+      </head>
+      <body>
+        <SiteFrame>{children}</SiteFrame>
       </body>
     </html>
   );

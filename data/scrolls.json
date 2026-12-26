@@ -1,0 +1,1763 @@
+{
+ "books": [
+  {
+   "book": "Genesis",
+   "section": "Torah",
+   "scrolls": [
+    {
+     "name": "4Q1 Genesis-Exodusa",
+     "place": "Qumran Cave 4",
+     "dateText": "125-100 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q1.htm"
+    },
+    {
+     "name": "4Q3 Genesisc",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q3.htm"
+    },
+    {
+     "name": "4Q5 Genesise",
+     "place": "Qumran Cave 4",
+     "dateText": "50-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q5.htm"
+    },
+    {
+     "name": "4Q7 Genesisg",
+     "place": "Qumran Cave 4",
+     "dateText": "About 50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q7.htm"
+    },
+    {
+     "name": "4Q8a Genesish2",
+     "place": "Qumran Cave 4",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q8a.htm"
+    },
+    {
+     "name": "4Q9 Genesisj",
+     "place": "Qumran Cave 4",
+     "dateText": "50-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q9.htm"
+    },
+    {
+     "name": "4Q11 PaleoGenesis-Exodusl",
+     "place": "Qumran Cave 4",
+     "dateText": "100-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q11.htm"
+    },
+    {
+     "name": "4Q483 Genesis",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q483.htm"
+    },
+    {
+     "name": "4Q2 Genesisb",
+     "place": "Qumran Cave 4",
+     "dateText": "30 - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q2.htm"
+    },
+    {
+     "name": "4Q4 Genesisd",
+     "place": "Qumran Cave 4",
+     "dateText": "About 50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q4.htm"
+    },
+    {
+     "name": "4Q6 Genesisf",
+     "place": "Qumran Cave 4",
+     "dateText": "About 50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q6.htm"
+    },
+    {
+     "name": "4Q8 Genesish1",
+     "place": "Qumran Cave 4",
+     "dateText": "50-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q8.htm"
+    },
+    {
+     "name": "4Q8b Genesish-para",
+     "place": "Qumran Cave 4",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q8b.htm"
+    },
+    {
+     "name": "4Q10 Genesisk",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q10.htm"
+    },
+    {
+     "name": "4Q12 PaleoGenesism",
+     "place": "Qumran Cave 4",
+     "dateText": "200-100 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q12.htm"
+    },
+    {
+     "name": "4Q576 Genesisn",
+     "place": "Qumran Cave 4",
+     "dateText": "150-75 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q576.htm"
+    },
+    {
+     "name": "1Q1 Genesis",
+     "place": "Qumran Cave 1",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/index.htm"
+    },
+    {
+     "name": "6Q1 PaleoGenesis",
+     "place": "Qumran Cave 6",
+     "dateText": "250-150 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll6Q1.htm"
+    },
+    {
+     "name": "2Q1 Genesis",
+     "place": "Qumran Cave 2",
+     "dateText": "30 B.C. – 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll2Q1.htm"
+    },
+    {
+     "name": "8Q1 Genesis",
+     "place": "Qumran Cave 8",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll8Q1.htm"
+    },
+    {
+     "name": "MasadaGenesis",
+     "place": "Masada",
+     "dateText": "60 B.C. - 73 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scrollmasadagen.htm"
+    },
+    {
+     "name": "Wadi Sdeir Genesis",
+     "place": "Wadi Sdeir",
+     "dateText": "Before 135 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scrollwadigen.htm"
+    }
+   ]
+  },
+  {
+   "book": "Exodus",
+   "section": "Torah",
+   "scrolls": [
+    {
+     "name": "4Q1 Genesis-Exodusa",
+     "place": "Qumran Cave 4",
+     "dateText": "125-100 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q1.htm"
+    },
+    {
+     "name": "4Q14 Exodusc",
+     "place": "Qumran Cave 4",
+     "dateText": "50-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q14.htm"
+    },
+    {
+     "name": "4Q16 Exoduse",
+     "place": "Qumran Cave 4",
+     "dateText": "150-75 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q16.htm"
+    },
+    {
+     "name": "4Q18 Exodusg",
+     "place": "Qumran Cave 4",
+     "dateText": "75-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q18.htm"
+    },
+    {
+     "name": "4Q20 Exodusj",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q20.htm"
+    },
+    {
+     "name": "4Q22 PaleoExodusm",
+     "place": "Qumran Cave 4",
+     "dateText": "100-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q22.htm"
+    },
+    {
+     "name": "4Q13 Exodusb",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q13.htm"
+    },
+    {
+     "name": "4Q15 Exodusd",
+     "place": "Qumran Cave 4",
+     "dateText": "250-150 B.C",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q15.htm"
+    },
+    {
+     "name": "4Q17 Exodus-Leviticusf",
+     "place": "Qumran Cave 4",
+     "dateText": "250-200 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q17.htm"
+    },
+    {
+     "name": "4Q19 Exodush",
+     "place": "Qumran Cave 4",
+     "dateText": "50-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q19.htm"
+    },
+    {
+     "name": "4Q21 Exodusk",
+     "place": "Qumran Cave 4",
+     "dateText": "30-68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q21.htm"
+    },
+    {
+     "name": "1Q2 Exodus",
+     "place": "Qumran Cave 1",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll1Q2.htm"
+    },
+    {
+     "name": "2Q3 Exodusb",
+     "place": "Qumran Cave 2",
+     "dateText": "30 B.C. – 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll2Q3.htm"
+    },
+    {
+     "name": "2Q2 Exodusa",
+     "place": "Qumran Cave 2",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll2Q2.htm"
+    },
+    {
+     "name": "2Q4 Exodusc",
+     "place": "Qumran Cave 2",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll2Q4.htm"
+    },
+    {
+     "name": "7Q1 Septuagint Exodus",
+     "place": "Qumran Cave 7",
+     "dateText": "About 100 B.C.",
+     "language": "Greek",
+     "url": "http://dssenglishbible.com/scroll7Q1.htm"
+    },
+    {
+     "name": "Wadi Muraba'at Exodus",
+     "place": "Wadi Murabbaat",
+     "dateText": "100-135 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scrollwadiexod.htm"
+    }
+   ]
+  },
+  {
+   "book": "Leviticus",
+   "section": "Torah",
+   "scrolls": [
+    {
+     "name": "4Q17 Exodus-Leviticusf",
+     "place": "Qumran Cave 4",
+     "dateText": "250-200 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q17.htm"
+    },
+    {
+     "name": "4Q24 Leviticusb",
+     "place": "Qumran Cave 4",
+     "dateText": "150-125 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q24.htm"
+    },
+    {
+     "name": "4Q26 Leviticusd",
+     "place": "Qumran Cave 4",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q26.htm"
+    },
+    {
+     "name": "4Q26b Leviticusg",
+     "place": "Qumran Cave 4",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q26b.htm"
+    },
+    {
+     "name": "4Q120 Septuagint Leviticusa",
+     "place": "Qumran Cave 4",
+     "dateText": "Before 100-1 B.C.",
+     "language": "Greek",
+     "url": "http://dssenglishbible.com/scroll4Q120.htm"
+    },
+    {
+     "name": "4Q23 Leviticus-Numbersa",
+     "place": "Qumran Cave 4",
+     "dateText": "150-75 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q23.htm"
+    },
+    {
+     "name": "4Q25 Leviticusc",
+     "place": "Qumran Cave 4",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q25.htm"
+    },
+    {
+     "name": "4Q26a Leviticuse",
+     "place": "Qumran Cave 4",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q26a.htm"
+    },
+    {
+     "name": "4Q119 Septuagint Leviticusb",
+     "place": "Qumran Cave 4",
+     "dateText": "100-25 B.C.",
+     "language": "Greek",
+     "url": "http://dssenglishbible.com/scroll4Q119.htm"
+    },
+    {
+     "name": "1Q3 PaleoLeviticus-Numbers",
+     "place": "Qumran Cave 1",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll1Q3.htm"
+    },
+    {
+     "name": "11Q1 PaleoLeviticusa",
+     "place": "Qumran Cave 11",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll11Q1.htm"
+    },
+    {
+     "name": "2Q5 PaleoLeviticus",
+     "place": "Qumran Cave 2",
+     "dateText": "100-1 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll2Q5.htm"
+    },
+    {
+     "name": "6Q2 PaleoLeviticus",
+     "place": "Qumran Cave 6",
+     "dateText": "250-150 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll6Q2.htm"
+    },
+    {
+     "name": "11Q2 Leviticusb",
+     "place": "Qumran Cave 11",
+     "dateText": "About 50 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll11Q2.htm"
+    },
+    {
+     "name": "Masada Leviticusa",
+     "place": "Masada",
+     "dateText": "Before 73 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scrollmasadaleva.htm"
+    },
+    {
+     "name": "Masada Leviticusb",
+     "place": "Masada",
+     "dateText": "Before 73 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scrollmasadalevb.htm"
+    }
+   ]
+  },
+  {
+   "book": "Numbers",
+   "section": "Torah",
+   "scrolls": [
+    {
+     "name": "4Q27 Numbersb",
+     "place": "Qumran Cave 4",
+     "dateText": "50-1 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q27.htm"
+    },
+    {
+     "name": "4Q23 Leviticus-Numbersa",
+     "place": "Qumran Cave 4",
+     "dateText": "150-75 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q23.htm"
+    },
+    {
+     "name": "4Q121 Septuagint Numbers",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Greek",
+     "url": "http://dssenglishbible.com/scroll4Q121.htm"
+    },
+    {
+     "name": "1Q3 PaleoLeviticus-Numbers",
+     "place": "Qumran Cave 1",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll1Q3.htm"
+    },
+    {
+     "name": "2Q7 Numbersb",
+     "place": "Qumran Cave 2",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll2Q7.htm"
+    },
+    {
+     "name": "2Q9 Numbersd",
+     "place": "Qumran Cave 2",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll2Q9.htm"
+    },
+    {
+     "name": "2Q6 Numbersa",
+     "place": "Qumran Cave 2",
+     "dateText": "30-68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll2Q6.htm"
+    },
+    {
+     "name": "2Q8 Numbersc",
+     "place": "Qumran Cave 2",
+     "dateText": "30 B.C. – 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll2Q8.htm"
+    },
+    {
+     "name": "Nahal Hever Numbersa",
+     "place": "Nahal Hever",
+     "dateText": "Before 135 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scrollnhnuma.htm"
+    },
+    {
+     "name": "Wadi Muraba'at Numbers",
+     "place": "Wadi Murabbaat",
+     "dateText": "Before 135 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scrollwadinum.htm"
+    },
+    {
+     "name": "Nahal Hever Numbersb",
+     "place": "Nahal Hever",
+     "dateText": "Before 135 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scrollnhnumb.htm"
+    }
+   ]
+  },
+  {
+   "book": "Deuteronomy",
+   "section": "Torah",
+   "scrolls": [
+    {
+     "name": "4Q29 Deuteronomyb",
+     "place": "Qumran Cave 4",
+     "dateText": "150-75 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q29.htm"
+    },
+    {
+     "name": "4Q31 Deuteronomyd",
+     "place": "Qumran Cave 4",
+     "dateText": "125-75 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q31.htm"
+    },
+    {
+     "name": "4Q33 Deuteronomyf",
+     "place": "Qumran Cave 4",
+     "dateText": "75-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q33.htm"
+    },
+    {
+     "name": "4Q35 Deuteronomyh",
+     "place": "Qumran Cave 4",
+     "dateText": "50 B.C -1 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q35.htm"
+    },
+    {
+     "name": "4Q37 Deuteronomyj",
+     "place": "Qumran Cave 4",
+     "dateText": "About 50 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q37.htm"
+    },
+    {
+     "name": "4Q38a Deuteronomyk2",
+     "place": "Qumran Cave 4",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q38a.htm"
+    },
+    {
+     "name": "4Q39 Deuteronomyl",
+     "place": "Qumran Cave 4",
+     "dateText": "About 50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q39.htm"
+    },
+    {
+     "name": "4Q41 Deuteronomyn",
+     "place": "Qumran Cave 4",
+     "dateText": "30 - 1 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q41.htm"
+    },
+    {
+     "name": "4Q43 Deuteronomyp",
+     "place": "Qumran Cave 4",
+     "dateText": "75-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q43.htm"
+    },
+    {
+     "name": "4Q45 PaleoDeuteronomyr",
+     "place": "Qumran Cave 4",
+     "dateText": "100-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q45.htm"
+    },
+    {
+     "name": "4Q122 LXXDeuteronomy",
+     "place": "Qumran Cave 4",
+     "dateText": "250-150 B.C.",
+     "language": "Greek",
+     "url": "http://dssenglishbible.com/scroll4Q122.htm"
+    },
+    {
+     "name": "4Q28 Deuteronomya",
+     "place": "Qumran Cave 4",
+     "dateText": "250-150 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q28.htm"
+    },
+    {
+     "name": "4Q30 Deuteronomyc",
+     "place": "Qumran Cave 4",
+     "dateText": "150-75 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q30.htm"
+    },
+    {
+     "name": "4Q32 Deuteronomye",
+     "place": "Qumran Cave 4",
+     "dateText": "50-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q32.htm"
+    },
+    {
+     "name": "4Q34 Deuteronomyg",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q34.htm"
+    },
+    {
+     "name": "4Q36 Deuteronomyi",
+     "place": "Qumran Cave 4",
+     "dateText": "100-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q36.htm"
+    },
+    {
+     "name": "4Q38 Deuteronomyk1",
+     "place": "Qumran Cave 4",
+     "dateText": "30 - 1 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q38.htm"
+    },
+    {
+     "name": "4Q38b Deuteronomyk3",
+     "place": "Qumran Cave 4",
+     "dateText": "About 50 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q38b.htm"
+    },
+    {
+     "name": "4Q40 Deuteronomym",
+     "place": "Qumran Cave 4",
+     "dateText": "Before 50-1 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q40.htm"
+    },
+    {
+     "name": "4Q42 Deuteronomyo",
+     "place": "Qumran Cave 4",
+     "dateText": "75-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q42.htm"
+    },
+    {
+     "name": "4Q44 Deuteronomyq",
+     "place": "Qumran Cave 4",
+     "dateText": "50-1 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q44.htm"
+    },
+    {
+     "name": "4Q46 PaleoDeuteronomys",
+     "place": "Qumran Cave 4",
+     "dateText": "250-150 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q46.htm"
+    },
+    {
+     "name": "1Q4 Deuteronomya",
+     "place": "Qumran Cave 1",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll1Q4.htm"
+    },
+    {
+     "name": "2Q10 Deuteronomya",
+     "place": "Qumran Cave 2",
+     "dateText": "50-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll2Q10.htm"
+    },
+    {
+     "name": "2Q12 Deuteronomyc",
+     "place": "Qumran Cave 2",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll2Q12.htm"
+    },
+    {
+     "name": "6Q3 PapDeuteronomy",
+     "place": "Qumran Cave 6",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll6Q3.htm"
+    },
+    {
+     "name": "1Q5 Deuteronomyb",
+     "place": "Qumran Cave 1",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll1Q5.htm"
+    },
+    {
+     "name": "2Q11 Deuteronomyb",
+     "place": "Qumran Cave 2",
+     "dateText": "30 B.C. – 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll2Q11.htm"
+    },
+    {
+     "name": "5Q1 Deuteronomy",
+     "place": "Qumran Cave 5",
+     "dateText": "250-150 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll5Q1.htm"
+    },
+    {
+     "name": "11Q3 Deuteronomy",
+     "place": "Qumran Cave 11",
+     "dateText": "About 50 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll11Q3.htm"
+    },
+    {
+     "name": "Masada Deuteronomy",
+     "place": "Masada",
+     "dateText": "Before 73 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scrollmasdeut.htm"
+    },
+    {
+     "name": "Wadi Muraba'at Deuteronomy",
+     "place": "Wadi Murabbaat",
+     "dateText": "Before 135 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scrollwadideut.htm"
+    },
+    {
+     "name": "Nahal Hever Deuteronomy",
+     "place": "Nahal Hever",
+     "dateText": "Before 135 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scrollnhdeut.htm"
+    }
+   ]
+  },
+  {
+   "book": "Joshua",
+   "section": "Prophets",
+   "scrolls": [
+    {
+     "name": "4Q47 Joshuaa",
+     "place": "Qumran Cave 4",
+     "dateText": "200-100 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q47.htm"
+    },
+    {
+     "name": "4Q48 Joshuab",
+     "place": "Qumran Cave 4",
+     "dateText": "About 50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q48.htm"
+    }
+   ]
+  },
+  {
+   "book": "Judges",
+   "section": "Prophets",
+   "scrolls": [
+    {
+     "name": "4Q50 Judgesb",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q50.htm"
+    },
+    {
+     "name": "4Q49 Judgesa",
+     "place": "Qumran Cave 4",
+     "dateText": "50-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q49.htm"
+    },
+    {
+     "name": "1Q6 Judges",
+     "place": "Qumran Cave 1",
+     "dateText": "Before 68 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll1Q6.htm"
+    }
+   ]
+  },
+  {
+   "book": "Ruth",
+   "section": "Writings",
+   "scrolls": [
+    {
+     "name": "4Q104 Rutha",
+     "place": "Qumran Cave 4",
+     "dateText": "About 50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q104.htm"
+    },
+    {
+     "name": "4Q105 Ruthb",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q105.htm"
+    },
+    {
+     "name": "2Q16 Rutha",
+     "place": "Qumran Cave 2",
+     "dateText": "About 50 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll2Q16.htm"
+    },
+    {
+     "name": "2Q17 Ruthb",
+     "place": "Qumran Cave 2",
+     "dateText": "About 50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll2Q17.htm"
+    }
+   ]
+  },
+  {
+   "book": "Samuel",
+   "section": "Prophets",
+   "scrolls": [
+    {
+     "name": "4Q52 Samuelb",
+     "place": "Qumran Cave 4",
+     "dateText": "250 B.C.[1]",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q52.htm"
+    },
+    {
+     "name": "4Q51 Samuela",
+     "place": "Qumran Cave 4",
+     "dateText": "About 50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q51.htm"
+    },
+    {
+     "name": "4Q53 Samuelc",
+     "place": "Qumran Cave 4",
+     "dateText": "150-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q53.htm"
+    },
+    {
+     "name": "1Q7 Samuel",
+     "place": "Qumran Cave 1",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll1Q7.htm"
+    }
+   ]
+  },
+  {
+   "book": "Kings",
+   "section": "Prophets",
+   "scrolls": [
+    {
+     "name": "4Q54 Kings",
+     "place": "Qumran Cave 4",
+     "dateText": "50-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q54.htm"
+    },
+    {
+     "name": "6Q4 PapKings",
+     "place": "Qumran Cave 6",
+     "dateText": "150-75 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll6Q4.htm"
+    },
+    {
+     "name": "5Q2 Kings",
+     "place": "Qumran Cave 5",
+     "dateText": "150-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll5Q2.htm"
+    }
+   ]
+  },
+  {
+   "book": "Chronicles",
+   "section": "Writings",
+   "scrolls": [
+    {
+     "name": "4Q118 Chronicles",
+     "place": "Qumran Cave 4",
+     "dateText": "50-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/Scroll4Q118.htm"
+    }
+   ]
+  },
+  {
+   "book": "Ezra-Nehemiah",
+   "section": "Writings",
+   "scrolls": [
+    {
+     "name": "4Q117 Ezra",
+     "place": "Qumran Cave 4",
+     "dateText": "About 50 B.C.",
+     "language": "Hebrew and Aramaic",
+     "url": "http://dssenglishbible.com/Scroll4Q117.htm"
+    }
+   ]
+  },
+  {
+   "book": "Esther",
+   "section": "Writings",
+   "scrolls": []
+  },
+  {
+   "book": "Job",
+   "section": "Writings",
+   "scrolls": [
+    {
+     "name": "4Q100 Jobb",
+     "place": "Qumran Cave 4",
+     "dateText": "50-1 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q100.htm"
+    },
+    {
+     "name": "4Q99 Joba",
+     "place": "Qumran Cave 4",
+     "dateText": "175 - 60 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q99.htm"
+    },
+    {
+     "name": "4Q101 PaleoJobc",
+     "place": "Qumran Cave 4",
+     "dateText": "225-150 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q101.htm"
+    },
+    {
+     "name": "2Q15 Job",
+     "place": "Qumran Cave 2",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll2Q15.htm"
+    }
+   ]
+  },
+  {
+   "book": "Psalms",
+   "section": "Writings",
+   "scrolls": [
+    {
+     "name": "4Q84 Psalmsb",
+     "place": "Qumran Cave 4",
+     "dateText": "30-68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q84.htm"
+    },
+    {
+     "name": "4Q86 Psalmsd",
+     "place": "Qumran Cave 4",
+     "dateText": "About 50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q86.htm"
+    },
+    {
+     "name": "4Q88 Psalmsf",
+     "place": "Qumran Cave 4",
+     "dateText": "100-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q88.htm"
+    },
+    {
+     "name": "4Q90 Psalmsh",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q90.htm"
+    },
+    {
+     "name": "4Q92 Psalmsk",
+     "place": "Qumran Cave 4",
+     "dateText": "100-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q92.htm"
+    },
+    {
+     "name": "4Q94 Psalmsm",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q94.htm"
+    },
+    {
+     "name": "4Q96 Psalmso",
+     "place": "Qumran Cave 4",
+     "dateText": "50 - 1 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q96.htm"
+    },
+    {
+     "name": "4Q98 Psalmsq",
+     "place": "Qumran Cave 4",
+     "dateText": "50-68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q98.htm"
+    },
+    {
+     "name": "4Q98b Psalmss",
+     "place": "Qumran Cave 4",
+     "dateText": "50 - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q98b.htm"
+    },
+    {
+     "name": "4Q98d Psalmsu",
+     "place": "Qumran Cave 4",
+     "dateText": "About 50 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q98d.htm"
+    },
+    {
+     "name": "4Q98f Psalmsw",
+     "place": "Qumran Cave 4",
+     "dateText": "125-75 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q98f.htm"
+    },
+    {
+     "name": "4Q522 Psalms",
+     "place": "Qumran Cave 4",
+     "dateText": "70 - 30 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q522.htm"
+    },
+    {
+     "name": "4Q83 Psalmsa",
+     "place": "Qumran Cave 4",
+     "dateText": "200-100 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q83.htm"
+    },
+    {
+     "name": "4Q85 Psalmsc",
+     "place": "Qumran Cave 4",
+     "dateText": "30-68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q85.htm"
+    },
+    {
+     "name": "4Q87 Psalmse",
+     "place": "Qumran Cave 4",
+     "dateText": "30-68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q87.htm"
+    },
+    {
+     "name": "4Q89 Psalmsg",
+     "place": "Qumran Cave 4",
+     "dateText": "About 50 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q89.htm"
+    },
+    {
+     "name": "4Q91 Psalmsj",
+     "place": "Qumran Cave 4",
+     "dateText": "About 50 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q91.htm"
+    },
+    {
+     "name": "4Q93 Psalmsl",
+     "place": "Qumran Cave 4",
+     "dateText": "50-1 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q93.htm"
+    },
+    {
+     "name": "4Q95 Psalmsn",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q95.htm"
+    },
+    {
+     "name": "4Q97 Psalmsp",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q97.htm"
+    },
+    {
+     "name": "4Q98a Psalmsr",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q98a.htm"
+    },
+    {
+     "name": "4Q98c Psalmst",
+     "place": "Qumran Cave 4",
+     "dateText": "50-68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q98c.htm"
+    },
+    {
+     "name": "4Q98e Psalmsv",
+     "place": "Qumran Cave 4",
+     "dateText": "100 - 30 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q98e.htm"
+    },
+    {
+     "name": "4Q98g Psalmsx",
+     "place": "Qumran Cave 4",
+     "dateText": null,
+     "language": null,
+     "url": "http://dssenglishbible.com/ScrollsPsalms.htm"
+    },
+    {
+     "name": "1Q10 Psalmsa",
+     "place": "Qumran Cave 1",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll1Q10.htm"
+    },
+    {
+     "name": "1Q12 Psalmsc",
+     "place": "Qumran Cave 1",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll1Q12.htm"
+    },
+    {
+     "name": "3Q2 Psalms",
+     "place": "Qumran Cave 3",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll3Q2.htm"
+    },
+    {
+     "name": "6Q5 Psalms",
+     "place": "Qumran Cave 6",
+     "dateText": "About 50 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll6Q5.htm"
+    },
+    {
+     "name": "11Q5 Psalmsa",
+     "place": "Qumran Cave 11",
+     "dateText": "30-50 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll11Q5.htm"
+    },
+    {
+     "name": "11Q7 Psalmsc",
+     "place": "Qumran Cave 11",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll11Q7.htm"
+    },
+    {
+     "name": "11Q9 Psalmse",
+     "place": "Qumran Cave 11",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll11Q9.htm"
+    },
+    {
+     "name": "1Q11 Psalmsb",
+     "place": "Qumran Cave 1",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll1Q11.htm"
+    },
+    {
+     "name": "2Q14 Psalms",
+     "place": "Qumran Cave 2",
+     "dateText": "30 B.C. – 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll2Q14.htm"
+    },
+    {
+     "name": "5Q5 Psalms",
+     "place": "Qumran Cave 5",
+     "dateText": "1 - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll5Q5.htm"
+    },
+    {
+     "name": "8Q2 Psalms",
+     "place": "Qumran Cave 8",
+     "dateText": "1 - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll8Q2.htm"
+    },
+    {
+     "name": "11Q6 Psalmsb",
+     "place": "Qumran Cave 11",
+     "dateText": "1 - 50 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll11Q6.htm"
+    },
+    {
+     "name": "11Q8 Psalmsd",
+     "place": "Qumran Cave 11",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll11Q8.htm"
+    },
+    {
+     "name": "11Q11 Psalms",
+     "place": "Qumran Cave 11",
+     "dateText": "About 50 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll11Q11.htm"
+    },
+    {
+     "name": "Nahal Hever Psalms",
+     "place": "Nahal Hever",
+     "dateText": "50 - 100 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scrollnhpsalms.htm"
+    },
+    {
+     "name": "Masada Psalmsb",
+     "place": "Masada",
+     "dateText": "50 - 1 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scrollmasadapsalmsb.htm"
+    },
+    {
+     "name": "Masada Psalmsa",
+     "place": "Masada",
+     "dateText": "1 - 50 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scrollmasadapsalmsa.htm"
+    }
+   ]
+  },
+  {
+   "book": "Proverbs",
+   "section": "Writings",
+   "scrolls": [
+    {
+     "name": "4Q102 Proverbsa",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q102.htm"
+    },
+    {
+     "name": "4Q103 Proverbsb",
+     "place": "Qumran Cave 4",
+     "dateText": "30 - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q103.htm"
+    }
+   ]
+  },
+  {
+   "book": "Ecclesiastes",
+   "section": "Writings",
+   "scrolls": [
+    {
+     "name": "4Q109 Ecclesiastesa",
+     "place": "Qumran Cave 4",
+     "dateText": "175-150 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q109.htm"
+    },
+    {
+     "name": "4Q110 Ecclesiastesb",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q110.htm"
+    }
+   ]
+  },
+  {
+   "book": "Song of Songs",
+   "section": "Writings",
+   "scrolls": [
+    {
+     "name": "4Q106 Canticlesa",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q106.htm"
+    },
+    {
+     "name": "4Q108 Canticlesc",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q108.htm"
+    },
+    {
+     "name": "4Q107 Canticlesb",
+     "place": "Qumran Cave 4",
+     "dateText": "Before 30 B.C - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q107.htm"
+    },
+    {
+     "name": "6Q6 Canticles",
+     "place": "Qumran Cave 6",
+     "dateText": "About 50 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll6Q6.htm"
+    }
+   ]
+  },
+  {
+   "book": "Isaiah",
+   "section": "Prophets",
+   "scrolls": [
+    {
+     "name": "4Q55 Isaiaha",
+     "place": "Qumran Cave 4",
+     "dateText": "50-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q55.htm"
+    },
+    {
+     "name": "4Q57 Isaiahc",
+     "place": "Qumran Cave 4",
+     "dateText": "30-68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q57.htm"
+    },
+    {
+     "name": "4Q59 Isaiahe",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q59.htm"
+    },
+    {
+     "name": "4Q61 Isaiahg",
+     "place": "Qumran Cave 4",
+     "dateText": "50-1 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q61.htm"
+    },
+    {
+     "name": "4Q62a Isaiahi",
+     "place": "Qumran Cave 4",
+     "dateText": "100-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q62a.htm"
+    },
+    {
+     "name": "4Q64 Isaiahk",
+     "place": "Qumran Cave 4",
+     "dateText": "About 50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q64.htm"
+    },
+    {
+     "name": "4Q66 Isaiahm",
+     "place": "Qumran Cave 4",
+     "dateText": "100-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q66.htm"
+    },
+    {
+     "name": "4Q68 Isaiaho",
+     "place": "Qumran Cave 4",
+     "dateText": "100-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q68.htm"
+    },
+    {
+     "name": "4Q69a Isaiahq",
+     "place": "Qumran Cave 4",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q69a.htm"
+    },
+    {
+     "name": "4Q56 Isaiahb",
+     "place": "Qumran Cave 4",
+     "dateText": "50-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q56.htm"
+    },
+    {
+     "name": "4Q58 Isaiahd",
+     "place": "Qumran Cave 4",
+     "dateText": "30-68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q58.htm"
+    },
+    {
+     "name": "4Q60 Isaiahf",
+     "place": "Qumran Cave 4",
+     "dateText": "100-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q60.htm"
+    },
+    {
+     "name": "4Q62 Isaiahh",
+     "place": "Qumran Cave 4",
+     "dateText": "100-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q62.htm"
+    },
+    {
+     "name": "4Q63 Isaiahj",
+     "place": "Qumran Cave 4",
+     "dateText": "50-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q63.htm"
+    },
+    {
+     "name": "4Q65 Isaiahl",
+     "place": "Qumran Cave 4",
+     "dateText": "100-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q65.htm"
+    },
+    {
+     "name": "4Q67 Isaiahn",
+     "place": "Qumran Cave 4",
+     "dateText": "100-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q67.htm"
+    },
+    {
+     "name": "4Q69 PapIsaiahp",
+     "place": "Qumran Cave 4",
+     "dateText": "100-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q69.htm"
+    },
+    {
+     "name": "4Q69b Isaiahr",
+     "place": "Qumran Cave 4",
+     "dateText": "200-100 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q69b.htm"
+    },
+    {
+     "name": "1Q Isaiaha",
+     "place": "Qumran Cave 1",
+     "dateText": "About 125 B.C.[1]",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll1QIsaa.htm"
+    },
+    {
+     "name": "5Q3 Isaiah",
+     "place": "Qumran Cave 5",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll5Q3.htm"
+    },
+    {
+     "name": "1Q Isaiahb",
+     "place": "Qumran Cave 1",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll1QIsab.htm"
+    },
+    {
+     "name": "Mur Isaiah",
+     "place": "Wadi Murabbaat",
+     "dateText": "Before 135 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scrollwadiisa.htm"
+    }
+   ]
+  },
+  {
+   "book": "Jeremiah",
+   "section": "Prophets",
+   "scrolls": [
+    {
+     "name": "4Q71 Jeremiahb",
+     "place": "Qumran Cave 4",
+     "dateText": "250-150 B.C.",
+     "language": "Hebrew and Aramaic",
+     "url": "http://dssenglishbible.com/scroll4Q71.htm"
+    },
+    {
+     "name": "4Q72a Jeremiahd",
+     "place": "Qumran Cave 4",
+     "dateText": "250-150 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q72a.htm"
+    },
+    {
+     "name": "4Q70 Jeremiaha",
+     "place": "Qumran Cave 4",
+     "dateText": "250-150 B.C.",
+     "language": "Hebrew and Aramaic",
+     "url": "http://dssenglishbible.com/scroll4Q70.htm"
+    },
+    {
+     "name": "4Q72 Jeremiahc",
+     "place": "Qumran Cave 4",
+     "dateText": "250 B.C. - 150 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q72.htm"
+    },
+    {
+     "name": "4Q72b Jeremiahe",
+     "place": "Qumran Cave 4",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q72b.htm"
+    },
+    {
+     "name": "2Q13 Jeremiah",
+     "place": "Qumran Cave 2",
+     "dateText": "30 B.C. – 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll2Q13.htm"
+    }
+   ]
+  },
+  {
+   "book": "Lamentations",
+   "section": "Writings",
+   "scrolls": [
+    {
+     "name": "4Q111 Lamentations",
+     "place": "Qumran Cave 4",
+     "dateText": "30 - 1 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q111.htm"
+    },
+    {
+     "name": "3Q3 Lamentations",
+     "place": "Qumran Cave 3",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll3Q3.htm"
+    },
+    {
+     "name": "5Q6 Lamentationsa",
+     "place": "Qumran Cave 5",
+     "dateText": "About 50 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll5Q6.htm"
+    },
+    {
+     "name": "5Q7 Lamentationsb",
+     "place": "Qumran Cave 5",
+     "dateText": "Before 30 B.C - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll5Q7.htm"
+    }
+   ]
+  },
+  {
+   "book": "Ezekiel",
+   "section": "Prophets",
+   "scrolls": [
+    {
+     "name": "4Q73 Ezekiela",
+     "place": "Qumran Cave 4",
+     "dateText": "50-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q73.htm"
+    },
+    {
+     "name": "4Q75 Ezekielc",
+     "place": "Qumran Cave 4",
+     "dateText": "100-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q75.htm"
+    },
+    {
+     "name": "4Q74 Ezekielb",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q74.htm"
+    },
+    {
+     "name": "1Q9 Ezekiel",
+     "place": "Qumran Cave 1",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll1Q9.htm"
+    },
+    {
+     "name": "3Q1 Ezekiel",
+     "place": "Qumran Cave 3",
+     "dateText": "30 B.C. – 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll3Q1.htm"
+    },
+    {
+     "name": "11Q4 Ezekiel",
+     "place": "Qumran Cave 11",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll11Q4.htm"
+    },
+    {
+     "name": "Masada Ezekiel",
+     "place": "Masada",
+     "dateText": "Before 73 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scrollmasadaezek.htm"
+    }
+   ]
+  },
+  {
+   "book": "Daniel",
+   "section": "Writings",
+   "scrolls": [
+    {
+     "name": "4Q112 Daniela",
+     "place": "Qumran Cave 4",
+     "dateText": "75-25 B.C.",
+     "language": "Hebrew and Aramaic",
+     "url": "http://dssenglishbible.com/scroll4Q112.htm"
+    },
+    {
+     "name": "4Q114 Danielc",
+     "place": "Qumran Cave 4",
+     "dateText": "150-75 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q114.htm"
+    },
+    {
+     "name": "4Q116 Daniele",
+     "place": "Qumran Cave 4",
+     "dateText": "Between 150 B.C. and 75 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q116.htm"
+    },
+    {
+     "name": "4Q113 Danielb",
+     "place": "Qumran Cave 4",
+     "dateText": "Between 30 B.C. and 50 A.D.",
+     "language": "Hebrew and Aramaic",
+     "url": "http://dssenglishbible.com/scroll4Q113.htm"
+    },
+    {
+     "name": "4Q115 Danield",
+     "place": "Qumran Cave 4",
+     "dateText": "30 B.C. - 68 A.D.",
+     "language": "Aramaic",
+     "url": "http://dssenglishbible.com/scroll4Q115.htm"
+    },
+    {
+     "name": "1Q71 Daniela",
+     "place": "Qumran Cave 1",
+     "dateText": "Between 125 B.C. and 50 A.D.",
+     "language": "Hebrew and Aramaic",
+     "url": "http://dssenglishbible.com/scroll1Q71.htm"
+    },
+    {
+     "name": "1Q72 Danielb",
+     "place": "Qumran Cave 1",
+     "dateText": "Between 125 B.C. and 50 A.D.",
+     "language": "Aramaic",
+     "url": "http://dssenglishbible.com/scroll1Q72.htm"
+    },
+    {
+     "name": "6Q7 PapDaniel",
+     "place": "Qumran Cave 6",
+     "dateText": "About 50 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll6Q7.htm"
+    }
+   ]
+  },
+  {
+   "book": "Minor Prophets",
+   "section": "Prophets",
+   "scrolls": [
+    {
+     "name": "4Q76 Minor Prophetsa",
+     "place": "Qumran Cave 4",
+     "dateText": "150-125 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q76.htm"
+    },
+    {
+     "name": "4Q78 Minor Prophetsc",
+     "place": "Qumran Cave 4",
+     "dateText": "75-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q78.htm"
+    },
+    {
+     "name": "4Q80 Minor Prophetse",
+     "place": "Qumran Cave 4",
+     "dateText": "75-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q80.htm"
+    },
+    {
+     "name": "4Q82 Minor Prophetsg",
+     "place": "Qumran Cave 4",
+     "dateText": "30-1 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q82.htm"
+    },
+    {
+     "name": "4Q77 Minor Prophetsb",
+     "place": "Qumran Cave 4",
+     "dateText": "150-125 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q77.htm"
+    },
+    {
+     "name": "4Q79 Minor Prophetsd",
+     "place": "Qumran Cave 4",
+     "dateText": "75-50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q79.htm"
+    },
+    {
+     "name": "4Q81 Minor Prophetsf",
+     "place": "Qumran Cave 4",
+     "dateText": "175 - 50 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q81.htm"
+    },
+    {
+     "name": "5Q4 Amos",
+     "place": "Qumran Cave 5",
+     "dateText": "Before 68 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll5Q4.htm"
+    },
+    {
+     "name": "Nahal Hever Greek Minor Prophets",
+     "place": "Nahal Hever",
+     "dateText": "About 25 B.C.",
+     "language": "Greek",
+     "url": "http://dssenglishbible.com/scrollnhminor.htm"
+    },
+    {
+     "name": "Wadi Muraba'at Minor Prophets",
+     "place": "Wadi Murabbaat",
+     "dateText": "About 135 A.D.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scrollwadiminor.htm"
+    }
+   ]
+  }
+ ],
+ "outside": [
+  {
+   "book": "1 Enoch",
+   "manuscripts": 25,
+   "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+  },
+  {
+   "book": "Jubilees",
+   "manuscripts": 21,
+   "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+  },
+  {
+   "book": "Tobit",
+   "manuscripts": 5,
+   "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+  },
+  {
+   "book": "Sirach",
+   "manuscripts": 3,
+   "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+  },
+  {
+   "book": "Letter of Jeremiah",
+   "manuscripts": 1,
+   "url": "https://en.wikipedia.org/wiki/List_of_the_Dead_Sea_Scrolls"
+  }
+ ]
+}
