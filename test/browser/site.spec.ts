@@ -93,10 +93,11 @@ test("the papyri fill up with the years and depend on whose dates count", async 
   await expect(page.getByRole("region", { name: "P52" })).toContainText("125 to 175");
 });
 
+// The year moves on several times a second, so these two accept any year on the way.
 test("playing moves the year until it is paused", async ({ page }) => {
   await page.goto("infographics/papyri/");
   await page.getByRole("button", { name: "Play" }).click();
-  await expect(page).toHaveURL(/year=350/);
+  await expect(page).toHaveURL(/year=[3-7]\d\d$/);
   await page.getByRole("button", { name: "Pause" }).click();
   await expect(page.getByRole("button", { name: "Play" })).toBeVisible();
 });
@@ -104,7 +105,7 @@ test("playing moves the year until it is paused", async ({ page }) => {
 test("playing again from the end starts over", async ({ page }) => {
   await page.goto("infographics/papyri/?year=800");
   await page.getByRole("button", { name: "Play" }).click();
-  await expect(page).toHaveURL(/year=150/);
+  await expect(page).toHaveURL(/year=(1[2-9]|[2-6]\d)\d$/);
   await expect(page.getByRole("button", { name: "Pause" })).toBeVisible();
 });
 
