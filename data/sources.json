@@ -11663,5 +11663,4253 @@
   ],
   "imageUrl": null,
   "quote": null
+ },
+ {
+  "id": "res-gestae",
+  "label": "Res Gestae of Augustus",
+  "kind": "inscription",
+  "startYear": 14,
+  "endYear": 37,
+  "dateLabel": "text finished AD 14; copies cut soon after",
+  "dateBasis": "Augustus closed the text in the last months of his life. The stone copies belong to the years after his death.",
+  "textDateNote": "The end date is an estimate for the surviving copies, all from the province of Galatia.",
+  "found": {
+   "label": "Temple of Augustus and Rome, Ankara, Turkey",
+   "lat": 39.9444,
+   "lon": 32.8583,
+   "certainty": "certain",
+   "note": "The best copy never left the temple. Parts of other copies come from Apollonia and Antioch in Pisidia."
+  },
+  "foundYear": 1555,
+  "foundHow": "An embassy from the Holy Roman Empire to the Ottoman sultan saw the text on the temple wall in 1555. Houses built against the wall hid most of the Greek until W. J. Hamilton had one of them pulled down in 1836.",
+  "held": [
+   {
+    "label": "In place on the Temple of Augustus and Rome, Ankara",
+    "lat": 39.9444,
+    "lon": 32.8583
+   }
+  ],
+  "languages": [
+   "Latin",
+   "Greek"
+  ],
+  "scripts": [
+   "Latin capitals",
+   "Greek capitals"
+  ],
+  "material": "Stone walls of a temple; the bronze originals in Rome are lost",
+  "survivedBy": "Cut into the walls of a temple that still partly stands, while the bronze pillars in Rome disappeared.",
+  "summary": "The first Roman emperor lists his offices, gifts, buildings and victories in his own words. He asked for the text to be set up on bronze pillars in front of his tomb in Rome, and copies went to the provinces.",
+  "surprise": "He never names his enemies: Caesar's killers, and Mark Antony at Actium, appear without their names.",
+  "journey": [
+   {
+    "year": 14,
+    "place": "Rome",
+    "lat": 41.9061,
+    "lon": 12.4764,
+    "what": "The text is left with the emperor's will and later cut on two bronze pillars at his tomb.",
+    "url": "https://en.wikipedia.org/wiki/Res_Gestae_Divi_Augusti"
+   },
+   {
+    "year": 1555,
+    "place": "Ankara",
+    "lat": 39.9444,
+    "lon": 32.8583,
+    "what": "An embassy to the Ottoman sultan reads the Latin text on the temple.",
+    "url": "https://en.wikipedia.org/wiki/Temple_of_Augustus_and_Rome"
+   },
+   {
+    "year": 1836,
+    "place": "Ankara",
+    "lat": 39.9444,
+    "lon": 32.8583,
+    "what": "W. J. Hamilton has a house removed and uncovers a third of the Greek text.",
+    "url": "https://en.wikipedia.org/wiki/Res_Gestae_Divi_Augusti"
+   },
+   {
+    "year": 1907,
+    "place": "Ankara",
+    "lat": 39.9444,
+    "lon": 32.8583,
+    "what": "The Cornell Expedition begins to make paper casts of the inscription.",
+    "url": "https://en.wikipedia.org/wiki/Temple_of_Augustus_and_Rome"
+   }
+  ],
+  "quote": {
+   "text": "In my nineteenth year, on my own initiative and at my own expense, I raised an army with which I set free the state, which was oppressed by the domination of a faction.",
+   "locator": "Chapter 1",
+   "translator": "Thomas Bushnell",
+   "url": "https://classics.mit.edu/Augustus/deeds.html"
+  },
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "The Deeds of the Divine Augustus (translation of Thomas Bushnell)",
+    "publisher": "Internet Classics Archive, MIT",
+    "url": "https://classics.mit.edu/Augustus/deeds.html",
+    "supports": "full text in English"
+   },
+   {
+    "title": "Res Gestae Divi Augusti",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Res_Gestae_Divi_Augusti",
+    "supports": "copies, discovery and editions"
+   },
+   {
+    "title": "Temple of Augustus and Rome",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Temple_of_Augustus_and_Rome",
+    "supports": "the temple that carries the best copy"
+   }
+  ]
+ },
+ {
+  "id": "lapis-niger",
+  "label": "Lapis Niger inscription",
+  "kind": "inscription",
+  "startYear": -570,
+  "endYear": -550,
+  "dateLabel": "c. 570-550 BC",
+  "dateBasis": "The date usually given for the inscription. No date is written on the stone.",
+  "textDateNote": "The black paving above the stone is about five centuries younger.",
+  "found": {
+   "label": "Roman Forum, Rome",
+   "lat": 41.8925,
+   "lon": 12.4847,
+   "certainty": "certain",
+   "note": "Under a square of black paving in the old assembly place."
+  },
+  "foundYear": 1899,
+  "foundHow": "Workers under the architect Giacomo Boni uncovered the black paving on 10 January 1899. The inscribed pillar came to light below it on 30 May.",
+  "held": [
+   {
+    "label": "In place under the Roman Forum, Rome",
+    "lat": 41.8925,
+    "lon": 12.4847
+   }
+  ],
+  "languages": [
+   "Old Latin"
+  ],
+  "scripts": [
+   "Early Latin alphabet, lines running in alternate directions"
+  ],
+  "material": "Tuff stone pillar, broken at the top",
+  "survivedBy": "Buried when the Forum was rebuilt in the 1st century BC and sealed under black paving.",
+  "summary": "One of the oldest known texts in Latin, cut on a stone pillar in the Forum. It is badly broken, but it contains a word for \"king\" and seems to threaten anyone who harms or disturbs the place.",
+  "surprise": "Roman writers knew the black stone but no longer knew what it marked. Some took it for the grave of Romulus.",
+  "journey": [
+   {
+    "year": 1899,
+    "place": "Rome",
+    "lat": 41.8925,
+    "lon": 12.4847,
+    "what": "Giacomo Boni's team finds the black paving and then the inscription.",
+    "url": "https://www.ledonline.it/acme/allegati/Acme-05-III-03-Porretta.pdf"
+   },
+   {
+    "year": 1906,
+    "place": "Rome",
+    "lat": 41.8925,
+    "lon": 12.4847,
+    "what": "The linguist Ferdinand de Saussure attends a meeting in Rome while he studies the text.",
+    "url": "https://revues.droz.org/CFS/article/download/CFS_73_213-234/pdf"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "What did the black stone mark?",
+   "positions": [
+    {
+     "claim": "The grave of Romulus, or the place where he was killed.",
+     "heldBy": "A Roman tradition",
+     "url": "https://en.wikipedia.org/wiki/Lapis_Niger"
+    },
+    {
+     "claim": "The grave of Hostus Hostilius, or the spot where Faustulus fell.",
+     "heldBy": "Other Roman traditions",
+     "url": "https://en.wikipedia.org/wiki/Lapis_Niger"
+    },
+    {
+     "claim": "A place with a sacred rule: yoked animals had to be kept from spoiling the omens of the king or the augurs.",
+     "heldBy": "Georges Dumezil, from the inscription",
+     "url": "https://en.wikipedia.org/wiki/Lapis_Niger"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Paola Porretta on the finding of the lapis niger",
+    "publisher": "Acme, University of Milan",
+    "url": "https://www.ledonline.it/acme/allegati/Acme-05-III-03-Porretta.pdf",
+    "supports": "the find of January 1899 and the debate in the press"
+   },
+   {
+    "title": "Study on Saussure and the inscription of the Lapis Niger",
+    "publisher": "Cahiers Ferdinand de Saussure, Droz",
+    "url": "https://revues.droz.org/CFS/article/download/CFS_73_213-234/pdf",
+    "supports": "the study of the inscription in 1906"
+   },
+   {
+    "title": "Lapis Niger",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lapis_Niger",
+    "supports": "text, date and interpretations"
+   },
+   {
+    "title": "Old Latin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Old_Latin",
+    "supports": "its place among early Latin texts"
+   }
+  ]
+ },
+ {
+  "id": "pompeii-graffiti",
+  "label": "Graffiti of Pompeii",
+  "kind": "collection",
+  "startYear": -80,
+  "endYear": 79,
+  "dateLabel": "mostly 1st century BC to AD 79",
+  "dateBasis": "Buried in the eruption of AD 79.",
+  "textDateNote": "The early limit is approximate.",
+  "found": {
+   "label": "Pompeii, Italy",
+   "lat": 40.75,
+   "lon": 14.486,
+   "certainty": "certain",
+   "note": "On house fronts, shops, taverns and public buildings."
+  },
+  "foundYear": 1748,
+  "foundHow": "Seen since digging began at Pompeii in 1748 and recorded by scholars from the 1800s on.",
+  "held": [
+   {
+    "label": "In place at Pompeii",
+    "lat": 40.75,
+    "lon": 14.486
+   },
+   {
+    "label": "National Archaeological Museum, Naples",
+    "lat": 40.8534,
+    "lon": 14.2505
+   }
+  ],
+  "languages": [
+   "Latin",
+   "some Greek"
+  ],
+  "scripts": [
+   "Roman cursive",
+   "Capitals"
+  ],
+  "material": "Scratched or painted on wall plaster; some in charcoal",
+  "survivedBy": "Covered by volcanic ash. Over 90 percent of those recorded have been lost to the weather since then and are known only from the records of scholars.",
+  "summary": "More than 11,000 messages from the walls of one town: election notices, adverts for gladiators, love notes, insults and lines of poetry. They show ordinary people writing.",
+  "surprise": "More than fifty of them quote or mention Virgil, mostly the opening words of the Aeneid.",
+  "journey": [
+   {
+    "year": 79,
+    "place": "Pompeii",
+    "lat": 40.75,
+    "lon": 14.486,
+    "what": "The eruption of Vesuvius buries the walls.",
+    "url": "https://whc.unesco.org/en/list/829"
+   },
+   {
+    "year": 1748,
+    "place": "Pompeii",
+    "lat": 40.75,
+    "lon": 14.486,
+    "what": "Digging at the site begins.",
+    "url": "https://en.wikipedia.org/wiki/Pompeii"
+   },
+   {
+    "year": 2018,
+    "place": "Pompeii",
+    "lat": 40.75,
+    "lon": 14.486,
+    "what": "A note in charcoal dated 17 October is found and reopens the question of the date of the eruption.",
+    "url": "https://www.livescience.com/63866-pompeii-graffiti-rewrites-vesuvius-timeline.html"
+   }
+  ],
+  "quote": {
+   "text": "There will be a big hunt and awnings. Aemilius Celer wrote this by the light of the moon.",
+   "locator": "Notice for a gladiator show, no. 4",
+   "translator": "William Stearns Davis",
+   "url": "https://sourcebooks.fordham.edu/ancient/pompeii-inscriptions.asp"
+  },
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Graffiti from Pompeii",
+    "publisher": "Internet Ancient History Sourcebook, Fordham University",
+    "url": "https://sourcebooks.fordham.edu/ancient/pompeii-inscriptions.asp",
+    "supports": "a selection in translation"
+   },
+   {
+    "title": "Roman graffiti",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Roman_graffiti",
+    "supports": "number, places and quotations of Virgil"
+   },
+   {
+    "title": "Pompeii graffiti rewrites Vesuvius timeline",
+    "publisher": "Live Science",
+    "url": "https://www.livescience.com/63866-pompeii-graffiti-rewrites-vesuvius-timeline.html",
+    "supports": "the charcoal note of 17 October"
+   }
+  ]
+ },
+ {
+  "id": "lyon-tablet",
+  "label": "Lyon Tablet",
+  "kind": "inscription",
+  "startYear": 48,
+  "endYear": 54,
+  "dateLabel": "AD 48 or soon after",
+  "dateBasis": "The speech was given in AD 48.",
+  "textDateNote": "The end year is an estimate for the bronze copy.",
+  "found": {
+   "label": "Croix-Rousse hill, Lyon, France",
+   "lat": 45.77,
+   "lon": 4.827,
+   "certainty": "certain",
+   "note": "Near the sanctuary where the peoples of Gaul met."
+  },
+  "foundYear": 1528,
+  "foundHow": "A cloth merchant found it in his vineyard in 1528.",
+  "held": [
+   {
+    "label": "Lugdunum, museum of Roman Lyon",
+    "lat": 45.7597,
+    "lon": 4.8194
+   }
+  ],
+  "languages": [
+   "Latin"
+  ],
+  "scripts": [
+   "Roman capitals"
+  ],
+  "material": "Bronze plate; the lower part survives",
+  "survivedBy": "Lost in the ground, and so not melted down like most ancient bronze.",
+  "summary": "Part of a speech in which the emperor Claudius asked the Senate to accept leading men from Gaul. It can be laid beside the version that the historian Tacitus wrote some seventy years later.",
+  "surprise": "One line tells Claudius by name to come to the point. It can be read as the emperor talking to himself or as a senator calling out.",
+  "journey": [
+   {
+    "year": 48,
+    "place": "Rome",
+    "lat": 41.893,
+    "lon": 12.483,
+    "what": "Claudius gives the speech in the Senate.",
+    "url": "https://topostext.org/work/200"
+   },
+   {
+    "year": 1528,
+    "place": "Lyon",
+    "lat": 45.77,
+    "lon": 4.827,
+    "what": "A cloth merchant finds the lower part in his vineyard.",
+    "url": "https://en.wikipedia.org/wiki/Lyon_Tablet"
+   }
+  ],
+  "quote": {
+   "text": "But it's time, Tiberius Caesar Germanicus, to discover to the Conscript Fathers what your speech tend toward",
+   "locator": "Column 2",
+   "translator": "translation given on Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lyon_Tablet"
+  },
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Lyon Tablet",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lyon_Tablet",
+    "supports": "text, find and date"
+   },
+   {
+    "title": "Tacitus, Annals (translation of A. S. Kline)",
+    "publisher": "ToposText",
+    "url": "https://topostext.org/work/200",
+    "supports": "Book 11.23-25, the version of Tacitus"
+   },
+   {
+    "title": "Lugdunum lyon",
+    "publisher": "Livius.org",
+    "url": "https://www.livius.org/articles/place/lugdunum-lyon/",
+    "supports": "Claudius and the city"
+   }
+  ]
+ },
+ {
+  "id": "claudius-letter-to-the-alexandrians",
+  "label": "Letter of Claudius to the Alexandrians",
+  "kind": "manuscript",
+  "startYear": 41,
+  "endYear": 41,
+  "dateLabel": "AD 41",
+  "dateBasis": "The covering edict is dated 10 November 41.",
+  "textDateNote": "The front of the papyrus is a tax register of AD 37/38.",
+  "found": {
+   "label": "Philadelphia, modern Gharabet el-Gerza, Fayum, Egypt",
+   "lat": 29.4538,
+   "lon": 31.0803,
+   "certainty": "probable",
+   "note": "Known from the tax register on the front, not from a recorded dig."
+  },
+  "foundYear": null,
+  "foundHow": "It reached the antiquities trade in Egypt. The British Museum bought it on 9 July 1921 from the dealer Maurice Nahman through E. A. Wallis Budge.",
+  "held": [
+   {
+    "label": "British Library, London",
+    "lat": 51.5299,
+    "lon": -0.127,
+    "shelfmark": "Papyrus 2248"
+   }
+  ],
+  "languages": [
+   "Greek"
+  ],
+  "scripts": [
+   "Small Greek cursive"
+  ],
+  "material": "Papyrus roll, 29.5 by 116.5 cm",
+  "survivedBy": "Copied on the back of a used tax register and preserved by the dry ground of Egypt.",
+  "summary": "Copy of a letter in which the emperor Claudius answers an embassy from Alexandria after violence between Greeks and Jews. He tells both sides to keep the peace and turns down divine honours.",
+  "surprise": "Somebody copied the emperor's words on the back of an old village tax list.",
+  "journey": [
+   {
+    "year": 41,
+    "place": "Alexandria",
+    "lat": 31.2,
+    "lon": 29.9,
+    "what": "The prefect of Egypt puts the letter on public display.",
+    "url": "https://www.csun.edu/~hcfll004/claualex.html"
+   },
+   {
+    "year": 1921,
+    "place": "Egypt",
+    "lat": 26.8,
+    "lon": 30.8,
+    "what": "The papyrus is bought from the dealer Maurice Nahman. The record does not say in which town.",
+    "url": "https://searcharchives.bl.uk/catalog/040-002105459"
+   },
+   {
+    "year": 1924,
+    "place": "London",
+    "lat": 51.519,
+    "lon": -0.127,
+    "what": "H. I. Bell publishes the text.",
+    "url": "https://searcharchives.bl.uk/catalog/040-002105459"
+   }
+  ],
+  "quote": {
+   "text": "I explicitly order the Jews not to agitate for more privileges than they formerly possessed",
+   "locator": "Letter of Claudius",
+   "translator": "adapted from A. S. Hunt and C. C. Edgar",
+   "url": "https://www.csun.edu/~hcfll004/claualex.html"
+  },
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Papyrus 2248, catalogue record",
+    "publisher": "British Library",
+    "url": "https://searcharchives.bl.uk/catalog/040-002105459",
+    "supports": "date, size, purchase and shelfmark"
+   },
+   {
+    "title": "Claudius' letter to the Alexandrians",
+    "publisher": "California State University, Northridge",
+    "url": "https://www.csun.edu/~hcfll004/claualex.html",
+    "supports": "full text in English"
+   },
+   {
+    "title": "Notes on Claudius",
+    "publisher": "Roger Pearse",
+    "url": "https://roger-pearse.com/weblog/tag/claudius/",
+    "supports": "the edict, the copy and Bell's edition"
+   }
+  ]
+ },
+ {
+  "id": "trajans-column-reliefs",
+  "label": "Reliefs of Trajan's Column",
+  "kind": "artifact",
+  "startYear": 107,
+  "endYear": 113,
+  "dateLabel": "AD 107-113",
+  "dateBasis": "The column was dedicated on 12 May 113.",
+  "textDateNote": "",
+  "found": {
+   "label": "Trajan's Forum, Rome",
+   "lat": 41.8958,
+   "lon": 12.4842,
+   "certainty": "certain",
+   "note": "Never buried."
+  },
+  "foundYear": null,
+  "foundHow": "Never lost: the column has stood in its place since AD 113.",
+  "held": [
+   {
+    "label": "In place on Trajan's Column, Rome",
+    "lat": 41.8958,
+    "lon": 12.4842
+   }
+  ],
+  "languages": [
+   "No text in the frieze; Latin on the base"
+  ],
+  "scripts": [
+   "Roman capitals on the base"
+  ],
+  "material": "Marble, carved in low relief",
+  "survivedBy": "The column stayed upright, and since 1587 it has carried a statue of Saint Peter.",
+  "summary": "A stone picture story that winds 23 times around the column and shows Trajan's two wars in Dacia. For wars whose written histories are mostly lost, it is the fullest record, told from the Roman side.",
+  "surprise": "It shows 2,662 people in 155 scenes, and Trajan himself appears in 58 of them.",
+  "journey": [
+   {
+    "year": 113,
+    "place": "Rome",
+    "lat": 41.8958,
+    "lon": 12.4842,
+    "what": "The column is dedicated.",
+    "url": "https://en.wikipedia.org/wiki/Trajan%27s_Column"
+   },
+   {
+    "year": 1587,
+    "place": "Rome",
+    "lat": 41.8958,
+    "lon": 12.4842,
+    "what": "A statue of Saint Peter is placed on top.",
+    "url": "https://www.turismoroma.it/en/places/trajan%E2%80%99s-column"
+   }
+  ],
+  "quote": null,
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Trajan's Column",
+    "publisher": "National Geographic",
+    "url": "https://www.nationalgeographic.com/trajan-column/",
+    "supports": "scenes, figures and viewing points"
+   },
+   {
+    "title": "Trajan's Column project",
+    "publisher": "University of St Andrews",
+    "url": "https://arts.st-andrews.ac.uk/trajans-column/",
+    "supports": "photographs and numbering of the figures"
+   },
+   {
+    "title": "Trajan's Column",
+    "publisher": "Turismo Roma, City of Rome",
+    "url": "https://www.turismoroma.it/en/places/trajan%E2%80%99s-column",
+    "supports": "the column and its later history"
+   },
+   {
+    "title": "Trajan's Column",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Trajan%27s_Column",
+    "supports": "dates, size and casts"
+   }
+  ]
+ },
+ {
+  "id": "tabula-peutingeriana",
+  "label": "Peutinger Map",
+  "kind": "manuscript",
+  "startYear": 1175,
+  "endYear": 1225,
+  "dateLabel": "c. 1200, copy of a late Roman map",
+  "dateBasis": "Handwriting of the copy.",
+  "textDateNote": "The Roman map behind it is usually dated to the 4th or 5th century, with older parts.",
+  "found": {
+   "label": "Library in Worms, Germany (reported)",
+   "lat": 49.63,
+   "lon": 8.36,
+   "certainty": "possible",
+   "note": "The place rests on later reports about the finder."
+  },
+  "foundYear": 1494,
+  "foundHow": "The scholar Conrad Celtes came upon it in a library in 1494 and left it in his will to Konrad Peutinger of Augsburg. Some scholars think that he stole it.",
+  "held": [
+   {
+    "label": "Austrian National Library, Vienna",
+    "lat": 48.206,
+    "lon": 16.366,
+    "shelfmark": "Cod. 324"
+   }
+  ],
+  "languages": [
+   "Latin"
+  ],
+  "scripts": [
+   "Medieval Latin book hand"
+  ],
+  "material": "Eleven sheets of parchment, once a roll 6.75 metres long",
+  "survivedBy": "A medieval copyist repeated a Roman map that has since been lost.",
+  "summary": "A long, narrow map of the Roman road network from western Europe to India, with towns, distances and rest stops. It is the only known copy of such a map from the Roman world.",
+  "surprise": "It still marks Pompeii, which had been under ash for centuries, and in India it notes that elephants are born there.",
+  "journey": [
+   {
+    "year": 1494,
+    "place": "Worms",
+    "lat": 49.63,
+    "lon": 8.36,
+    "what": "Conrad Celtes finds the map.",
+    "url": "https://en.wikipedia.org/wiki/Tabula_Peutingeriana"
+   },
+   {
+    "year": 1508,
+    "place": "Augsburg",
+    "lat": 48.37,
+    "lon": 10.9,
+    "what": "Celtes dies and leaves it to Konrad Peutinger.",
+    "url": "https://en.wikipedia.org/wiki/Tabula_Peutingeriana"
+   },
+   {
+    "year": 1738,
+    "place": "Vienna",
+    "lat": 48.206,
+    "lon": 16.366,
+    "what": "The imperial library in Vienna has the map after the death of Prince Eugene.",
+    "url": "https://en.wikipedia.org/wiki/Tabula_Peutingeriana"
+   },
+   {
+    "year": 2007,
+    "place": "Vienna",
+    "lat": 48.206,
+    "lon": 16.366,
+    "what": "It enters UNESCO's Memory of the World register.",
+    "url": "https://www.unesco.org/en/memory-world/tabula-peutingeriana"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "How old is the map that was copied?",
+   "positions": [
+    {
+     "claim": "A late Roman map, last revised in the 4th or early 5th century, that goes back to the world map of Agrippa.",
+     "heldBy": "The usual view; Glen Bowersock argues for Agrippa's map as the model",
+     "url": "https://en.wikipedia.org/wiki/Tabula_Peutingeriana"
+    },
+    {
+     "claim": "A map made under the Carolingian kings.",
+     "heldBy": "Emily Albu",
+     "url": "https://en.wikipedia.org/wiki/Tabula_Peutingeriana"
+    }
+   ]
+  },
+  "imageUrl": "https://www.unesco.org/en/memory-world/tabula-peutingeriana",
+  "citations": [
+   {
+    "title": "Tabula Peutingeriana",
+    "publisher": "UNESCO Memory of the World",
+    "url": "https://www.unesco.org/en/memory-world/tabula-peutingeriana",
+    "supports": "date, sheets, content and shelfmark"
+   },
+   {
+    "title": "Federico De Romanis, Ivory from Muziris (ISAW Papers 8)",
+    "publisher": "Institute for the Study of the Ancient World, New York University",
+    "url": "https://dlib.nyu.edu/awdl/isaw/isaw-papers/8/",
+    "supports": "the elephants near Muziris"
+   },
+   {
+    "title": "Tabula Peutingeriana",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tabula_Peutingeriana",
+    "supports": "finding, owners and the debate about its model"
+   }
+  ]
+ },
+ {
+  "id": "vergilius-vaticanus",
+  "label": "Vatican Virgil",
+  "kind": "manuscript",
+  "startYear": 390,
+  "endYear": 410,
+  "dateLabel": "c. AD 400",
+  "dateBasis": "Style of the script and pictures; the Vatican record gives the 4th century.",
+  "textDateNote": "The poems were written in the 1st century BC.",
+  "found": {
+   "label": "Rome, Italy",
+   "lat": 41.893,
+   "lon": 12.483,
+   "certainty": "probable",
+   "note": "Place of making. The book was never lost in the ground."
+  },
+  "foundYear": null,
+  "foundHow": "It passed from library to library. Tours had it in the 9th century, and scholars in Italy owned it from the 15th.",
+  "held": [
+   {
+    "label": "Vatican Library",
+    "lat": 41.9047,
+    "lon": 12.4544,
+    "shelfmark": "Vat. lat. 3225"
+   }
+  ],
+  "languages": [
+   "Latin"
+  ],
+  "scripts": [
+   "Rustic capitals"
+  ],
+  "material": "Parchment; 76 leaves survive",
+  "survivedBy": "It was valued as a work of art, first in a monastery and then by collectors.",
+  "summary": "Remains of a large picture book with Virgil's Aeneid and Georgics. Its fifty paintings make it the oldest of only three illustrated books of classical literature that survive from antiquity.",
+  "surprise": "Artists around Raphael studied and copied its pictures more than a thousand years after they were painted.",
+  "journey": [
+   {
+    "year": 400,
+    "place": "Rome",
+    "lat": 41.893,
+    "lon": 12.483,
+    "what": "The book is written and painted.",
+    "url": "https://en.wikipedia.org/wiki/Vergilius_Vaticanus"
+   },
+   {
+    "year": 850,
+    "place": "Tours",
+    "lat": 47.394,
+    "lon": 0.685,
+    "what": "It is at the monastery of Saint Martin, where a painter borrows two figures for a Bible.",
+    "url": "https://en.wikipedia.org/wiki/Vergilius_Vaticanus"
+   },
+   {
+    "year": 1513,
+    "place": "Rome",
+    "lat": 41.893,
+    "lon": 12.483,
+    "what": "It comes to Rome with the scholar Pietro Bembo.",
+    "url": "https://en.wikipedia.org/wiki/Vergilius_Vaticanus"
+   },
+   {
+    "year": 1579,
+    "place": "Rome",
+    "lat": 41.893,
+    "lon": 12.483,
+    "what": "Fulvio Orsini buys it from Bembo's son.",
+    "url": "https://en.wikipedia.org/wiki/Vergilius_Vaticanus"
+   },
+   {
+    "year": 1600,
+    "place": "Vatican City",
+    "lat": 41.9047,
+    "lon": 12.4544,
+    "what": "It goes to the Vatican Library with Orsini's books.",
+    "url": "https://en.wikipedia.org/wiki/Vergilius_Vaticanus"
+   }
+  ],
+  "quote": null,
+  "dispute": null,
+  "imageUrl": "https://digi.vatlib.it/view/MSS_Vat.lat.3225",
+  "citations": [
+   {
+    "title": "Vat. lat. 3225, manuscript record",
+    "publisher": "Vatican Library",
+    "url": "https://digi.vatlib.it/mss/detail/Vat.lat.3225",
+    "supports": "content and date in the library record"
+   },
+   {
+    "title": "Vergilius Vaticanus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vergilius_Vaticanus",
+    "supports": "pictures, owners and history"
+   }
+  ]
+ },
+ {
+  "id": "price-edict",
+  "label": "Edict on Maximum Prices",
+  "kind": "inscription",
+  "startYear": 301,
+  "endYear": 301,
+  "dateLabel": "AD 301",
+  "dateBasis": "Historians date the law to 301, among other measures of the emperors against rising prices.",
+  "textDateNote": "",
+  "found": {
+   "label": "Aphrodisias, Turkey (fullest copy)",
+   "lat": 37.708,
+   "lon": 28.723,
+   "certainty": "certain",
+   "note": "Pieces of other copies come from many towns, most of them in the east."
+  },
+  "foundYear": 1709,
+  "foundHow": "William Sherard, English consul at Smyrna, copied a first text at Stratonikeia in 1709. Large parts of the Aphrodisias copy were found in 1970.",
+  "held": [
+   {
+    "label": "Aphrodisias, Turkey",
+    "lat": 37.708,
+    "lon": 28.723
+   }
+  ],
+  "languages": [
+   "Latin",
+   "Greek"
+  ],
+  "scripts": [
+   "Roman capitals",
+   "Greek capitals"
+  ],
+  "material": "Marble panels and stone walls",
+  "survivedBy": "It was cut in stone in many towns, so that pieces of one copy fill the gaps in others.",
+  "summary": "Law by which Diocletian and his fellow emperors set the highest price allowed for some 1,400 goods, wages and services. It is a unique list of what things cost in the Roman world.",
+  "surprise": "The two dearest items cost the same, 150,000 denarii: a pound of purple silk and a live lion.",
+  "journey": [
+   {
+    "year": 301,
+    "place": "Aphrodisias",
+    "lat": 37.708,
+    "lon": 28.723,
+    "what": "The law is cut on the front of the town basilica.",
+    "url": "https://news.ku.edu/news/article/extensive-project-new-book-reveal-monument-to-inflation-in-roman-times"
+   },
+   {
+    "year": 1709,
+    "place": "Stratonikeia",
+    "lat": 37.315,
+    "lon": 28.066,
+    "what": "William Sherard makes the first modern copy.",
+    "url": "https://en.wikipedia.org/wiki/Edict_on_Maximum_Prices"
+   },
+   {
+    "year": 1970,
+    "place": "Aphrodisias",
+    "lat": 37.708,
+    "lon": 28.723,
+    "what": "Large parts of the panels are dug up at the basilica.",
+    "url": "https://news.ku.edu/news/article/extensive-project-new-book-reveal-monument-to-inflation-in-roman-times"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "Did the law work?",
+   "positions": [
+    {
+     "claim": "The emperors had caused the high prices themselves, and meddling with them led to fighting and bloodshed.",
+     "heldBy": "Lactantius, a Christian opponent of Diocletian",
+     "url": "https://en.wikipedia.org/wiki/Edict_on_Maximum_Prices"
+    },
+    {
+     "claim": "It seems to have slowed prices for a time, but it was enforced unevenly, had limited success and was mostly ignored by 305.",
+     "heldBy": "Modern historians",
+     "url": "https://en.wikipedia.org/wiki/Edict_on_Maximum_Prices"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Extensive project, new book reveal monument to inflation in Roman times",
+    "publisher": "University of Kansas",
+    "url": "https://news.ku.edu/news/article/extensive-project-new-book-reveal-monument-to-inflation-in-roman-times",
+    "supports": "the Aphrodisias copy, its size and its prices"
+   },
+   {
+    "title": "Edict on Maximum Prices",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Edict_on_Maximum_Prices",
+    "supports": "finds, editions and effect"
+   },
+   {
+    "title": "Diocletian",
+    "publisher": "Livius.org",
+    "url": "https://www.livius.org/articles/person/diocletian/",
+    "supports": "the edict in the year 301"
+   }
+  ]
+ },
+ {
+  "id": "pilate-stone",
+  "label": "Pilate Stone",
+  "kind": "inscription",
+  "startYear": 26,
+  "endYear": 37,
+  "dateLabel": "AD 26 to 37",
+  "dateBasis": "Pilate's time as prefect of Judaea.",
+  "textDateNote": "",
+  "found": {
+   "label": "Caesarea Maritima, Roman theatre",
+   "lat": 32.5,
+   "lon": 34.89167,
+   "certainty": "certain",
+   "note": "It was not in its first place. Builders of the 4th century had used it again in a flight of steps."
+  },
+  "foundYear": 1961,
+  "foundHow": "An Italian team under Antonio Frova found it in June 1961 while clearing the theatre at Caesarea. Maria Teresa Fortuna Canivet noticed the block in a staircase.",
+  "held": [
+   {
+    "label": "Israel Museum, Jerusalem",
+    "lat": 31.7725,
+    "lon": 35.2042
+   }
+  ],
+  "languages": [
+   "Latin"
+  ],
+  "scripts": [
+   "Latin capitals"
+  ],
+  "material": "Limestone block, 82 by 65 cm",
+  "survivedBy": "It was built into a later staircase, which protected part of the writing.",
+  "summary": "This damaged block carries the name of Pontius Pilate and the title prefect of Judaea. It is the only object from his lifetime known to bear his name in stone. He seems to have dedicated a building in honour of the emperor Tiberius.",
+  "surprise": "The stone calls Pilate a prefect, although later authors such as Tacitus call him a procurator.",
+  "journey": [
+   {
+    "year": 30,
+    "place": "Caesarea Maritima",
+    "lat": 32.5,
+    "lon": 34.89167,
+    "what": "Set up on a building called the Tiberieum, probably a temple, at some time during Pilate's term.",
+    "url": "https://artsandculture.google.com/asset/SgGV0ad7K8m3BQ"
+   },
+   {
+    "year": 350,
+    "place": "Caesarea Maritima, theatre",
+    "lat": 32.5,
+    "lon": 34.89167,
+    "what": "Used again as a building stone in a staircase in the 4th century; the exact year is unknown.",
+    "url": "https://en.wikipedia.org/wiki/Pilate_stone"
+   },
+   {
+    "year": 1961,
+    "place": "Caesarea Maritima",
+    "lat": 32.5,
+    "lon": 34.89167,
+    "what": "Found by the Italian expedition.",
+    "url": "https://en.wikipedia.org/wiki/Pilate_stone"
+   },
+   {
+    "year": null,
+    "place": "Israel Museum, Jerusalem",
+    "lat": 31.7725,
+    "lon": 35.2042,
+    "what": "Moved to the museum, where it is on show. A copy stands at Caesarea.",
+    "url": "https://en.wikipedia.org/wiki/Pilate_stone"
+   }
+  ],
+  "quote": {
+   "text": "To the Divine Augusti [this] Tiberieum ...Pontius Pilate ...prefect of Judea ...has dedicated [this]",
+   "locator": "Reconstructed text in English translation",
+   "url": "https://en.wikipedia.org/wiki/Pilate_stone"
+  },
+  "dispute": null,
+  "imageUrl": "https://artsandculture.google.com/asset/SgGV0ad7K8m3BQ",
+  "citations": [
+   {
+    "title": "Latin dedicatory inscription mentioning Pontius Pilate",
+    "publisher": "Israel Museum, Jerusalem, on Google Arts & Culture",
+    "url": "https://artsandculture.google.com/asset/SgGV0ad7K8m3BQ",
+    "supports": "Find place, reuse in the staircase, probable temple of Tiberius"
+   },
+   {
+    "title": "Inscription of Pontius Pilate (text and bibliography)",
+    "publisher": "Université Grenoble Alpes, Droit romain",
+    "url": "https://droitromain.univ-grenoble-alpes.fr/Varia/Pontius_Pilatus_AE.htm",
+    "supports": "Latin text and scholarly publications"
+   },
+   {
+    "title": "Pilate stone",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pilate_stone",
+    "supports": "Size, year and people of the find"
+   }
+  ]
+ },
+ {
+  "id": "delphi-gallio-inscription",
+  "label": "Delphi Gallio Inscription",
+  "kind": "inscription",
+  "startYear": 52,
+  "endYear": 52,
+  "dateLabel": "AD 52",
+  "dateBasis": "The titles of Claudius in the letter, among them his 26th acclamation as commander.",
+  "textDateNote": "",
+  "found": {
+   "label": "Sanctuary of Apollo, Delphi",
+   "lat": 38.4824,
+   "lon": 22.5012,
+   "certainty": "certain",
+   "note": "The pieces lay in the area of the temple of Apollo."
+  },
+  "foundYear": 1905,
+  "foundHow": "French excavators found the pieces at Delphi. The first were published in 1905. More pieces were added later, and nine are now counted.",
+  "held": [
+   {
+    "label": "Delphi Archaeological Museum",
+    "lat": 38.48013,
+    "lon": 22.49993
+   }
+  ],
+  "languages": [
+   "Greek"
+  ],
+  "scripts": [
+   "Greek capitals"
+  ],
+  "material": "Limestone, nine fragments",
+  "survivedBy": "The broken pieces stayed in the ruins of the sanctuary.",
+  "summary": "In this letter the emperor Claudius deals with the shrinking population of Delphi and mentions a report from Gallio, his friend and proconsul. Acts says that Paul stood before the same Gallio in Corinth. The stone therefore gives one of the few firm dates in the life of Paul.",
+  "surprise": "A letter about finding new settlers for Delphi became the main anchor for the dates of the apostle Paul.",
+  "journey": [
+   {
+    "year": 52,
+    "place": "Delphi",
+    "lat": 38.4824,
+    "lon": 22.5012,
+    "what": "The letter of Claudius is cut in stone at the sanctuary of Apollo.",
+    "url": "https://en.wikipedia.org/wiki/Delphi_Inscription"
+   },
+   {
+    "year": 1905,
+    "place": "Delphi",
+    "lat": 38.4824,
+    "lon": 22.5012,
+    "what": "The first fragments become known to scholars.",
+    "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/147635.pdf"
+   },
+   {
+    "year": 1970,
+    "place": "Delphi",
+    "lat": 38.48013,
+    "lon": 22.49993,
+    "what": "André Plassart publishes a new edition of the letter.",
+    "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/147635.pdf"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "To whom did Claudius write?",
+   "positions": [
+    {
+     "claim": "To the successor of Gallio as governor of Achaia.",
+     "heldBy": "André Plassart",
+     "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/147635.pdf"
+    },
+    {
+     "claim": "To a community, either the city of Delphi or the council that ran the sanctuary.",
+     "heldBy": "James H. Oliver",
+     "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/147635.pdf"
+    }
+   ]
+  },
+  "imageUrl": "https://en.wikipedia.org/wiki/Delphi_Inscription",
+  "citations": [
+   {
+    "title": "The Epistle of Claudius which Mentions the Proconsul Junius Gallio",
+    "publisher": "James H. Oliver, Hesperia, American School of Classical Studies at Athens",
+    "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/147635.pdf",
+    "supports": "Text and the question of the addressee"
+   },
+   {
+    "title": "Gallio Inscription, Delphi",
+    "publisher": "Vici.org",
+    "url": "https://vici.org/vici/44673/?lang=en",
+    "supports": "Find place and importance for the dates of Paul"
+   },
+   {
+    "title": "Delphi Inscription",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Delphi_Inscription",
+    "supports": "Translation and date"
+   }
+  ]
+ },
+ {
+  "id": "chester-beatty-papyri",
+  "label": "Chester Beatty Biblical Papyri",
+  "kind": "collection",
+  "startYear": 150,
+  "endYear": 400,
+  "dateLabel": "2nd to 4th century AD, most of them 3rd",
+  "dateBasis": "Style of handwriting.",
+  "textDateNote": "The books they contain are older than these copies: the letters of Paul were written in the middle of the 1st century.",
+  "found": {
+   "label": "Egypt, perhaps near Aphroditopolis (Atfih)",
+   "lat": 29.4,
+   "lon": 31.25,
+   "certainty": "uncertain",
+   "note": "Dealers hid where they came from. One report speaks of jars in a Coptic graveyard near Aphroditopolis; others point to the Fayum."
+  },
+  "foundYear": 1930,
+  "foundHow": "Dealers in Egypt sold the leaves in separate lots about 1930. Chester Beatty bought most of them, and the University of Michigan and others bought the rest. The find was announced on 19 November 1931.",
+  "held": [
+   {
+    "label": "Chester Beatty Library, Dublin",
+    "lat": 53.342,
+    "lon": -6.267,
+    "shelfmark": "BP I to XII"
+   },
+   {
+    "label": "University of Michigan Library, Ann Arbor (30 leaves of the letters of Paul and other parts)",
+    "lat": 42.2762,
+    "lon": -83.7381,
+    "shelfmark": "P.Mich. inv. 6238"
+   },
+   {
+    "label": "Austrian National Library, Vienna (part of the Gospel codex)",
+    "lat": 48.2064,
+    "lon": 16.3664
+   }
+  ],
+  "languages": [
+   "Greek"
+  ],
+  "scripts": [
+   "Greek book hand"
+  ],
+  "material": "Papyrus, in the form of books with pages",
+  "survivedBy": "The dry ground of Egypt. If the report is true, the books were packed in jars.",
+  "summary": "These eleven papyrus books hold parts of the Greek Old and New Testament. Among them are the oldest large copy of the letters of Paul and the oldest book that once joined the four Gospels with Acts. They showed that Christians used books with pages, not rolls, very early.",
+  "surprise": "Dealers split the codex of Paul's letters, so 56 of its leaves are in Dublin and 30 in Michigan.",
+  "journey": [
+   {
+    "year": 1931,
+    "place": "Ann Arbor",
+    "lat": 42.2762,
+    "lon": -83.7381,
+    "what": "Michigan buys six leaves of the codex of Paul.",
+    "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/discovery.html"
+   },
+   {
+    "year": 1933,
+    "place": "Ann Arbor",
+    "lat": 42.2762,
+    "lon": -83.7381,
+    "what": "Michigan buys 24 more leaves of the same codex.",
+    "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/discovery.html"
+   },
+   {
+    "year": 1950,
+    "place": "Dublin",
+    "lat": 53.342,
+    "lon": -6.267,
+    "what": "Beatty moves to Ireland and founds a library for his collection.",
+    "url": "https://en.wikipedia.org/wiki/Chester_Beatty"
+   }
+  ],
+  "quote": {
+   "text": "But when Peter came to Antioch, I resisted him to his face, because he stood condemned.",
+   "locator": "Galatians 2:11, a letter contained in the codex of Paul (World English Bible translation)",
+   "url": "https://ebible.org/eng-web/GAL02.htm"
+  },
+  "dispute": {
+   "question": "How old is the codex of the letters of Paul (P46)?",
+   "positions": [
+    {
+     "claim": "About AD 200.",
+     "heldBy": "The usual date, given by the Center for the Study of New Testament Manuscripts",
+     "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46"
+    },
+    {
+     "claim": "Handwriting allows a wide range, from the late 2nd to the late 3rd or 4th century.",
+     "heldBy": "Reported by Brent Nongbri",
+     "url": "https://brentnongbri.com/2023/06/22/the-oldest-codex/"
+    }
+   ]
+  },
+  "imageUrl": "https://manuscripts.csntm.org/manuscript/Group/GA_P46",
+  "citations": [
+   {
+    "title": "Reading the Papyri: discovery of the Pauline codex",
+    "publisher": "University of Michigan Papyrology Collection",
+    "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/discovery.html",
+    "supports": "How the codex of Paul was split and joined again"
+   },
+   {
+    "title": "GA P45",
+    "publisher": "Center for the Study of New Testament Manuscripts",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P45",
+    "supports": "The codex of the Gospels and Acts"
+   },
+   {
+    "title": "A New Article on the Contents of P46",
+    "publisher": "Brent Nongbri, Variant Readings",
+    "url": "https://brentnongbri.com/2022/06/19/a-new-article-on-the-contents-of-p46/",
+    "supports": "Contents of the codex of Paul"
+   },
+   {
+    "title": "Chester Beatty Papyri",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chester_Beatty_Papyri",
+    "supports": "Number of books, reports of the find, publication"
+   }
+  ]
+ },
+ {
+  "id": "bodmer-papyri",
+  "label": "Bodmer Papyri",
+  "kind": "collection",
+  "startYear": 175,
+  "endYear": 700,
+  "dateLabel": "About AD 200 to 6th or 7th century",
+  "dateBasis": "Style of handwriting, for most pieces.",
+  "textDateNote": "The group mixes texts of very different age, from Homer to Christian poems.",
+  "found": {
+   "label": "Near Dishna, Upper Egypt",
+   "lat": 26.1225,
+   "lon": 32.46667,
+   "certainty": "probable",
+   "note": "It is reported to have been hidden at Jabal Abu Manna, not far from Pabau, the main monastery of Pachomius."
+  },
+  "foundYear": 1952,
+  "foundHow": "Villagers found the books in 1952. The dealer Phokion Tano of Cairo gathered many of them, and Martin Bodmer bought them for his library near Geneva.",
+  "held": [
+   {
+    "label": "Bodmer Library, Cologny, near Geneva",
+    "lat": 46.2153,
+    "lon": 6.1806
+   },
+   {
+    "label": "Vatican Library (Gospels of Luke and John, P75)",
+    "lat": 41.90472,
+    "lon": 12.45444,
+    "shelfmark": "Hanna Papyrus 1"
+   },
+   {
+    "label": "Chester Beatty Library, Dublin (part)",
+    "lat": 53.342,
+    "lon": -6.267
+   }
+  ],
+  "languages": [
+   "Greek",
+   "Coptic",
+   "Latin"
+  ],
+  "scripts": [
+   "Greek book hands",
+   "Coptic"
+  ],
+  "material": "Papyrus and some parchment, mostly in book form",
+  "survivedBy": "A dry hiding place in Upper Egypt, perhaps used by monks to protect old books.",
+  "summary": "This find from Upper Egypt put Homer's Iliad and comedies of Menander beside some of the oldest copies of the Gospels. One book holds the oldest known copy of the letters of Peter and Jude. Another, P75, has a text of Luke and John very close to the Codex Vaticanus.",
+  "surprise": "The same group of books contained Greek comedies and a nearly complete Gospel of John.",
+  "journey": [
+   {
+    "year": 1952,
+    "place": "Dishna",
+    "lat": 26.1225,
+    "lon": 32.46667,
+    "what": "Local people find the books.",
+    "url": "https://en.wikipedia.org/wiki/Dishna_Papers"
+   },
+   {
+    "year": 1956,
+    "place": "Cologny",
+    "lat": 46.2153,
+    "lon": 6.1806,
+    "what": "Martin Bodmer has bought P75 and other pieces.",
+    "url": "https://4care-skos.mf.no/4care-artefacts/1438/"
+   },
+   {
+    "year": 2006,
+    "place": "Vatican City",
+    "lat": 41.90472,
+    "lon": 12.45444,
+    "what": "P75 is sold to Frank Hanna and given to the Vatican Library.",
+    "url": "https://4care-skos.mf.no/4care-artefacts/1438/"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "When was P75, the copy of Luke and John, written?",
+   "positions": [
+    {
+     "claim": "Between about AD 175 and 225.",
+     "heldBy": "Victor Martin and Rodolphe Kasser, the first editors",
+     "url": "https://en.wikipedia.org/wiki/Papyrus_75"
+    },
+    {
+     "claim": "A date in the 4th century is at least as likely.",
+     "heldBy": "Brent Nongbri",
+     "url": "https://en.wikipedia.org/wiki/Papyrus_75"
+    }
+   ]
+  },
+  "imageUrl": "https://4care-skos.mf.no/4care-artefacts/1438/",
+  "citations": [
+   {
+    "title": "Papyrus 75 (Hanna Papyrus 1)",
+    "publisher": "4CARE database, MF Oslo",
+    "url": "https://4care-skos.mf.no/4care-artefacts/1438/",
+    "supports": "P75: contents, reported find place, purchase and gift to the Vatican"
+   },
+   {
+    "title": "GA P75",
+    "publisher": "Center for the Study of New Testament Manuscripts",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P75",
+    "supports": "P75 and its usual date"
+   },
+   {
+    "title": "Dishna Papers",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dishna_Papers",
+    "supports": "The find, the dealers and the contents"
+   }
+  ]
+ },
+ {
+  "id": "codex-alexandrinus",
+  "label": "Codex Alexandrinus",
+  "kind": "manuscript",
+  "startYear": 400,
+  "endYear": 500,
+  "dateLabel": "5th century AD",
+  "dateBasis": "Style of handwriting and decoration.",
+  "textDateNote": "It is a copy; the biblical books and the letters of Clement are older.",
+  "found": {
+   "label": "Alexandria, where it was kept",
+   "lat": 31.2,
+   "lon": 29.92,
+   "certainty": "probable",
+   "note": "This is where it is first known to have been. Where it was made is disputed."
+  },
+  "foundYear": null,
+  "foundHow": "The patriarchs of Alexandria owned it. Cyril Lucar took it to Constantinople when he became patriarch there in 1621, and offered it to the English king.",
+  "held": [
+   {
+    "label": "British Library, London",
+    "lat": 51.52944,
+    "lon": -0.12694,
+    "shelfmark": "Royal MS 1 D V to VIII"
+   }
+  ],
+  "languages": [
+   "Greek"
+  ],
+  "scripts": [
+   "Greek majuscule"
+  ],
+  "material": "Parchment, 773 leaves in four volumes",
+  "survivedBy": "Church libraries guarded it, and later the libraries of English kings.",
+  "summary": "This is one of the great Greek Bibles of late antiquity and one of the most complete. It also holds two early Christian writings under the name of Clement, a letter of Athanasius on the Psalms and tables by Eusebius. It came to England as a present for King Charles I.",
+  "surprise": "A note in Arabic threatens to cut off from the church anyone who takes it out of the patriarch's house.",
+  "journey": [
+   {
+    "year": 1300,
+    "place": "Alexandria",
+    "lat": 31.2,
+    "lon": 29.92,
+    "what": "Patriarch Athanasius III marks it as property of the patriarch's house, at some time between 1276 and 1316.",
+    "url": "https://en.wikipedia.org/wiki/Codex_Alexandrinus"
+   },
+   {
+    "year": 1621,
+    "place": "Constantinople",
+    "lat": 41.0082,
+    "lon": 28.9784,
+    "what": "Cyril Lucar brings it with him when he becomes patriarch there.",
+    "url": "https://www.newadvent.org/cathen/04080c.htm"
+   },
+   {
+    "year": 1627,
+    "place": "London",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "what": "It reaches King Charles I.",
+    "url": "https://en.wikipedia.org/wiki/Codex_Alexandrinus"
+   },
+   {
+    "year": 1973,
+    "place": "British Library, London",
+    "lat": 51.52944,
+    "lon": -0.12694,
+    "what": "It passes to the newly founded British Library with the other manuscripts of the British Museum.",
+    "url": "https://en.wikipedia.org/wiki/British_Library"
+   }
+  ],
+  "quote": {
+   "text": "Bound to the Patriarchal Cell in the Fortress of Alexandria. Whoever removes it thence shall be excommunicated and cut off. Written by Athanasius the humble.",
+   "locator": "Arabic note on the first leaf, English translation",
+   "url": "https://en.wikipedia.org/wiki/Codex_Alexandrinus"
+  },
+  "dispute": {
+   "question": "Where was the codex made?",
+   "positions": [
+    {
+     "claim": "In Alexandria.",
+     "heldBy": "The traditional view",
+     "url": "https://en.wikipedia.org/wiki/Codex_Alexandrinus"
+    },
+    {
+     "claim": "In Caesarea or Beirut, where the kinds of text it mixes could have met.",
+     "heldBy": "Burnett Hillman Streeter",
+     "url": "https://en.wikipedia.org/wiki/Codex_Alexandrinus"
+    },
+    {
+     "claim": "It came to Alexandria from Constantinople only in the early 14th century.",
+     "heldBy": "Theodore Skeat",
+     "url": "https://en.wikipedia.org/wiki/Codex_Alexandrinus"
+    },
+    {
+     "claim": "In Ephesus.",
+     "heldBy": "Scot McKendrick",
+     "url": "https://en.wikipedia.org/wiki/Codex_Alexandrinus"
+    }
+   ]
+  },
+  "imageUrl": "https://searcharchives.bl.uk/catalog/040-002353500",
+  "citations": [
+   {
+    "title": "Codex Alexandrinus, New Testament volume, Royal MS 1 D VIII",
+    "publisher": "British Library",
+    "url": "https://searcharchives.bl.uk/catalog/040-002353500",
+    "supports": "Contents of the New Testament volume, Eusebian tables"
+   },
+   {
+    "title": "Codex Alexandrinus",
+    "publisher": "Catholic Encyclopedia, New Advent",
+    "url": "https://www.newadvent.org/cathen/04080c.htm",
+    "supports": "Cyril Lucar and the note about Thecla"
+   },
+   {
+    "title": "Codex Alexandrinus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Codex_Alexandrinus",
+    "supports": "Number of leaves, Arabic note, origin"
+   }
+  ]
+ },
+ {
+  "id": "codex-bezae",
+  "label": "Codex Bezae",
+  "kind": "manuscript",
+  "startYear": 375,
+  "endYear": 500,
+  "dateLabel": "About AD 400 to 5th century",
+  "dateBasis": "Style of handwriting.",
+  "textDateNote": "The Gospels and Acts are older than this copy.",
+  "found": {
+   "label": "Lyon, where it was kept",
+   "lat": 45.7597,
+   "lon": 4.8194,
+   "certainty": "probable",
+   "note": "It was probably repaired in Lyon in the 9th century. Beza's account of how it left the city is doubted, and it seems to have been in Italy about 1546. Where it was written is disputed."
+  },
+  "foundYear": 1562,
+  "foundHow": "Theodore Beza, a leader of the Protestants in Geneva, said that it came from the monastery of St Irenaeus in Lyon during the war of 1562, when Huguenots plundered the city. He later gave it a name that points to Clermont, so his account is doubted.",
+  "held": [
+   {
+    "label": "Cambridge University Library",
+    "lat": 52.205167,
+    "lon": 0.10806,
+    "shelfmark": "MS Nn.2.41"
+   }
+  ],
+  "languages": [
+   "Greek",
+   "Latin"
+  ],
+  "scripts": [
+   "Greek majuscule",
+   "Latin uncial"
+  ],
+  "material": "Parchment, 406 leaves",
+  "survivedBy": "A monastery library in Lyon, and then Beza's gift to a university.",
+  "summary": "Codex Bezae sets the Gospels and Acts in Greek and Latin on facing pages. Its wording often differs from every other manuscript, and its Acts is about 8 per cent longer than the usual text. Scholars still argue about where these readings come from.",
+  "surprise": "It alone tells how Jesus met a man working on the Sabbath and spoke to him.",
+  "journey": [
+   {
+    "year": 850,
+    "place": "Lyon",
+    "lat": 45.7597,
+    "lon": 4.8194,
+    "what": "Lost leaves are replaced in the 9th century, probably in Lyon.",
+    "url": "https://en.wikipedia.org/wiki/Codex_Bezae"
+   },
+   {
+    "year": 1562,
+    "place": "Lyon",
+    "lat": 45.7597,
+    "lon": 4.8194,
+    "what": "By Beza's account it is taken from the monastery of St Irenaeus during the religious war.",
+    "url": "https://www.newadvent.org/cathen/04083a.htm"
+   },
+   {
+    "year": 1581,
+    "place": "Cambridge",
+    "lat": 52.205167,
+    "lon": 0.10806,
+    "what": "Theodore Beza gives it to the university.",
+    "url": "https://www.newadvent.org/cathen/04083a.htm"
+   }
+  ],
+  "quote": {
+   "text": "Man, if you know what you do, blessed are you; but if you do not know, you are cursed and a transgressor of the law.",
+   "locator": "Words of Jesus after Luke 6:4, found only in this codex",
+   "url": "https://en.wikipedia.org/wiki/Codex_Bezae"
+  },
+  "dispute": {
+   "question": "Where was it written?",
+   "positions": [
+    {
+     "claim": "In southern Gaul, perhaps Lyon, where Greek was long used in church and Irenaeus knew a similar text.",
+     "heldBy": "The common view up to about 1900, reported by the Catholic Encyclopedia",
+     "url": "https://www.newadvent.org/cathen/04083a.htm"
+    },
+    {
+     "claim": "In southern Italy, because church notes in it follow the Greek rite used there.",
+     "heldBy": "Leading English textual critics of the early 1900s, reported by the Catholic Encyclopedia",
+     "url": "https://www.newadvent.org/cathen/04083a.htm"
+    },
+    {
+     "claim": "In the East: Beirut, Egypt and Palestine have been proposed.",
+     "heldBy": "Later scholars, as listed in the article",
+     "url": "https://en.wikipedia.org/wiki/Codex_Bezae"
+    }
+   ]
+  },
+  "imageUrl": "https://manuscripts.csntm.org/manuscript/Group/GA_05",
+  "citations": [
+   {
+    "title": "Codex Bezae",
+    "publisher": "Catholic Encyclopedia, New Advent",
+    "url": "https://www.newadvent.org/cathen/04083a.htm",
+    "supports": "Beza's letter, Lyon and missing parts"
+   },
+   {
+    "title": "GA 05, Codex Bezae",
+    "publisher": "Center for the Study of New Testament Manuscripts",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_05",
+    "supports": "Contents and date"
+   },
+   {
+    "title": "Codex Bezae Cantabridgensis of the New Testament",
+    "publisher": "Jeremy Norman's History of Information",
+    "url": "https://historyofinformation.com/detail.php?id=1404",
+    "supports": "Layout and character of the text"
+   },
+   {
+    "title": "Codex Bezae",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Codex_Bezae",
+    "supports": "Added passage, places of origin, gift to Cambridge"
+   }
+  ]
+ },
+ {
+  "id": "codex-washingtonianus",
+  "label": "Codex Washingtonianus",
+  "kind": "manuscript",
+  "startYear": 350,
+  "endYear": 500,
+  "dateLabel": "4th or 5th century AD",
+  "dateBasis": "Style of handwriting.",
+  "textDateNote": "The Gospels are older than this copy. The first leaves of John were replaced in about the 7th century.",
+  "found": {
+   "label": "Giza, where it was sold",
+   "lat": 29.987,
+   "lon": 31.212,
+   "certainty": "uncertain",
+   "note": "It was bought there from a dealer. It may have belonged to the Monastery of the Vinedresser near Giza."
+  },
+  "foundYear": 1906,
+  "foundHow": "Charles Lang Freer, a businessman from Detroit, bought it from the dealer Ali Arabi in Giza on 19 December 1906.",
+  "held": [
+   {
+    "label": "National Museum of Asian Art (Freer Gallery), Washington, D.C.",
+    "lat": 38.8883,
+    "lon": -77.0275,
+    "shelfmark": "F1906.274"
+   }
+  ],
+  "languages": [
+   "Greek"
+  ],
+  "scripts": [
+   "Sloping Greek majuscule"
+  ],
+  "material": "Parchment, 187 leaves, with painted wooden covers",
+  "survivedBy": "Probably long care in an Egyptian monastery.",
+  "summary": "This is one of the oldest nearly complete books of the four Gospels. Its style of text changes from section to section, as if the scribe had copied from several damaged books. Near the end of Mark it has a passage that no other Gospel manuscript contains.",
+  "surprise": "Its owner sometimes showed it to guests in his dining room, the famous Peacock Room.",
+  "journey": [
+   {
+    "year": 1906,
+    "place": "Giza",
+    "lat": 29.987,
+    "lon": 31.212,
+    "what": "Charles Lang Freer buys it on 19 December.",
+    "url": "https://asia-archive.si.edu/object/F1906.274/"
+   },
+   {
+    "year": null,
+    "place": "Detroit",
+    "lat": 42.3314,
+    "lon": -83.0458,
+    "what": "Freer keeps it in his house for some years.",
+    "url": "https://www.nationalgeographic.com/culture/article/131227-ancient-bible-codex-washingtonianus-freer-logion-religion-culture"
+   },
+   {
+    "year": 1920,
+    "place": "Washington, D.C.",
+    "lat": 38.8883,
+    "lon": -77.0275,
+    "what": "It passes to the Freer Gallery.",
+    "url": "https://asia-archive.si.edu/object/F1906.274/"
+   }
+  ],
+  "quote": {
+   "text": "The term of years of Satan's power has been fulfilled, but other terrible things draw near.",
+   "locator": "Words of Jesus after Mark 16:14, found only in this codex",
+   "url": "https://en.wikipedia.org/wiki/Codex_Washingtonianus"
+  },
+  "dispute": null,
+  "imageUrl": "https://manuscripts.csntm.org/manuscript/Group/GA_032",
+  "citations": [
+   {
+    "title": "Codex Washingtonensis (Washington Manuscript III), F1906.274",
+    "publisher": "Smithsonian National Museum of Asian Art",
+    "url": "https://asia-archive.si.edu/object/F1906.274/",
+    "supports": "Purchase, possible earlier owner, size and gift"
+   },
+   {
+    "title": "Report on the Codex Washingtonianus and the Freer Logion",
+    "publisher": "National Geographic",
+    "url": "https://www.nationalgeographic.com/culture/article/131227-ancient-bible-codex-washingtonianus-freer-logion-religion-culture",
+    "supports": "The extra passage and Freer's dining room"
+   },
+   {
+    "title": "Codex Washingtonianus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Codex_Washingtonianus",
+    "supports": "Date, mixed text and link with P45"
+   }
+  ]
+ },
+ {
+  "id": "syriac-sinaiticus",
+  "label": "Syriac Sinaiticus",
+  "kind": "manuscript",
+  "startYear": 375,
+  "endYear": 450,
+  "dateLabel": "Late 4th or early 5th century AD; written over in AD 697 or 778/779",
+  "dateBasis": "Style of handwriting for the lower text. The upper text has a date, which has been read in two ways.",
+  "textDateNote": "The translation into Syriac is older than this copy.",
+  "found": {
+   "label": "St Catherine's Monastery, Sinai",
+   "lat": 28.55556,
+   "lon": 33.97611,
+   "certainty": "certain",
+   "note": "It is still kept there."
+  },
+  "foundYear": 1892,
+  "foundHow": "Agnes Smith Lewis noticed the older writing in February 1892. She came back in 1893 with her sister and three Cambridge scholars to photograph and copy it.",
+  "held": [
+   {
+    "label": "St Catherine's Monastery, Sinai",
+    "lat": 28.55556,
+    "lon": 33.97611,
+    "shelfmark": "Sinai Syriac 30"
+   }
+  ],
+  "languages": [
+   "Syriac"
+  ],
+  "scripts": [
+   "Syriac"
+  ],
+  "material": "Parchment, 179 leaves, washed and used a second time",
+  "survivedBy": "Monks reused the leaves for new texts, and the old ink can still be seen beneath.",
+  "summary": "Under a collection of lives of holy women lies the oldest known copy of the Gospels in Syriac, a form of Aramaic. It is one of only two early witnesses to a translation older than the standard Syriac Bible. It shows how the Gospels sounded to Christians who spoke a language close to that of Jesus.",
+  "surprise": "The scribe who erased the Gospels to save parchment wrote the lives of female saints over them.",
+  "journey": [
+   {
+    "year": 697,
+    "place": "Place not known; shown at Sinai",
+    "lat": 28.55556,
+    "lon": 33.97611,
+    "what": "The Gospels are washed off and the lives of holy women are written on top. Others read the date as 778 or 779.",
+    "url": "https://en.wikipedia.org/wiki/Syriac_Sinaiticus"
+   },
+   {
+    "year": 1892,
+    "place": "St Catherine's Monastery",
+    "lat": 28.55556,
+    "lon": 33.97611,
+    "what": "Agnes Smith Lewis recognises the Gospels under the later text.",
+    "url": "https://historyofinformation.com/detail.php?id=3925"
+   },
+   {
+    "year": 1893,
+    "place": "St Catherine's Monastery",
+    "lat": 28.55556,
+    "lon": 33.97611,
+    "what": "The sisters return with a team to copy and photograph it.",
+    "url": "https://historyofinformation.com/detail.php?id=3925"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "When were the Gospels written over?",
+   "positions": [
+    {
+     "claim": "In AD 697.",
+     "heldBy": "One reading of the date in the upper text",
+     "url": "https://en.wikipedia.org/wiki/Syriac_Sinaiticus"
+    },
+    {
+     "claim": "In AD 778 or 779.",
+     "heldBy": "Another reading, given by Jeremy Norman and in accounts of the Smith sisters",
+     "url": "https://historyofinformation.com/detail.php?id=3925"
+    }
+   ]
+  },
+  "imageUrl": "https://historyofinformation.com/detail.php?id=3925",
+  "citations": [
+   {
+    "title": "The Syriac Sinaiticus",
+    "publisher": "Jeremy Norman's History of Information",
+    "url": "https://historyofinformation.com/detail.php?id=3925",
+    "supports": "Find, sisters, publication"
+   },
+   {
+    "title": "Syriac Sinaiticus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Syriac_Sinaiticus",
+    "supports": "Date, number of leaves, place among Syriac versions"
+   },
+   {
+    "title": "Agnes and Margaret Smith",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Agnes_and_Margaret_Smith",
+    "supports": "The upper text and the journey"
+   }
+  ]
+ },
+ {
+  "id": "pliny-trajan-letters",
+  "label": "Letters of Pliny and Trajan",
+  "kind": "manuscript",
+  "startYear": 475,
+  "endYear": 1508,
+  "dateLabel": "Written c. AD 110 to 113; known from a late 5th-century book and prints of 1502 to 1508",
+  "dateBasis": "The letters belong to Pliny's time as governor in the north of Asia Minor. The dates here are those of the surviving witnesses.",
+  "textDateNote": "Pliny and Trajan exchanged the letters about AD 110 to 113.",
+  "found": {
+   "label": "Abbey of St Victor, Paris, where the old book was in 1500",
+   "lat": 48.8463,
+   "lon": 2.3557,
+   "certainty": "certain",
+   "note": "This is where the ancient book was known in 1500. Where it was copied is not recorded in the works cited here."
+  },
+  "foundYear": 1500,
+  "foundHow": "Scholars used the complete ancient book in Paris about 1500. Avantius printed part of the letters to Trajan in 1502, and Aldus Manutius printed the whole in Venice in 1508, with the old book in his hands. After that all but six leaves were lost.",
+  "held": [
+   {
+    "label": "Morgan Library, New York (six leaves from books 2 and 3)",
+    "lat": 40.74917,
+    "lon": -73.98139,
+    "shelfmark": "MS M.462"
+   },
+   {
+    "label": "Bodleian Library, Oxford (prints of the 1500s with handwritten additions from the lost book)",
+    "lat": 51.754,
+    "lon": -1.2543,
+    "shelfmark": "Auct. L 4.3"
+   }
+  ],
+  "languages": [
+   "Latin"
+  ],
+  "scripts": [
+   "Latin"
+  ],
+  "material": "Parchment leaves of the ancient book; early printed books",
+  "survivedBy": "Printers copied the old book just before it disappeared.",
+  "summary": "As governor of Bithynia, Pliny wrote to the emperor Trajan about fire brigades, cracked theatres and what to do with Christians. Trajan's answers survive too. The exchange about Christians is the oldest Roman account of them from outside.",
+  "surprise": "The letters to Trajan survive only because editors copied an ancient book in Paris shortly before it was lost.",
+  "journey": [
+   {
+    "year": 1500,
+    "place": "Paris",
+    "lat": 48.8463,
+    "lon": 2.3557,
+    "what": "The ancient book, then still complete, is at the abbey of St Victor.",
+    "url": "https://tertullian.org/rpearse/pliny/pliny_mss.htm"
+   },
+   {
+    "year": 1502,
+    "place": "Venice",
+    "lat": 45.4375,
+    "lon": 12.3358,
+    "what": "Avantius prints letters 41 to 121 of the tenth book.",
+    "url": "https://tertullian.org/rpearse/pliny/pliny_mss.htm"
+   },
+   {
+    "year": 1508,
+    "place": "Venice",
+    "lat": 45.4375,
+    "lon": 12.3358,
+    "what": "Aldus prints all ten books.",
+    "url": "https://tertullian.org/rpearse/pliny/pliny_mss.htm"
+   }
+  ],
+  "quote": {
+   "text": "they were accustomed to meet on a fixed day before dawn and sing responsively a hymn to Christ as to a god",
+   "locator": "Letters 10.96",
+   "url": "https://faculty.georgetown.edu/jod/texts/pliny.html"
+  },
+  "dispute": null,
+  "imageUrl": "https://tertullian.org/rpearse/pliny/pliny_mss.htm",
+  "citations": [
+   {
+    "title": "The manuscripts of Pliny the Younger's letters",
+    "publisher": "Roger Pearse, tertullian.org",
+    "url": "https://tertullian.org/rpearse/pliny/pliny_mss.htm",
+    "supports": "How the text survived, the leaves in New York, the prints"
+   },
+   {
+    "title": "Pliny and Trajan on the Christians",
+    "publisher": "Georgetown University, James J. O'Donnell",
+    "url": "https://faculty.georgetown.edu/jod/texts/pliny.html",
+    "supports": "Letters 96 and 97 in translation"
+   },
+   {
+    "title": "Pliny the Younger on Christians",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pliny_the_Younger_on_Christians",
+    "supports": "Date and importance"
+   },
+   {
+    "title": "Pliny the Younger, Letters, book 10",
+    "publisher": "Attalus.org",
+    "url": "https://www.attalus.org/old/pliny10a.html",
+    "supports": "The letters on Nicomedia, Nicaea and Byzantium"
+   }
+  ]
+ },
+ {
+  "id": "megiddo-mosaic",
+  "label": "Megiddo Mosaic",
+  "kind": "artifact",
+  "startYear": 230,
+  "endYear": 325,
+  "dateLabel": "c. AD 230, or later in the 3rd or early 4th century",
+  "dateBasis": "Pottery, coins and the shape of the letters.",
+  "textDateNote": "",
+  "found": {
+   "label": "Kefar Othnay (Legio), near Megiddo",
+   "lat": 32.571167,
+   "lon": 35.191306,
+   "certainty": "certain",
+   "note": "It lies inside the grounds of a modern prison."
+  },
+  "foundYear": 2005,
+  "foundHow": "Archaeologists led by Yotam Tepper uncovered it in 2005 before building work at Megiddo Prison.",
+  "held": [
+   {
+    "label": "Megiddo, in the care of the Israel Antiquities Authority",
+    "lat": 32.571167,
+    "lon": 35.191306
+   },
+   {
+    "label": "Museum of the Bible, Washington, D.C. (shown from September 2024, planned until July 2025)",
+    "lat": 38.8847,
+    "lon": -77.0169
+   }
+  ],
+  "languages": [
+   "Greek"
+  ],
+  "scripts": [
+   "Greek capitals"
+  ],
+  "material": "Floor mosaic, about 54 square metres",
+  "survivedBy": "It was carefully covered when the building was given up around AD 305.",
+  "summary": "This floor belonged to a hall where Christians met beside a Roman army camp. Its inscriptions name a centurion, Gaianus, who paid for the floor, and several women. One of them, Akeptous, gave a table 'to God Jesus Christ'.",
+  "surprise": "A Roman officer paid for a Christian floor, by the early date, about eighty years before the persecutions ended.",
+  "journey": [
+   {
+    "year": 230,
+    "place": "Kefar Othnay",
+    "lat": 32.571167,
+    "lon": 35.191306,
+    "what": "The floor is laid, by the excavators' dating.",
+    "url": "https://en.wikipedia.org/wiki/Megiddo_church_(Israel)"
+   },
+   {
+    "year": 305,
+    "place": "Kefar Othnay",
+    "lat": 32.571167,
+    "lon": 35.191306,
+    "what": "The building is given up and the floor covered.",
+    "url": "https://en.wikipedia.org/wiki/Megiddo_church_(Israel)"
+   },
+   {
+    "year": 2005,
+    "place": "Megiddo Prison",
+    "lat": 32.571167,
+    "lon": 35.191306,
+    "what": "The floor is uncovered.",
+    "url": "https://en.wikipedia.org/wiki/Megiddo_church_(Israel)"
+   },
+   {
+    "year": 2024,
+    "place": "Washington, D.C.",
+    "lat": 38.8847,
+    "lon": -77.0169,
+    "what": "It goes on show at the Museum of the Bible.",
+    "url": "https://en.wikipedia.org/wiki/Megiddo_church_(Israel)"
+   }
+  ],
+  "quote": {
+   "text": "The God-loving Akeptous has offered the table to God Jesus Christ as a memorial.",
+   "locator": "Inscription of Akeptous, English translation",
+   "url": "https://en.wikipedia.org/wiki/Megiddo_church_(Israel)"
+  },
+  "dispute": {
+   "question": "How old is the mosaic?",
+   "positions": [
+    {
+     "claim": "About AD 230.",
+     "heldBy": "Yotam Tepper and Leah Di Segni",
+     "url": "https://en.wikipedia.org/wiki/Megiddo_church_(Israel)"
+    },
+    {
+     "claim": "Late 3rd or early 4th century.",
+     "heldBy": "A later dating reported by Wikipedia without a name",
+     "url": "https://en.wikipedia.org/wiki/Megiddo_church_(Israel)"
+    },
+    {
+     "claim": "It may be a Roman building that was turned into a church at a later date.",
+     "heldBy": "Joe Zias, who called this a gut feeling",
+     "url": "https://en.wikipedia.org/wiki/Megiddo_church_(Israel)"
+    },
+    {
+     "claim": "The date should stay open; early dates for such finds have often been too early.",
+     "heldBy": "Laurie Brink",
+     "url": "https://divinity.uchicago.edu/sightings/articles/discoveries-megiddo-prison-laurie-brink"
+    }
+   ]
+  },
+  "imageUrl": "https://www.christianitytoday.com/2025/01/megiddo-mosaic-church-floor-archaeology-god-jesus-christ-bible-museum/",
+  "citations": [
+   {
+    "title": "Discoveries at Megiddo Prison, by Laurie Brink",
+    "publisher": "University of Chicago Divinity School",
+    "url": "https://divinity.uchicago.edu/sightings/articles/discoveries-megiddo-prison-laurie-brink",
+    "supports": "The three inscriptions and caution about the date"
+   },
+   {
+    "title": "Report on the Megiddo Mosaic",
+    "publisher": "Christianity Today",
+    "url": "https://www.christianitytoday.com/2025/01/megiddo-mosaic-church-floor-archaeology-god-jesus-christ-bible-museum/",
+    "supports": "Gaianus, Akeptous and the exhibition"
+   },
+   {
+    "title": "Megiddo church (Israel)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Megiddo_church_(Israel)",
+    "supports": "Excavation, size, dates"
+   }
+  ]
+ },
+ {
+  "id": "dura-parchment-24",
+  "label": "Dura Parchment 24",
+  "kind": "manuscript",
+  "startYear": 200,
+  "endYear": 256,
+  "dateLabel": "First half of the 3rd century AD",
+  "dateBasis": "It lay in an earth bank that was piled up before the city fell about AD 256.",
+  "textDateNote": "If it is a copy of the Diatessaron, the text was composed by Tatian in the later 2nd century.",
+  "found": {
+   "label": "Dura-Europos, earth bank inside the western wall",
+   "lat": 34.747,
+   "lon": 40.73,
+   "certainty": "certain",
+   "note": ""
+  },
+  "foundYear": 1933,
+  "foundHow": "Clark Hopkins's team found it on 5 March 1933 in the earth bank near the church and the synagogue. Susan M. Hopkins was the first to see that it was from a Gospel.",
+  "held": [
+   {
+    "label": "Beinecke Library, Yale University, New Haven",
+    "lat": 41.31161,
+    "lon": -72.92722,
+    "shelfmark": "Dura Parchment 24"
+   }
+  ],
+  "languages": [
+   "Greek"
+  ],
+  "scripts": [
+   "Greek majuscule"
+  ],
+  "material": "Parchment, one piece of 10.5 by 9.5 cm",
+  "survivedBy": "Soldiers buried it under earth when they strengthened the city wall against a siege.",
+  "summary": "This scrap tells how women watched the death of Jesus and how Joseph of Arimathea came for the body. It weaves words from all four Gospels into one story. Many scholars think it is the only surviving piece of the Diatessaron in Greek.",
+  "surprise": "It speaks of the wives of those who had been disciples of Jesus, words found in no other manuscript.",
+  "journey": [
+   {
+    "year": 256,
+    "place": "Dura-Europos",
+    "lat": 34.747,
+    "lon": 40.73,
+    "what": "It lies in the earth bank when the city falls.",
+    "url": "https://www.livius.org/articles/place/dura-europos/"
+   },
+   {
+    "year": 1933,
+    "place": "Dura-Europos",
+    "lat": 34.747,
+    "lon": 40.73,
+    "what": "Found on 5 March.",
+    "url": "https://en.wikipedia.org/wiki/Dura_Parchment_24"
+   },
+   {
+    "year": 1935,
+    "place": "Yale University",
+    "lat": 41.31161,
+    "lon": -72.92722,
+    "what": "Carl Kraeling publishes the text.",
+    "url": "https://en.wikipedia.org/wiki/Dura_Parchment_24"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "Is this a piece of Tatian's Diatessaron?",
+   "positions": [
+    {
+     "claim": "Yes.",
+     "heldBy": "Carl Kraeling, Daniel Plooij and Jan Joosten",
+     "url": "https://en.wikipedia.org/wiki/Dura_Parchment_24"
+    },
+    {
+     "claim": "No. It is a different Gospel harmony.",
+     "heldBy": "David Parker, David Taylor and Mark Goodacre",
+     "url": "https://en.wikipedia.org/wiki/Dura_Parchment_24"
+    },
+    {
+     "claim": "It is a copy of the Diatessaron, but an imperfect one.",
+     "heldBy": "A recent study by Monier and Taylor",
+     "url": "https://en.wikipedia.org/wiki/Dura_Parchment_24"
+    }
+   ]
+  },
+  "imageUrl": "https://manuscripts.csntm.org/manuscript/Group/GA_0212",
+  "citations": [
+   {
+    "title": "GA 0212, Dura Parchment 24",
+    "publisher": "Center for the Study of New Testament Manuscripts",
+    "url": "https://manuscripts.csntm.org/manuscript/Group/GA_0212",
+    "supports": "Date, size, holder"
+   },
+   {
+    "title": "Dura-Europos",
+    "publisher": "Livius",
+    "url": "https://www.livius.org/articles/place/dura-europos/",
+    "supports": "The fall of the city"
+   },
+   {
+    "title": "Dura Parchment 24",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dura_Parchment_24",
+    "supports": "Find, contents and debate"
+   }
+  ]
+ },
+ {
+  "id": "alexamenos-graffito",
+  "label": "Alexamenos Graffito",
+  "kind": "inscription",
+  "startYear": 85,
+  "endYear": 300,
+  "dateLabel": "c. AD 200, range late 1st to late 3rd century",
+  "dateBasis": "The building in which it was found and the shape of the letters.",
+  "textDateNote": "",
+  "found": {
+   "label": "Palatine Hill, Rome",
+   "lat": 41.88889,
+   "lon": 12.4875,
+   "certainty": "certain",
+   "note": "It was scratched in a room of a house that had become part of the imperial palace."
+  },
+  "foundYear": 1857,
+  "foundHow": "It came to light in 1857, when rooms on the slope of the Palatine Hill were cleared.",
+  "held": [
+   {
+    "label": "Palatine Museum, Rome",
+    "lat": 41.88889,
+    "lon": 12.4875
+   }
+  ],
+  "languages": [
+   "Greek"
+  ],
+  "scripts": [
+   "Greek capitals"
+  ],
+  "material": "Scratched into wall plaster",
+  "survivedBy": "The street was walled off when the palace grew, which sealed the rooms for centuries.",
+  "summary": "Someone scratched a man on a cross with a donkey's head, and a young man raising his hand to it. The words say that Alexamenos worships his god. It is probably a joke at the cost of a Christian, and may be the oldest picture of Jesus on the cross.",
+  "surprise": "In the next room another hand wrote 'Alexamenos faithful', perhaps as an answer.",
+  "journey": [
+   {
+    "year": 200,
+    "place": "Palatine Hill, Rome",
+    "lat": 41.88889,
+    "lon": 12.4875,
+    "what": "Scratched on a wall; the year is approximate.",
+    "url": "https://en.wikipedia.org/wiki/Alexamenos_graffito"
+   },
+   {
+    "year": 1857,
+    "place": "Palatine Hill, Rome",
+    "lat": 41.88889,
+    "lon": 12.4875,
+    "what": "Found when the building was cleared.",
+    "url": "https://historyofinformation.com/detail.php?id=2668"
+   }
+  ],
+  "quote": {
+   "text": "Alexamenos worshipping his God",
+   "locator": "Greek caption, English translation",
+   "url": "https://historyofinformation.com/detail.php?id=2668"
+  },
+  "dispute": null,
+  "imageUrl": "https://historyofinformation.com/detail.php?id=2668",
+  "citations": [
+   {
+    "title": "Probably the Earliest Surviving Image of the Crucifixion: An Anti-Christian Graffito",
+    "publisher": "Jeremy Norman's History of Information",
+    "url": "https://historyofinformation.com/detail.php?id=2668",
+    "supports": "Find, reading and range of dates"
+   },
+   {
+    "title": "Tertullian, Apology",
+    "publisher": "New Advent, Church Fathers",
+    "url": "https://www.newadvent.org/fathers/0301.htm",
+    "supports": "Tertullian on the charge that Christians worship a donkey's head"
+   },
+   {
+    "title": "Alexamenos graffito",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Alexamenos_graffito",
+    "supports": "Building, second inscription, dates"
+   }
+  ]
+ },
+ {
+  "id": "codex-tchacos",
+  "label": "Codex Tchacos",
+  "kind": "manuscript",
+  "startYear": 220,
+  "endYear": 430,
+  "dateLabel": "3rd to early 5th century AD",
+  "dateBasis": "Radiocarbon tests gave AD 220 to 340; some scholars allow a date as late as the early 5th century.",
+  "textDateNote": "The Gospel of Judas may be the text that Irenaeus mentioned about AD 180.",
+  "found": {
+   "label": "Near Maghagha, Middle Egypt",
+   "lat": 28.65,
+   "lon": 30.85,
+   "certainty": "possible",
+   "note": "It is said to come from a tomb on the east bank of the Nile. No archaeologist saw the find."
+  },
+  "foundYear": null,
+  "foundHow": "Local people found it in the 1970s and sold it to a Cairo dealer. It was stolen, recovered and offered for sale in Geneva and New York before scholars could study it from 2001 on.",
+  "held": [
+   {
+    "label": "Maecenas Foundation, Basel; to be handed over to Egypt",
+    "lat": 47.5596,
+    "lon": 7.5886
+   }
+  ],
+  "languages": [
+   "Coptic"
+  ],
+  "scripts": [
+   "Coptic"
+  ],
+  "material": "Papyrus, in book form",
+  "survivedBy": "A dry tomb kept it for about 1,600 years. It then lost much in a few decades of trade.",
+  "summary": "This papyrus book holds the only known copy of the Gospel of Judas, along with three other Gnostic writings. Two of these are also known from Nag Hammadi. It gives Judas the leading part among the disciples, and scholars dispute whether as a hero or as a demon.",
+  "surprise": "One would-be seller froze the pages, which made them crumble.",
+  "journey": [
+   {
+    "year": 1978,
+    "place": "Cairo",
+    "lat": 30.0444,
+    "lon": 31.2357,
+    "what": "The finder sells it to a dealer named Hanna.",
+    "url": "https://www.nationalgeographic.com/science/article/gospel-judas-pages-long-strange-journey"
+   },
+   {
+    "year": 1983,
+    "place": "Geneva",
+    "lat": 46.2044,
+    "lon": 6.1432,
+    "what": "Stephen Emmel sees it for half an hour in a hotel room.",
+    "url": "https://www.nationalgeographic.com/science/article/gospel-judas-pages-long-strange-journey"
+   },
+   {
+    "year": 1984,
+    "place": "Hicksville, New York",
+    "lat": 40.7684,
+    "lon": -73.5251,
+    "what": "It is put in a bank box after failed sales.",
+    "url": "https://www.nationalgeographic.com/science/article/gospel-judas-pages-long-strange-journey"
+   },
+   {
+    "year": 2001,
+    "place": "Basel",
+    "lat": 47.5596,
+    "lon": 7.5886,
+    "what": "The Maecenas Foundation has it restored and translated.",
+    "url": "https://en.wikipedia.org/wiki/Codex_Tchacos"
+   },
+   {
+    "year": 2006,
+    "place": "Washington, D.C.",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "what": "The National Geographic Society publishes the translation.",
+    "url": "https://en.wikipedia.org/wiki/Codex_Tchacos"
+   }
+  ],
+  "quote": {
+   "text": "They produce a fictitious history of this kind, which they style the Gospel of Judas.",
+   "locator": "Irenaeus on a book of this name, Against Heresies 1.31.1",
+   "url": "https://www.newadvent.org/fathers/0103131.htm"
+  },
+  "dispute": {
+   "question": "How does the text show Judas?",
+   "positions": [
+    {
+     "claim": "As a hero, the chosen disciple who obeys Jesus.",
+     "heldBy": "The team that published the text in 2006",
+     "url": "https://www.nationalgeographic.com/science/article/gospel-judas-pages-long-strange-journey"
+    },
+    {
+     "claim": "As a demon who truly betrays Jesus; the first translation was wrong in important places.",
+     "heldBy": "April DeConick",
+     "url": "https://en.wikipedia.org/wiki/Gospel_of_Judas"
+    }
+   ]
+  },
+  "imageUrl": "https://www.nationalgeographic.com/science/article/gospel-judas-pages-long-strange-journey",
+  "citations": [
+   {
+    "title": "The Gospel of Judas: the pages' long, strange journey",
+    "publisher": "National Geographic",
+    "url": "https://www.nationalgeographic.com/science/article/gospel-judas-pages-long-strange-journey",
+    "supports": "Find, theft, sales and rescue"
+   },
+   {
+    "title": "Irenaeus, Against Heresies 1.31",
+    "publisher": "New Advent, Church Fathers",
+    "url": "https://www.newadvent.org/fathers/0103131.htm",
+    "supports": "Irenaeus on a Gospel of Judas"
+   },
+   {
+    "title": "Codex Tchacos",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Codex_Tchacos",
+    "supports": "Contents, date and publication"
+   }
+  ]
+ },
+ {
+  "id": "sanaa-palimpsest",
+  "label": "Sanaa Palimpsest (Sanaa 1, DAM 01-27.1)",
+  "kind": "manuscript",
+  "startYear": 578,
+  "endYear": 700,
+  "dateLabel": "About 578-669 (lower text); upper text about 650-725",
+  "dateBasis": "Radiocarbon test of one leaf (578-669 with 95% probability) and the style of the script. Tests of other leaves at three laboratories gave earlier dates, from 388 to 535.",
+  "textDateNote": "The parchment was written on twice. Both layers are the Quran; the lower one was washed off before the upper one was written.",
+  "found": {
+   "label": "Great Mosque of Sanaa, Yemen",
+   "lat": 15.3531,
+   "lon": 44.2149,
+   "certainty": "certain",
+   "note": "Hidden space under the roof, by the outer wall."
+  },
+  "foundYear": 1972,
+  "foundHow": "Workers repairing the mosque in 1972 came upon a large store of worn manuscripts. The leaves were recognised as a palimpsest in 1981.",
+  "held": [
+   {
+    "label": "House of Manuscripts (Dar al-Makhtutat), Sanaa",
+    "lat": 15.3535,
+    "lon": 44.214,
+    "shelfmark": "DAM 01-27.1"
+   },
+   {
+    "label": "David Collection, Copenhagen",
+    "lat": 55.6848,
+    "lon": 12.5846,
+    "shelfmark": "86/2003"
+   }
+  ],
+  "languages": [
+   "Arabic"
+  ],
+  "scripts": [
+   "Hijazi"
+  ],
+  "material": "Parchment, leaves about 35 x 26.5 cm",
+  "survivedBy": "Laid away in a hidden store of the mosque with some 40,000 other fragments of old Qurans.",
+  "summary": "Leaves of an early Quran in which an older text was erased and a new one written on top. The upper text is the standard Quran. The lower text differs from it in many words and in the order of chapters, and gives direct evidence of versions known before only from later reports.",
+  "surprise": "Single leaves had reached London auction rooms by 1992, years before it was publicly shown that they came from the same book.",
+  "journey": [
+   {
+    "year": null,
+    "place": "Sanaa",
+    "lat": 15.3531,
+    "lon": 44.2149,
+    "what": "Kept in the Great Mosque; where it was written is not known.",
+    "url": "https://www.csmc.uni-hamburg.de/publications/aom/mom/01-en.html"
+   },
+   {
+    "year": 1972,
+    "place": "Great Mosque of Sanaa",
+    "lat": 15.3531,
+    "lon": 44.2149,
+    "what": "Found during repair work together with thousands of other fragments.",
+    "url": "https://www.csmc.uni-hamburg.de/publications/aom/mom/01-en.html"
+   },
+   {
+    "year": 1981,
+    "place": "Sanaa",
+    "lat": 15.3531,
+    "lon": 44.2149,
+    "what": "A German-Yemeni project begins to clean and sort the finds; the palimpsest is recognised.",
+    "url": "https://en.wikipedia.org/wiki/Sanaa_manuscript"
+   },
+   {
+    "year": 1992,
+    "place": "London",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "what": "A first leaf is sold at Sotheby's; others follow in 1993 and 2000.",
+    "url": "https://www.islamic-awareness.org/quran/text/mss/soth"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "How old is the lower text?",
+   "positions": [
+    {
+     "claim": "Before 669 with a probability of 95 percent, and probably before 646.",
+     "heldBy": "Behnam Sadeghi and Uwe Bergmann, from a radiocarbon test of the Stanford leaf",
+     "url": "https://en.wikipedia.org/wiki/Sanaa_manuscript"
+    },
+    {
+     "claim": "From the second half of the 7th century.",
+     "heldBy": "François Déroche",
+     "url": "https://en.wikipedia.org/wiki/Sanaa_manuscript"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "A Qur'an written over the Qur'an: why making the effort?",
+    "publisher": "Centre for the Study of Manuscript Cultures, University of Hamburg",
+    "url": "https://www.csmc.uni-hamburg.de/publications/aom/mom/01-en.html",
+    "supports": "Find, two layers and storeroom"
+   },
+   {
+    "title": "Codex Sana'a I: A Qur'anic Manuscript from Mid-1st Century of Hijra",
+    "publisher": "Islamic Awareness",
+    "url": "https://www.islamic-awareness.org/quran/text/mss/soth",
+    "supports": "Shelfmark, size, auctions of leaves"
+   },
+   {
+    "title": "Sanaa manuscript",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sanaa_manuscript",
+    "supports": "Radiocarbon dates and differences in the lower text"
+   }
+  ]
+ },
+ {
+  "id": "dome-of-the-rock-inscriptions",
+  "label": "Inscriptions of the Dome of the Rock",
+  "kind": "inscription",
+  "startYear": 691,
+  "endYear": 692,
+  "dateLabel": "691-692 CE (72 AH)",
+  "dateBasis": "The text itself gives the year 72 of the Islamic calendar.",
+  "textDateNote": "The caliph al-Ma'mun later had his own name put in place of the builder's, but the old year was left.",
+  "found": {
+   "label": "Dome of the Rock, Jerusalem",
+   "lat": 31.778,
+   "lon": 35.2354,
+   "certainty": "certain",
+   "note": "Still in place, on the inner and outer faces of the octagonal arcade."
+  },
+  "foundYear": null,
+  "foundHow": "Never lost: the mosaic bands have stayed in place on the building.",
+  "held": [
+   {
+    "label": "Dome of the Rock, Jerusalem",
+    "lat": 31.778,
+    "lon": 35.2354
+   }
+  ],
+  "languages": [
+   "Arabic"
+  ],
+  "scripts": [
+   "Kufic"
+  ],
+  "material": "Glass mosaic; two inscribed copper plaques belong to the same building",
+  "survivedBy": "Stayed in place inside the building, high above the visitors.",
+  "summary": "Long bands of mosaic writing inside the Dome of the Rock. They praise God in words close to verses of the Quran and name Muhammad as his messenger. They call on the People of the Book to see Jesus as a messenger of God and not as his son.",
+  "surprise": "The name of the builder was replaced by that of al-Ma'mun, but the date was left, so the text now credits a man who was not yet born.",
+  "journey": [
+   {
+    "year": 692,
+    "place": "Jerusalem",
+    "lat": 31.778,
+    "lon": 35.2354,
+    "what": "Set up inside the new shrine.",
+    "url": "https://www.islamic-awareness.org/history/islam/inscriptions/dotr"
+   }
+  ],
+  "quote": null,
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "The Arabic Islamic Inscriptions on the Dome of the Rock",
+    "publisher": "Islamic Awareness",
+    "url": "https://www.islamic-awareness.org/history/islam/inscriptions/dotr",
+    "supports": "Text, date and changed name"
+   },
+   {
+    "title": "The Copper Plaque Inscriptions at the Dome of the Rock in Jerusalem, 72 AH / 692 CE",
+    "publisher": "Islamic Awareness",
+    "url": "https://islamic-awareness.org/history/islam/inscriptions/copper",
+    "supports": "The copper plaques"
+   },
+   {
+    "title": "Dome of the Rock",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dome_of_the_Rock",
+    "supports": "Setting and later repairs"
+   }
+  ]
+ },
+ {
+  "id": "justinian-digest-florentinus",
+  "label": "Justinian's Digest, the Florentine codex (Littera Florentina)",
+  "kind": "manuscript",
+  "startYear": 533,
+  "endYear": 557,
+  "dateLabel": "6th century, probably 533-557",
+  "dateBasis": "Copied after the Digest was issued in 533 and, it is thought, before the later laws of Justinian were added in 557.",
+  "textDateNote": "The Digest was put together in 530-533 from legal writings of the 1st century BC to the 3rd century AD.",
+  "found": {
+   "label": "Constantinople (Istanbul)",
+   "lat": 41.0086,
+   "lon": 28.9802,
+   "certainty": "possible",
+   "note": "Place of writing, proposed from the script. Other places in the eastern empire or Italy have been suggested."
+  },
+  "foundYear": null,
+  "foundHow": "Never lost for good: notes of the 9th to 11th centuries place it in southern Italy, and it is known in Pisa from the 12th century on.",
+  "held": [
+   {
+    "label": "Biblioteca Medicea Laurenziana, Florence",
+    "lat": 43.7746,
+    "lon": 11.2536
+   }
+  ],
+  "languages": [
+   "Latin",
+   "Greek"
+  ],
+  "scripts": [
+   "Latin uncial",
+   "Greek majuscule"
+  ],
+  "material": "Parchment, 907 leaves, 36.6 x 31 cm",
+  "survivedBy": "Studied in Pisa, then kept like a relic in the city palace of Florence.",
+  "summary": "The oldest and by far the best copy of the Digest, the great collection of Roman law made for the emperor Justinian. It gathers thousands of extracts from jurists whose own books are nearly all lost.",
+  "surprise": "In Florence it was kept in the city palace like a relic, and scholars had great trouble getting to see it.",
+  "journey": [
+   {
+    "year": 533,
+    "place": "Constantinople",
+    "lat": 41.0086,
+    "lon": 28.9802,
+    "what": "The Digest is issued; the codex was written within a few decades.",
+    "url": "https://en.wikipedia.org/wiki/Littera_Florentina"
+   },
+   {
+    "year": 1150,
+    "place": "Pisa",
+    "lat": 43.7228,
+    "lon": 10.4017,
+    "what": "Studied by jurists from Bologna by the middle of the 12th century. A story says it came from Amalfi as loot, but the book itself gives little evidence for that.",
+    "url": "https://www.facsimilefinder.com/facsimiles/littera-florentina-facsimile"
+   },
+   {
+    "year": 1406,
+    "place": "Florence",
+    "lat": 43.7696,
+    "lon": 11.2558,
+    "what": "Taken after the capture of Pisa and kept in the Palazzo dei Priori.",
+    "url": "https://www.facsimilefinder.com/facsimiles/littera-florentina-facsimile"
+   },
+   {
+    "year": 1761,
+    "place": "Biblioteca Medicea Laurenziana, Florence",
+    "lat": 43.7746,
+    "lon": 11.2536,
+    "what": "Moved to the library where it is still kept.",
+    "url": "https://www.facsimilefinder.com/facsimiles/littera-florentina-facsimile"
+   }
+  ],
+  "quote": {
+   "text": "the magnificent colony of Tyre, in Phoenician Syria (where I was born), the most noble of all, most ancient in point of time, warlike, and most constant in observance of the treaties which it made with the Romans",
+   "locator": "Digest 50.15.1, words of the jurist Ulpian",
+   "translator": "S. P. Scott, 1932",
+   "url": "https://droitromain.univ-grenoble-alpes.fr/Anglica/D50_Scott.htm"
+  },
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Pandectarum codex Florentinus",
+    "publisher": "History of Information",
+    "url": "https://historyofinformation.com/detail.php?id=165",
+    "supports": "Date, leaves and importance"
+   },
+   {
+    "title": "Littera Florentina",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Littera_Florentina",
+    "supports": "Script and history"
+   },
+   {
+    "title": "The Digest, Book 50, translated by S. P. Scott",
+    "publisher": "Droit romain, University of Grenoble Alpes",
+    "url": "https://droitromain.univ-grenoble-alpes.fr/Anglica/D50_Scott.htm",
+    "supports": "English text of book 50"
+   }
+  ]
+ },
+ {
+  "id": "lindisfarne-gospels",
+  "label": "Lindisfarne Gospels",
+  "kind": "manuscript",
+  "startYear": 698,
+  "endYear": 721,
+  "dateLabel": "About 715-720",
+  "dateBasis": "Between the years 698 and 721, when Eadfrith was bishop of Lindisfarne.",
+  "textDateNote": "The Latin text is the Vulgate of Jerome. An Old English translation was written between the lines in the 10th century.",
+  "found": {
+   "label": "Lindisfarne, Holy Island, England",
+   "lat": 55.68,
+   "lon": -1.8025,
+   "certainty": "probable",
+   "note": "Place of writing according to a note of the 10th century."
+  },
+  "foundYear": null,
+  "foundHow": "Never lost: it went with the monks from house to house and later into private hands.",
+  "held": [
+   {
+    "label": "British Library, London",
+    "lat": 51.53,
+    "lon": -0.1269,
+    "shelfmark": "Cotton MS Nero D.IV"
+   }
+  ],
+  "languages": [
+   "Latin",
+   "Old English"
+  ],
+  "scripts": [
+   "Insular majuscule",
+   "Insular minuscule (gloss)"
+  ],
+  "material": "Vellum from about 150 calf skins, 516 pages",
+  "survivedBy": "Carried away from the island by the monks when they left it because of the Vikings.",
+  "summary": "A richly painted book of the four Gospels made in honour of Saint Cuthbert. A note names Bishop Eadfrith as its scribe. The translation added by the priest Aldred is the oldest surviving version of the Gospels in English.",
+  "surprise": "The blue was long thought to be ultramarine from Afghanistan. Tests in the 2000s showed that it is indigo.",
+  "journey": [
+   {
+    "year": 715,
+    "place": "Lindisfarne",
+    "lat": 55.68,
+    "lon": -1.8025,
+    "what": "Written and painted, by tradition by Bishop Eadfrith.",
+    "url": "https://en.wikipedia.org/wiki/Lindisfarne_Gospels"
+   },
+   {
+    "year": 875,
+    "place": "Lindisfarne",
+    "lat": 55.68,
+    "lon": -1.8025,
+    "what": "The community leaves the island with the body of Cuthbert and its books.",
+    "url": "https://en.wikipedia.org/wiki/Lindisfarne_Gospels"
+   },
+   {
+    "year": 950,
+    "place": "Chester-le-Street",
+    "lat": 54.8566,
+    "lon": -1.5712,
+    "what": "About this time Aldred adds the Old English translation between the lines.",
+    "url": "https://en.wikipedia.org/wiki/Lindisfarne_Gospels"
+   },
+   {
+    "year": 1605,
+    "place": "London",
+    "lat": 51.4993,
+    "lon": -0.1273,
+    "what": "Acquired early in the 17th century by Sir Robert Cotton.",
+    "url": "https://en.wikipedia.org/wiki/Lindisfarne_Gospels"
+   },
+   {
+    "year": 1973,
+    "place": "British Library, London",
+    "lat": 51.53,
+    "lon": -0.1269,
+    "what": "Passes from the British Museum to the British Library when the two are separated.",
+    "url": "https://en.wikipedia.org/wiki/Lindisfarne_Gospels"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "Did Bishop Eadfrith write the book himself?",
+   "positions": [
+    {
+     "claim": "Yes, the note of Aldred follows a well-founded tradition.",
+     "heldBy": "Janet Backhouse",
+     "url": "https://en.wikipedia.org/wiki/Lindisfarne_Gospels"
+    },
+    {
+     "claim": "He and his successor ordered it, and others did the work.",
+     "heldBy": "Some other scholars",
+     "url": "https://en.wikipedia.org/wiki/Lindisfarne_Gospels"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "History of Lindisfarne Priory",
+    "publisher": "English Heritage",
+    "url": "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/",
+    "supports": "The monastery and its Gospels"
+   },
+   {
+    "title": "Lindisfarne Gospels",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lindisfarne_Gospels",
+    "supports": "Date, scribe, colours, translation, owners"
+   }
+  ]
+ },
+ {
+  "id": "book-of-kells",
+  "label": "Book of Kells",
+  "kind": "manuscript",
+  "startYear": 780,
+  "endYear": 820,
+  "dateLabel": "About 800",
+  "dateBasis": "Style of script and painting; the exact years are not known.",
+  "textDateNote": "Mostly the Vulgate of Jerome, with passages from older Latin translations.",
+  "found": {
+   "label": "Kells, County Meath, Ireland",
+   "lat": 53.727,
+   "lon": -6.878,
+   "certainty": "probable",
+   "note": "Known to have been here by the 12th century; it may have been written at Iona in Scotland."
+  },
+  "foundYear": null,
+  "foundHow": "Never lost for long. A chronicle tells that a great Gospel book was stolen from Kells in 1007 and found again under a sod.",
+  "held": [
+   {
+    "label": "Trinity College Library, Dublin",
+    "lat": 53.344,
+    "lon": -6.2567,
+    "shelfmark": "MS 58"
+   }
+  ],
+  "languages": [
+   "Latin"
+  ],
+  "scripts": [
+   "Insular majuscule"
+  ],
+  "material": "Vellum, 340 leaves",
+  "survivedBy": "Kept in the church at Kells for centuries, then sent to Dublin for safety in 1654.",
+  "summary": "The most lavishly painted Gospel book of the early Middle Ages, made by monks of the family of Saint Columba. Letters turn into beasts, knots and faces, and whole pages are given to a single word.",
+  "surprise": "Land charters of the abbey of Kells were copied onto some of its blank pages.",
+  "journey": [
+   {
+    "year": 800,
+    "place": "Iona or Kells",
+    "lat": 56.334,
+    "lon": -6.392,
+    "what": "Written by monks of Columba, perhaps begun on Iona and carried on at Kells.",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Kells"
+   },
+   {
+    "year": 1007,
+    "place": "Kells",
+    "lat": 53.727,
+    "lon": -6.878,
+    "what": "Stolen for its precious shrine and found again after some months, if the entry in the annals means this book.",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Kells"
+   },
+   {
+    "year": 1654,
+    "place": "Dublin",
+    "lat": 53.344,
+    "lon": -6.2567,
+    "what": "Sent away for safety while troops of Cromwell were lodged in the church.",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Kells"
+   },
+   {
+    "year": 1661,
+    "place": "Trinity College, Dublin",
+    "lat": 53.344,
+    "lon": -6.2567,
+    "what": "Given to the college by Henry Jones.",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Kells"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "Where was it made?",
+   "positions": [
+    {
+     "claim": "Begun at Iona and carried on at Kells.",
+     "heldBy": "The view most widely accepted",
+     "url": "https://en.wikipedia.org/wiki/Book_of_Kells"
+    },
+    {
+     "claim": "Made entirely at Iona.",
+     "heldBy": "A second theory",
+     "url": "https://en.wikipedia.org/wiki/Book_of_Kells"
+    },
+    {
+     "claim": "Made entirely at Kells.",
+     "heldBy": "A third theory",
+     "url": "https://en.wikipedia.org/wiki/Book_of_Kells"
+    },
+    {
+     "claim": "Made at Dunkeld or another monastery in Pictish Scotland.",
+     "heldBy": "A fourth theory, for which there is no actual evidence",
+     "url": "https://en.wikipedia.org/wiki/Book_of_Kells"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Book of Kells",
+    "publisher": "UNESCO Memory of the World",
+    "url": "https://www.unesco.org/en/memory-world/book-kells",
+    "supports": "Importance and home"
+   },
+   {
+    "title": "Book of Kells",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Kells",
+    "supports": "Leaves, theories of origin, theft, later history"
+   }
+  ]
+ },
+ {
+  "id": "domesday-book",
+  "label": "Domesday Book",
+  "kind": "manuscript",
+  "startYear": 1086,
+  "endYear": 1086,
+  "dateLabel": "1086 CE",
+  "dateBasis": "The survey was ordered at Christmas 1085 and is dated 1086 in the book.",
+  "textDateNote": "It compares three moments: the time of King Edward, the time when the land was given to its new holder, and 1086.",
+  "found": {
+   "label": "Winchester, England",
+   "lat": 51.0632,
+   "lon": -1.308,
+   "certainty": "certain",
+   "note": "Its first known home, in the royal treasury."
+  },
+  "foundYear": null,
+  "foundHow": "Never lost: it has always been in the hands of the crown and its archives.",
+  "held": [
+   {
+    "label": "The National Archives, Kew",
+    "lat": 51.481,
+    "lon": -0.2791
+   }
+  ],
+  "languages": [
+   "Latin"
+  ],
+  "scripts": [
+   "Latin minuscule"
+  ],
+  "material": "Parchment, two volumes (Great and Little Domesday)",
+  "survivedBy": "Kept in the royal treasury and used as a legal record for centuries.",
+  "summary": "Survey of who held what in most of England twenty years after the Norman Conquest. It lists over 13,000 places with their lords, ploughs, mills and value, and shows how English landowners had given way to Normans.",
+  "surprise": "Space was left for London and Winchester, but nobody ever filled it in.",
+  "journey": [
+   {
+    "year": 1085,
+    "place": "Gloucester",
+    "lat": 51.8642,
+    "lon": -2.2382,
+    "what": "At Christmas King William orders the survey after long talks with his council.",
+    "url": "https://www.gutenberg.org/cache/epub/657/pg657.txt"
+   },
+   {
+    "year": 1086,
+    "place": "Winchester",
+    "lat": 51.0632,
+    "lon": -1.308,
+    "what": "The returns are brought to the king and copied out, almost all of the larger volume by a single hand.",
+    "url": "https://en.wikipedia.org/wiki/Domesday_Book"
+   },
+   {
+    "year": 1200,
+    "place": "Westminster",
+    "lat": 51.4993,
+    "lon": -0.1273,
+    "what": "Moves with the treasury to Westminster, probably under King John.",
+    "url": "https://en.wikipedia.org/wiki/Domesday_Book"
+   },
+   {
+    "year": null,
+    "place": "The National Archives, Kew",
+    "lat": 51.481,
+    "lon": -0.2791,
+    "what": "Kept today in the national archives.",
+    "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/what-does-domesday-book-tell-us/"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "When was the book itself written?",
+   "positions": [
+    {
+     "claim": "In or soon after 1086, as its own closing note says.",
+     "heldBy": "The traditional view",
+     "url": "https://en.wikipedia.org/wiki/Domesday_Book"
+    },
+    {
+     "claim": "Work went on much longer, perhaps until 1098 to 1114.",
+     "heldBy": "Carol Symes",
+     "url": "https://en.wikipedia.org/wiki/Domesday_Book"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "What does Domesday Book tell us?",
+    "publisher": "The National Archives",
+    "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/what-does-domesday-book-tell-us/",
+    "supports": "Questions asked and what the survey shows"
+   },
+   {
+    "title": "Domesday Book",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Domesday_Book",
+    "supports": "Volumes, scribes, gaps and custody"
+   },
+   {
+    "title": "The Anglo-Saxon Chronicle, translated by J. Ingram",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/cache/epub/657/pg657.txt",
+    "supports": "Contemporary report on the survey"
+   }
+  ]
+ },
+ {
+  "id": "magna-carta",
+  "label": "Magna Carta (1215)",
+  "kind": "manuscript",
+  "startYear": 1215,
+  "endYear": 1215,
+  "dateLabel": "15 June 1215",
+  "dateBasis": "Date in the text of the charter.",
+  "textDateNote": "The surviving sheets are official copies sent out in the summer of 1215. Later kings issued changed versions.",
+  "found": {
+   "label": "Runnymede, by the Thames, England",
+   "lat": 51.4445,
+   "lon": -0.565,
+   "certainty": "certain",
+   "note": "Place named in the charter."
+  },
+  "foundYear": null,
+  "foundHow": "The copies stayed in church and town archives or came into the hands of collectors.",
+  "held": [
+   {
+    "label": "British Library, London (two copies)",
+    "lat": 51.53,
+    "lon": -0.1269,
+    "shelfmark": "Cotton MS Augustus II.106 (one of the two)"
+   },
+   {
+    "label": "Salisbury Cathedral",
+    "lat": 51.065,
+    "lon": -1.7975
+   },
+   {
+    "label": "Lincoln Castle",
+    "lat": 53.235,
+    "lon": -0.541
+   }
+  ],
+  "languages": [
+   "Latin"
+  ],
+  "scripts": [
+   "Latin documentary hand"
+  ],
+  "material": "Parchment, a single sheet",
+  "survivedBy": "Several copies were made and sent out; cathedrals kept them safe.",
+  "summary": "Peace treaty between King John and his rebel barons. It limits what the king may take and promises free men a lawful judgment. It failed within weeks, but later kings issued it again and it became a symbol of the rule of law.",
+  "surprise": "The Pope declared it void, and the war it should have ended began anyway.",
+  "journey": [
+   {
+    "year": 1215,
+    "place": "Runnymede",
+    "lat": 51.4445,
+    "lon": -0.565,
+    "what": "Agreed by King John and the barons.",
+    "url": "https://sourcebooks.fordham.edu/source/magnacarta.asp"
+   },
+   {
+    "year": 1215,
+    "place": "Old Sarum (Salisbury)",
+    "lat": 51.0933,
+    "lon": -1.8047,
+    "what": "One copy is delivered to the cathedral, probably by Elias of Dereham.",
+    "url": "https://www.salisburycathedral.org.uk/discover/magna-carta/"
+   }
+  ],
+  "quote": {
+   "text": "The city of London shall enjoy all its ancient liberties and free customs, both by land and by water.",
+   "locator": "Clause 13",
+   "translator": "G. R. C. Davis, 1989 (British Library)",
+   "url": "https://sourcebooks.fordham.edu/source/magnacarta.asp"
+  },
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Magna Carta 1215, translation",
+    "publisher": "Internet Medieval Sourcebook, Fordham University",
+    "url": "https://sourcebooks.fordham.edu/source/magnacarta.asp",
+    "supports": "English text of the charter"
+   },
+   {
+    "title": "Magna Carta",
+    "publisher": "Salisbury Cathedral",
+    "url": "https://www.salisburycathedral.org.uk/discover/magna-carta/",
+    "supports": "The Salisbury copy"
+   },
+   {
+    "title": "Magna Carta 1214-1225",
+    "publisher": "The National Archives",
+    "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/",
+    "supports": "Background and content"
+   },
+   {
+    "title": "Magna Carta",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Magna_Carta",
+    "supports": "Copies and papal annulment"
+   }
+  ]
+ },
+ {
+  "id": "beowulf-manuscript",
+  "label": "Beowulf Manuscript (Nowell Codex)",
+  "kind": "manuscript",
+  "startYear": 975,
+  "endYear": 1025,
+  "dateLabel": "About 975-1025",
+  "dateBasis": "Style of the two hands that wrote it.",
+  "textDateNote": "The poem is older than the copy. How much older is disputed.",
+  "found": {
+   "label": "England",
+   "lat": 52.5,
+   "lon": -1.0,
+   "certainty": "uncertain",
+   "note": "Place of writing unknown."
+  },
+  "foundYear": null,
+  "foundHow": "First known in the 16th century in the hands of the scholar Laurence Nowell, who wrote his name on it.",
+  "held": [
+   {
+    "label": "British Library, London",
+    "lat": 51.53,
+    "lon": -0.1269,
+    "shelfmark": "Cotton MS Vitellius A.xv"
+   }
+  ],
+  "languages": [
+   "Old English"
+  ],
+  "scripts": [
+   "Insular minuscule"
+  ],
+  "material": "Vellum, scorched at the edges",
+  "survivedBy": "Bought by a collector, Sir Robert Cotton, and saved from the fire that struck his library in 1731.",
+  "summary": "The only copy of Beowulf, a long poem in Old English about a hero who fights two monsters and a dragon among Danes and Geats. The same book holds a letter to Aristotle about the wonders of India that claims to be by Alexander the Great.",
+  "surprise": "After the fire the edges crumbled away. Two copies made in 1786 and 1787, one of them by the Icelandic scholar Thorkelin himself, preserve letters that can no longer be read.",
+  "journey": [
+   {
+    "year": 1563,
+    "place": "England",
+    "lat": 52.5,
+    "lon": -1.0,
+    "what": "Laurence Nowell perhaps gets it about this time from William Cecil, as Kevin Kiernan argues.",
+    "url": "https://en.wikipedia.org/wiki/Beowulf"
+   },
+   {
+    "year": 1731,
+    "place": "London",
+    "lat": 51.4993,
+    "lon": -0.1273,
+    "what": "Scorched in the fire of the Cotton library.",
+    "url": "https://en.wikipedia.org/wiki/Nowell_Codex"
+   },
+   {
+    "year": 1786,
+    "place": "London",
+    "lat": 51.5194,
+    "lon": -0.127,
+    "what": "In 1786 and 1787 G. J. Thorkelin has one copy made and writes another himself. He prints the poem in 1815.",
+    "url": "https://en.wikipedia.org/wiki/Nowell_Codex"
+   }
+  ],
+  "quote": {
+   "text": "Lo! the Spear-Danes' glory through splendid achievements / The folk-kings' former fame we have heard of",
+   "locator": "Opening lines",
+   "translator": "J. Lesslie Hall, 1892",
+   "url": "https://www.gutenberg.org/cache/epub/16328/pg16328.txt"
+  },
+  "dispute": {
+   "question": "When was the poem composed?",
+   "positions": [
+    {
+     "claim": "In the 8th century, a few generations at most after England had become Christian about 700.",
+     "heldBy": "J. R. R. Tolkien, later Tom Shippey, Leonard Neidorf, Rafael J. Pascual and R. D. Fulk",
+     "url": "https://en.wikipedia.org/wiki/Beowulf"
+    },
+    {
+     "claim": "Close in time to the manuscript of about 1000.",
+     "heldBy": "Some other scholars",
+     "url": "https://en.wikipedia.org/wiki/Beowulf"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Beowulf, translated by J. Lesslie Hall",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/cache/epub/16328/pg16328.txt",
+    "supports": "English text of the poem"
+   },
+   {
+    "title": "Nowell Codex",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nowell_Codex",
+    "supports": "Contents, scribes, owners, fire"
+   },
+   {
+    "title": "Beowulf",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Beowulf",
+    "supports": "Date and first edition"
+   }
+  ]
+ },
+ {
+  "id": "tabula-rogeriana",
+  "label": "Tabula Rogeriana (Book of Roger)",
+  "kind": "manuscript",
+  "startYear": 1154,
+  "endYear": 1154,
+  "dateLabel": "1154 CE; oldest copy about 1300-1325",
+  "dateBasis": "The work was finished in 1154. The original is lost.",
+  "textDateNote": "The surviving manuscripts are copies of the 14th to 16th centuries.",
+  "found": {
+   "label": "Palermo, Sicily",
+   "lat": 38.1111,
+   "lon": 13.3517,
+   "certainty": "certain",
+   "note": "Written at the court of King Roger II."
+  },
+  "foundYear": null,
+  "foundHow": "Known through ten manuscript copies.",
+  "held": [
+   {
+    "label": "Bibliotheque nationale de France, Paris",
+    "lat": 48.8675,
+    "lon": 2.3382,
+    "shelfmark": "Arabe 2221"
+   },
+   {
+    "label": "Bodleian Library, Oxford",
+    "lat": 51.754,
+    "lon": -1.254,
+    "shelfmark": "MS. Pococke 375"
+   }
+  ],
+  "languages": [
+   "Arabic"
+  ],
+  "scripts": [
+   "Arabic"
+  ],
+  "material": "Manuscript copies; the original included a map on a silver disc",
+  "survivedBy": "Copied by scribes in the Arab world after the original was lost.",
+  "summary": "Description of the known world in Arabic with 70 maps, made by the geographer al-Idrisi for the Norman king of Sicily. He joined the work of Ptolemy with reports of travellers and merchants. South is at the top.",
+  "surprise": "The world map was also engraved on a huge disc of silver. It was destroyed in a rebellion in 1160.",
+  "journey": [
+   {
+    "year": 1138,
+    "place": "Palermo",
+    "lat": 38.1111,
+    "lon": 13.3517,
+    "what": "King Roger asks al-Idrisi for a work on the whole world.",
+    "url": "https://en.wikipedia.org/wiki/Tabula_Rogeriana"
+   },
+   {
+    "year": 1154,
+    "place": "Palermo",
+    "lat": 38.1111,
+    "lon": 13.3517,
+    "what": "Finished a few weeks before the king dies.",
+    "url": "https://en.wikipedia.org/wiki/Tabula_Rogeriana"
+   },
+   {
+    "year": 1160,
+    "place": "Palermo",
+    "lat": 38.1111,
+    "lon": 13.3517,
+    "what": "The original and the silver disc are destroyed in a rebellion.",
+    "url": "https://en.wikipedia.org/wiki/Tabula_Rogeriana"
+   },
+   {
+    "year": 1553,
+    "place": "Cairo",
+    "lat": 30.0444,
+    "lon": 31.2358,
+    "what": "A copy is made that is now in Oxford.",
+    "url": "https://en.wikipedia.org/wiki/Tabula_Rogeriana"
+   }
+  ],
+  "quote": null,
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Medieval Islamic maps of the world",
+    "publisher": "Bodleian Libraries, University of Oxford",
+    "url": "https://blogs.bodleian.ox.ac.uk/theconveyor/medieval-islamic-maps-of-the-world/",
+    "supports": "Oxford manuscripts and south-up maps"
+   },
+   {
+    "title": "Tabula Rogeriana",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tabula_Rogeriana",
+    "supports": "Commission, maps, disc and copies"
+   },
+   {
+    "title": "Muhammad al-Idrisi",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Muhammad_al-Idrisi",
+    "supports": "Author and sources"
+   }
+  ]
+ },
+ {
+  "id": "codex-amiatinus",
+  "label": "Codex Amiatinus",
+  "kind": "manuscript",
+  "startYear": 692,
+  "endYear": 716,
+  "dateLabel": "About 692-716",
+  "dateBasis": "Ordered by Abbot Ceolfrith, who set out with it for Rome in 716.",
+  "textDateNote": "The text is the Latin Vulgate, translated for the most part by Jerome about 300 years earlier.",
+  "found": {
+   "label": "Wearmouth-Jarrow, Northumbria, England",
+   "lat": 54.9804,
+   "lon": -1.4722,
+   "certainty": "certain",
+   "note": "Place of writing, recognised only in the 19th century."
+  },
+  "foundYear": null,
+  "foundHow": "Always kept in Italy after 716. In 1888 Giovanni Battista de Rossi showed that it came from Northumbria.",
+  "held": [
+   {
+    "label": "Biblioteca Medicea Laurenziana, Florence",
+    "lat": 43.7746,
+    "lon": 11.2536,
+    "shelfmark": "Amiatino 1"
+   }
+  ],
+  "languages": [
+   "Latin"
+  ],
+  "scripts": [
+   "Latin uncial"
+  ],
+  "material": "Vellum, 1,030 to 1,040 leaves, 49 x 34 cm, over 34 kg",
+  "survivedBy": "Kept for centuries as a relic in the abbey of San Salvatore on Monte Amiata.",
+  "summary": "The oldest complete Latin Bible in one volume, made by English monks and sent to Rome as a gift for the Pope. Its text is one of the best witnesses to the translation of Jerome.",
+  "surprise": "Someone changed the words of the gift so that it seemed to come from Peter of the Lombards. For centuries nobody guessed that the book was English.",
+  "journey": [
+   {
+    "year": 692,
+    "place": "Wearmouth-Jarrow",
+    "lat": 54.9804,
+    "lon": -1.4722,
+    "what": "About this time Abbot Ceolfrith orders three great Bibles.",
+    "url": "https://en.wikipedia.org/wiki/Codex_Amiatinus"
+   },
+   {
+    "year": 716,
+    "place": "Langres",
+    "lat": 47.862,
+    "lon": 5.333,
+    "what": "Ceolfrith dies on the way to Rome; companions travel on with the gift.",
+    "url": "https://historymatters.sites.sheffield.ac.uk/blog-archive/2016/from-jarrow-to-rome-celebrating-1300-years-of-an-anglo-saxon-masterpiece"
+   },
+   {
+    "year": 1036,
+    "place": "Monte Amiata",
+    "lat": 42.88,
+    "lon": 11.68,
+    "what": "Listed among the relics of the abbey as written by Pope Gregory himself.",
+    "url": "https://en.wikipedia.org/wiki/Codex_Amiatinus"
+   },
+   {
+    "year": 1587,
+    "place": "Rome",
+    "lat": 41.9022,
+    "lon": 12.4539,
+    "what": "Pope Sixtus V has it brought for work on a new edition of the Bible.",
+    "url": "https://en.wikipedia.org/wiki/Codex_Amiatinus"
+   },
+   {
+    "year": 1786,
+    "place": "Florence",
+    "lat": 43.7746,
+    "lon": 11.2536,
+    "what": "Passes to the Laurentian Library after the abbey was closed.",
+    "url": "https://en.wikipedia.org/wiki/Codex_Amiatinus"
+   }
+  ],
+  "quote": null,
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "From Jarrow to Rome: celebrating 1,300 years of an Anglo-Saxon masterpiece (M. MacCarron)",
+    "publisher": "University of Sheffield, History Matters",
+    "url": "https://historymatters.sites.sheffield.ac.uk/blog-archive/2016/from-jarrow-to-rome-celebrating-1300-years-of-an-anglo-saxon-masterpiece",
+    "supports": "Making, journey and recognition"
+   },
+   {
+    "title": "The Codex Amiatinus",
+    "publisher": "History of Information",
+    "url": "https://historyofinformation.com/detail.php?id=188",
+    "supports": "Three Bibles, weight and script"
+   },
+   {
+    "title": "Codex Amiatinus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Codex_Amiatinus",
+    "supports": "Size, altered gift page, later history"
+   }
+  ]
+ },
+ {
+  "id": "bakhshali-manuscript",
+  "label": "Bakhshali manuscript",
+  "kind": "manuscript",
+  "startYear": 799,
+  "endYear": 1102,
+  "dateLabel": "c. 799-1102, by radiocarbon",
+  "dateBasis": "Radiocarbon model of five leaves published by Oxford in 2024.",
+  "textDateNote": "Some scholars think the rules and problems are older than this copy.",
+  "found": {
+   "label": "Bakhshali, Khyber Pakhtunkhwa, Pakistan",
+   "lat": 34.2847,
+   "lon": 72.15,
+   "certainty": "certain",
+   "note": "Dug up in a field or a ruin; reports of the find are not precise."
+  },
+  "foundYear": 1881,
+  "foundHow": "A farmer digging near the village came upon it in May 1881. It went to the Lieutenant Governor of the Punjab and then to Rudolf Hoernle.",
+  "held": [
+   {
+    "label": "Bodleian Library, Oxford",
+    "lat": 51.7539,
+    "lon": -1.2544,
+    "shelfmark": "MS. Sansk. d. 14"
+   }
+  ],
+  "languages": [
+   "Sanskrit, with features of local dialects"
+  ],
+  "scripts": [
+   "Sharada"
+  ],
+  "material": "70 damaged leaves of birch bark",
+  "survivedBy": "It lay buried in the ground; many leaves were lost and the rest are badly broken.",
+  "summary": "Handbook of arithmetic and algebra with rules in verse, worked examples and checks of the results. It is almost certainly the oldest surviving copy of a South Asian mathematical work. Hundreds of dots in it stand for zero.",
+  "surprise": "Oxford announced in 2017 that it was the world's oldest zero, from the 3rd or 4th century. New tests moved the book about five hundred years later.",
+  "journey": [
+   {
+    "year": 1881,
+    "place": "Bakhshali",
+    "lat": 34.2847,
+    "lon": 72.15,
+    "what": "Found in the ground and passed to the British authorities.",
+    "url": "https://ora.ox.ac.uk/objects/uuid:5a6d1dd7-f20c-4209-adb6-33849f5b08f4/files/snp193c210"
+   },
+   {
+    "year": 1902,
+    "place": "Bodleian Library, Oxford",
+    "lat": 51.7539,
+    "lon": -1.2544,
+    "what": "Given by Rudolf Hoernle.",
+    "url": "https://ora.ox.ac.uk/objects/uuid:5a6d1dd7-f20c-4209-adb6-33849f5b08f4/files/snp193c210"
+   },
+   {
+    "year": 1927,
+    "place": "Published",
+    "lat": 51.7539,
+    "lon": -1.2544,
+    "what": "G. R. Kaye's edition begins to appear. The marker shows where the manuscript is kept.",
+    "url": "https://en.wikipedia.org/wiki/Bakhshali_manuscript"
+   },
+   {
+    "year": 2017,
+    "place": "Oxford",
+    "lat": 51.7539,
+    "lon": -1.2544,
+    "what": "First radiocarbon dates announced; historians of mathematics object.",
+    "url": "https://www.glam.ox.ac.uk/node/218481"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "How old is the manuscript?",
+   "positions": [
+    {
+     "claim": "From 799-892 to 900-1102. Of the 2017 dates, one was measured again and found wrong and another is an outlier.",
+     "heldBy": "David Chivall and colleagues, Oxford",
+     "url": "https://ora.ox.ac.uk/objects/uuid:5a6d1dd7-f20c-4209-adb6-33849f5b08f4/files/snp193c210"
+    },
+    {
+     "claim": "Parts go back to the 3rd or 4th century.",
+     "heldBy": "Bodleian Libraries press release of 2017, since revised",
+     "url": "https://www.glam.ox.ac.uk/node/218481"
+    },
+    {
+     "claim": "The 2017 dates were announced to the press before other scholars could review them, and the conclusions drawn from them were hasty.",
+     "heldBy": "Kim Plofker, Agathe Keller, Takao Hayashi, Clemency Montelle and Dominik Wujastyk (2017), as reported by Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bakhshali_manuscript"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Radiocarbon dating of the Bakhshali manuscript, by David Chivall and others",
+    "publisher": "Oxford University Research Archive",
+    "url": "https://ora.ox.ac.uk/objects/uuid:5a6d1dd7-f20c-4209-adb6-33849f5b08f4/files/snp193c210",
+    "supports": "Find, shelfmark, leaves, script, radiocarbon dates"
+   },
+   {
+    "title": "Carbon dating finds Bakhshali manuscript contains oldest recorded origins of the symbol zero",
+    "publisher": "Gardens, Libraries and Museums, University of Oxford",
+    "url": "https://www.glam.ox.ac.uk/node/218481",
+    "supports": "The claim of 2017 about zero"
+   },
+   {
+    "title": "Bakhshali manuscript",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bakhshali_manuscript",
+    "supports": "Contents, colophon, dot for zero, criticism of the 2017 dates"
+   }
+  ]
+ },
+ {
+  "id": "gandharan-buddhist-texts",
+  "label": "Gandharan Buddhist scrolls",
+  "kind": "collection",
+  "startYear": -100,
+  "endYear": 300,
+  "dateLabel": "1st century BC to 3rd century AD",
+  "dateBasis": "Script, names of rulers and radiocarbon tests.",
+  "textDateNote": "Many of the texts are likely to be older than these copies.",
+  "found": {
+   "label": "Gandhara, Pakistan and Afghanistan",
+   "lat": 34.0,
+   "lon": 71.5,
+   "certainty": "possible",
+   "note": "The find spot of the British Library scrolls is not known; Hadda in Afghanistan is one guess."
+  },
+  "foundYear": 1994,
+  "foundHow": "They came through the art market. The British Library acquired its scrolls in 1994 with the help of an anonymous donor, still rolled up, with five clay pots.",
+  "held": [
+   {
+    "label": "British Library, London",
+    "lat": 51.53,
+    "lon": -0.127
+   },
+   {
+    "label": "University of Washington Libraries, Seattle (one manuscript)",
+    "lat": 47.6542,
+    "lon": -122.3081
+   }
+  ],
+  "languages": [
+   "Gandhari"
+  ],
+  "scripts": [
+   "Kharosthi"
+  ],
+  "material": "Ink on scrolls of birch bark",
+  "survivedBy": "Rolled up in clay pots and buried, as worn holy books were.",
+  "summary": "Scrolls of birch bark with sermons, verses, stories and commentaries. They are the oldest surviving Buddhist manuscripts and the oldest manuscripts of South Asia. Some of them are written in Gandhari and known from nowhere else.",
+  "surprise": "Between the lines of five scrolls someone wrote the word for 'written', apparently to mark them as copied out and ready to be laid to rest.",
+  "journey": [
+   {
+    "year": 1994,
+    "place": "British Library, London",
+    "lat": 51.53,
+    "lon": -0.127,
+    "what": "Twenty-seven scrolls acquired.",
+    "url": "https://asian.washington.edu/early-buddhist-manuscripts-project"
+   },
+   {
+    "year": 1997,
+    "place": "University of Washington, Seattle",
+    "lat": 47.6542,
+    "lon": -122.3081,
+    "what": "Richard Salomon presents the first survey.",
+    "url": "https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-EPT/sal.htm"
+   }
+  ],
+  "quote": null,
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Early Buddhist Manuscripts Project",
+    "publisher": "University of Washington",
+    "url": "https://asian.washington.edu/early-buddhist-manuscripts-project",
+    "supports": "Number of scrolls, dates, collections"
+   },
+   {
+    "title": "A preliminary survey of some early Buddhist manuscripts recently acquired by the British Library, by Richard Salomon",
+    "publisher": "National Taiwan University Digital Library of Buddhist Studies",
+    "url": "https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-EPT/sal.htm",
+    "supports": "Pots, notes of the copyists, comparison with the genizah"
+   },
+   {
+    "title": "Early Buddhist Manuscripts",
+    "publisher": "National Endowment for the Humanities",
+    "url": "https://neh.gov/article/early-buddhist-manuscripts",
+    "supports": "Contents, language and script"
+   },
+   {
+    "title": "Gandhāran Buddhist texts",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gandh%C4%81ran_Buddhist_texts",
+    "supports": "Other collections and find-spots"
+   }
+  ]
+ },
+ {
+  "id": "guodian-chu-slips",
+  "label": "Guodian bamboo slips",
+  "kind": "manuscript",
+  "startYear": -350,
+  "endYear": -278,
+  "dateLabel": "c. 300 BC",
+  "dateBasis": "Study of the tomb, and the fall of the Chu capital nearby in 278 BC.",
+  "textDateNote": "The sayings of the Laozi may have been put together earlier; how much earlier is debated.",
+  "found": {
+   "label": "Guodian, near Jingmen, Hubei, China",
+   "lat": 31.0354,
+   "lon": 112.199,
+   "certainty": "probable",
+   "note": "Marker at Jingmen; the tomb lies nine kilometres north of the old Chu capital Ying."
+  },
+  "foundYear": 1993,
+  "foundHow": "Archaeologists dug the tomb after grave robbers had broken in. The robbers had left the slips behind.",
+  "held": [
+   {
+    "label": "Hubei Provincial Museum, Wuhan (part of the find)",
+    "lat": 30.5639,
+    "lon": 114.3589
+   }
+  ],
+  "languages": [
+   "Old Chinese"
+  ],
+  "scripts": [
+   "Chu script"
+  ],
+  "material": "Ink on about 800 bamboo slips",
+  "survivedBy": "They lay in a tomb full of water and were found floating in it.",
+  "summary": "Philosophical books from the grave of an old scholar, perhaps tutor to a crown prince of Chu. They include the earliest known text of the Laozi and a set of mostly Confucian works that had been lost.",
+  "surprise": "One text attached to the Laozi tells how the Great One gave birth to water. Nobody had known of it.",
+  "journey": [
+   {
+    "year": 1993,
+    "place": "Guodian",
+    "lat": 31.0354,
+    "lon": 112.199,
+    "what": "Slips found in Tomb 1.",
+    "url": "https://www.religion.uga.edu/sites/default/files/inline-files/guodian.pdf"
+   },
+   {
+    "year": 1998,
+    "place": "Published in China",
+    "lat": 30.5639,
+    "lon": 114.3589,
+    "what": "Full edition appears in May. The marker shows the museum in Wuhan.",
+    "url": "https://en.wikipedia.org/wiki/Guodian_Chu_Slips"
+   },
+   {
+    "year": 1998,
+    "place": "Dartmouth College, United States",
+    "lat": 43.7033,
+    "lon": -72.2883,
+    "what": "First international meeting on the Laozi from Guodian.",
+    "url": "https://archive.archaeology.org/9811/newsbriefs/laozi.html"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "Why is the Laozi shorter here than later?",
+   "positions": [
+    {
+     "claim": "The slips are excerpts from a complete book, chosen for teaching.",
+     "heldBy": "Favoured by scholars from mainland China at the Dartmouth meeting of 1998",
+     "url": "https://archive.archaeology.org/9811/newsbriefs/laozi.html"
+    },
+    {
+     "claim": "They are collections of sayings that editors later joined into the book.",
+     "heldBy": "Favoured mostly by Western scholars at the Dartmouth meeting of 1998",
+     "url": "https://archive.archaeology.org/9811/newsbriefs/laozi.html"
+    },
+    {
+     "claim": "Grave robbers probably took the missing slips.",
+     "heldBy": "Stephan Peter Bumbacher, as reported by Russell Kirkland",
+     "url": "https://www.religion.uga.edu/sites/default/files/inline-files/guodian.pdf"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "The Laozi Debris from Guodian, by Russell Kirkland",
+    "publisher": "University of Georgia, Department of Religion",
+    "url": "https://www.religion.uga.edu/sites/default/files/inline-files/guodian.pdf",
+    "supports": "Tomb, number of slips, Laozi passages and the debate"
+   },
+   {
+    "title": "Laozi Debate",
+    "publisher": "Archaeology Magazine",
+    "url": "https://archive.archaeology.org/9811/newsbriefs/laozi.html",
+    "supports": "Grave robbers, tutor, 15 other texts, the Great One text"
+   },
+   {
+    "title": "Guodian Chu Slips",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Guodian_Chu_Slips",
+    "supports": "Location, date and edition"
+   },
+   {
+    "title": "Confucius",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/confucius/",
+    "supports": "Sayings without the name of Confucius"
+   }
+  ]
+ },
+ {
+  "id": "mawangdui-silk-texts",
+  "label": "Mawangdui silk texts",
+  "kind": "manuscript",
+  "startYear": -200,
+  "endYear": -168,
+  "dateLabel": "early 2nd century BC, buried 168 BC",
+  "dateBasis": "The tomb was closed in 168 BC.",
+  "textDateNote": "Parts of the Laozi were already written down by about 300 BC, as the Guodian slips show.",
+  "found": {
+   "label": "Mawangdui, Changsha, Hunan, China",
+   "lat": 28.2086,
+   "lon": 113.0217,
+   "certainty": "certain",
+   "note": "Tomb 3."
+  },
+  "foundYear": 1973,
+  "foundHow": "Found by archaeologists in the third tomb of a noble family of the Changsha kingdom.",
+  "held": [
+   {
+    "label": "Hunan Museum, Changsha",
+    "lat": 28.2153,
+    "lon": 112.9878
+   }
+  ],
+  "languages": [
+   "Chinese"
+  ],
+  "scripts": [
+   "Small seal script",
+   "Clerical script"
+  ],
+  "material": "Ink on silk",
+  "survivedBy": "Buried in a closed tomb packed in layers of white clay and charcoal.",
+  "summary": "Library of some 28 books on silk, about 120,000 characters long, from the grave of a man who died in his thirties. It holds two copies of the Laozi, one of the oldest known copies of the Book of Changes, and lost works on medicine and the planets.",
+  "surprise": "Both copies of the Laozi have its two halves in the opposite order from the book we read today.",
+  "journey": [
+   {
+    "year": -168,
+    "place": "Changsha",
+    "lat": 28.2086,
+    "lon": 113.0217,
+    "what": "Buried with a man believed to be a relative of Li Cang, chancellor of Changsha.",
+    "url": "https://en.wikipedia.org/wiki/Mawangdui"
+   },
+   {
+    "year": 1973,
+    "place": "Mawangdui",
+    "lat": 28.2086,
+    "lon": 113.0217,
+    "what": "Found in Tomb 3.",
+    "url": "https://www.historyofinformation.com/detail.php?id=2494"
+   }
+  ],
+  "quote": null,
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "The Mawangdui Silk Texts",
+    "publisher": "HistoryofInformation.com",
+    "url": "https://www.historyofinformation.com/detail.php?id=2494",
+    "supports": "Find, contents and museum"
+   },
+   {
+    "title": "Mawangdui Silk Texts",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mawangdui_Silk_Texts",
+    "supports": "Books, two copies of the Laozi and their order"
+   },
+   {
+    "title": "Mawangdui",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mawangdui",
+    "supports": "The tombs and the dates of burial"
+   }
+  ]
+ },
+ {
+  "id": "shuihudi-qin-slips",
+  "label": "Shuihudi bamboo slips",
+  "kind": "archive",
+  "startYear": -250,
+  "endYear": -217,
+  "dateLabel": "3rd century BC, buried c. 217 BC",
+  "dateBasis": "Date of the tomb.",
+  "textDateNote": "",
+  "found": {
+   "label": "Shuihudi, Yunmeng, Hubei, China",
+   "lat": 31.021,
+   "lon": 113.754,
+   "certainty": "probable",
+   "note": "Tomb 11. The marker shows Yunmeng county."
+  },
+  "foundYear": 1975,
+  "foundHow": "Excavated in December 1975 from the grave of a local official of Qin.",
+  "held": [
+   {
+    "label": "Hubei Provincial Museum, Wuhan",
+    "lat": 30.5639,
+    "lon": 114.3589
+   }
+  ],
+  "languages": [
+   "Chinese"
+  ],
+  "scripts": [
+   "Chinese characters"
+  ],
+  "material": "Ink on about 1,155 bamboo slips",
+  "survivedBy": "Placed in a closed tomb with their owner.",
+  "summary": "The working papers of a Qin official: laws on granaries, labour and crime, a chronicle, and daybooks for choosing lucky days. They were the first large body of Qin law ever found and show the First Emperor's state from inside.",
+  "surprise": "If a new city wall fell down within a year, the workers had to rebuild it and the time did not count toward their labour duty.",
+  "journey": [
+   {
+    "year": -217,
+    "place": "Shuihudi",
+    "lat": 31.021,
+    "lon": 113.754,
+    "what": "Buried with their owner.",
+    "url": "https://en.wikipedia.org/wiki/Shuihudi_Qin_bamboo_texts"
+   },
+   {
+    "year": 1975,
+    "place": "Shuihudi",
+    "lat": 31.021,
+    "lon": 113.754,
+    "what": "Excavated.",
+    "url": "https://www.hbww.org.cn/treasureofmuseum/p/11501.html"
+   },
+   {
+    "year": 1990,
+    "place": "Published in China",
+    "lat": 30.5639,
+    "lon": 114.3589,
+    "what": "First full edition of the Tomb 11 texts. The marker shows the museum in Wuhan.",
+    "url": "https://www.cambridge.org/core/product/B44C4BE9D2C1CAFA0DC92825EC823F99/core-reader"
+   }
+  ],
+  "quote": null,
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Qin Bamboo Slips Excavated in Shuihudi, Yunmeng",
+    "publisher": "Hubei Provincial Museum",
+    "url": "https://www.hbww.org.cn/treasureofmuseum/p/11501.html",
+    "supports": "First systematic find of Qin law, topics covered"
+   },
+   {
+    "title": "Corpus of Qin Documents Written on Bamboo and Wood: a review article",
+    "publisher": "Cambridge University Press",
+    "url": "https://www.cambridge.org/core/product/B44C4BE9D2C1CAFA0DC92825EC823F99/core-reader",
+    "supports": "Tombs, editions, chronicle and daybooks"
+   },
+   {
+    "title": "Shuihudi Qin bamboo texts",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Shuihudi_Qin_bamboo_texts",
+    "supports": "Date, number of slips and examples of the laws"
+   }
+  ]
+ },
+ {
+  "id": "terracotta-army",
+  "label": "Terracotta Army",
+  "kind": "artifact",
+  "startYear": -246,
+  "endYear": -208,
+  "dateLabel": "made before 208 BC",
+  "dateBasis": "Part of the First Emperor's tomb, on which work stopped soon after his death.",
+  "textDateNote": "",
+  "found": {
+   "label": "Pits east of the First Emperor's tomb, Lintong, China",
+   "lat": 34.385,
+   "lon": 109.2731,
+   "certainty": "certain",
+   "note": "About 1.5 km east of the tomb mound."
+  },
+  "foundYear": 1974,
+  "foundHow": "Farmers digging a well on 29 March 1974 struck pieces of clay warriors.",
+  "held": [
+   {
+    "label": "In place, Museum of the Terracotta Army, near Xi'an",
+    "lat": 34.385,
+    "lon": 109.2731
+   }
+  ],
+  "languages": [
+   "Chinese"
+  ],
+  "scripts": [
+   "Chinese characters (names of makers and workshops)"
+  ],
+  "material": "Fired clay, once painted; bronze weapons",
+  "survivedBy": "The roofs of the pits fell in or burned, and earth covered the figures.",
+  "summary": "Thousands of life-size clay soldiers with horses and chariots, placed in pits to guard the First Emperor after death. Most are still in the ground. Heads, arms and bodies were made apart and joined, and workshops had to mark what they made.",
+  "surprise": "The lacquer that holds the paint can start to curl fifteen seconds after a figure meets the dry air.",
+  "journey": [
+   {
+    "year": 1974,
+    "place": "Lintong",
+    "lat": 34.385,
+    "lon": 109.2731,
+    "what": "Found by Yang Zhifa and other farmers while digging a well.",
+    "url": "https://en.wikipedia.org/wiki/Terracotta_Army"
+   },
+   {
+    "year": 1987,
+    "place": "Lintong",
+    "lat": 34.385,
+    "lon": 109.2731,
+    "what": "Inscribed with the tomb on the World Heritage List.",
+    "url": "https://whc.unesco.org/en/list/441"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "Was there Greek influence on the figures?",
+   "positions": [
+    {
+     "claim": "The figures may have been inspired by Western art, but Chinese craftsmen made them and gave them many local features.",
+     "heldBy": "Li Xiuzhen, who says her words were overstated by the press, as reported by Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Terracotta_Army"
+    },
+    {
+     "claim": "There is no substantial evidence for it at all.",
+     "heldBy": "Zhang Weixing, chief archaeologist of the site museum, as reported by Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Terracotta_Army"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Mausoleum of the First Qin Emperor",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/441",
+    "supports": "The tomb, its pits and their figures"
+   },
+   {
+    "title": "Terracotta Army",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Terracotta_Army",
+    "supports": "Discovery, numbers, making, paint and debate"
+   }
+  ]
+ },
+ {
+  "id": "bower-manuscript",
+  "label": "Bower Manuscript",
+  "kind": "manuscript",
+  "startYear": 400,
+  "endYear": 550,
+  "dateLabel": "5th to early 6th century",
+  "dateBasis": "Script compared with dated inscriptions.",
+  "textDateNote": "Parts of the medical text go back to older works.",
+  "found": {
+   "label": "Near Kucha, Xinjiang, China",
+   "lat": 41.7156,
+   "lon": 82.9322,
+   "certainty": "probable",
+   "note": "Said to come from a ruined stupa; Aurel Stein was later shown a different mound, Kotluk-ordu."
+  },
+  "foundYear": 1890,
+  "foundHow": "A local man whose diggers had found it sold it to Lieutenant Hamilton Bower in March 1890, while Bower was chasing a murderer.",
+  "held": [
+   {
+    "label": "Bodleian Library, Oxford",
+    "lat": 51.7539,
+    "lon": -1.2544
+   }
+  ],
+  "languages": [
+   "Sanskrit"
+  ],
+  "scripts": [
+   "Gupta script (late Brahmi)"
+  ],
+  "material": "51 leaves of birch bark, cut to the shape of palm leaves",
+  "survivedBy": "Kept in a Buddhist monument in the dry Tarim basin.",
+  "summary": "Seven short works bound together: three on medicine, two on telling fortunes with dice and two on charms against snakebite and other harm. When Rudolf Hoernle read it in 1891 it was the oldest Indian book known. It set off a race for manuscripts in Central Asia.",
+  "surprise": "It came to light because an officer was hunting the killer of the Scottish trader Andrew Dalgleish.",
+  "journey": [
+   {
+    "year": 1890,
+    "place": "Kucha",
+    "lat": 41.7156,
+    "lon": 82.9322,
+    "what": "Bought by Hamilton Bower on the night of 2 or 3 March.",
+    "url": "https://en.wikipedia.org/wiki/Bower_Manuscript"
+   },
+   {
+    "year": 1891,
+    "place": "Calcutta",
+    "lat": 22.5675,
+    "lon": 88.37,
+    "what": "Rudolf Hoernle presents the first reading in April.",
+    "url": "https://en.wikipedia.org/wiki/Bower_Manuscript"
+   },
+   {
+    "year": 1928,
+    "place": "Published",
+    "lat": 51.7539,
+    "lon": -1.2544,
+    "what": "Aurel Stein reports what local people told him about the find-spot. The marker shows the library that keeps the manuscript.",
+    "url": "https://dsr.nii.ac.jp/toyobunko/T-VIII-5-A-a-3/V-2/page/0308.html.en"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "Where exactly was it found?",
+   "positions": [
+    {
+     "claim": "In a stupa near the cave temples about 16 miles from Kucha.",
+     "heldBy": "Hamilton Bower, as reported by James Waterhouse in 1890",
+     "url": "https://en.wikipedia.org/wiki/Bower_Manuscript"
+    },
+    {
+     "claim": "In or beside the ruined mound of Kotluk-ordu.",
+     "heldBy": "Local informants, as recorded by Aurel Stein",
+     "url": "https://dsr.nii.ac.jp/toyobunko/T-VIII-5-A-a-3/V-2/page/0308.html.en"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Bower Manuscript",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bower_Manuscript",
+    "supports": "Purchase, contents, date, decipherment"
+   },
+   {
+    "title": "Innermost Asia, vol. 2, p. 308, by Aurel Stein",
+    "publisher": "Toyo Bunko, National Institute of Informatics",
+    "url": "https://dsr.nii.ac.jp/toyobunko/T-VIII-5-A-a-3/V-2/page/0308.html.en",
+    "supports": "Stein's visit to the mound"
+   },
+   {
+    "title": "Rudolf Hoernlé",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rudolf_Hoernl%C3%A9",
+    "supports": "Hoernle's work and its effect"
+   }
+  ]
+ },
+ {
+  "id": "palenque-inscriptions",
+  "label": "Tablets of the Temple of the Inscriptions",
+  "kind": "inscription",
+  "startYear": 677,
+  "endYear": 690,
+  "dateLabel": "c. 677-690",
+  "dateBasis": "Maya dates in the text itself and on the temple's eaves.",
+  "textDateNote": "The story it tells begins with kings of the 6th century.",
+  "found": {
+   "label": "Temple of the Inscriptions, Palenque, Mexico",
+   "lat": 17.4836,
+   "lon": -92.0468,
+   "certainty": "certain",
+   "note": "Still in the temple."
+  },
+  "foundYear": null,
+  "foundHow": "Known since the ruins were explored in the 18th and 19th centuries; photographed and cast by Alfred Maudslay in 1890-91.",
+  "held": [
+   {
+    "label": "In place at Palenque, Chiapas, Mexico",
+    "lat": 17.4836,
+    "lon": -92.0468
+   }
+  ],
+  "languages": [
+   "Classic Maya"
+  ],
+  "scripts": [
+   "Maya hieroglyphs"
+  ],
+  "material": "Three carved stone panels in the temple wall",
+  "survivedBy": "The panels stayed in place inside the temple; one of them is badly worn in parts.",
+  "summary": "Three great panels that tell the history of Palenque's kings up to Pakal, with the offerings he made to the gods. They are the longest Maya text that is still legible. Read from the 1970s on, they tell the city's royal history.",
+  "surprise": "The text admits a disaster in plain words: the city was sacked under the supervision of the king of the Snake kingdom.",
+  "journey": [
+   {
+    "year": 683,
+    "place": "Palenque",
+    "lat": 17.4836,
+    "lon": -92.0468,
+    "what": "Pakal dies in August; his son completes the temple.",
+    "url": "https://www.mesoweb.com/articles/guenter/TI.pdf"
+   },
+   {
+    "year": 1890,
+    "place": "Palenque",
+    "lat": 17.4836,
+    "lon": -92.0468,
+    "what": "Alfred Maudslay photographs the art and takes moulds of inscriptions.",
+    "url": "https://en.wikipedia.org/wiki/Palenque"
+   },
+   {
+    "year": 1952,
+    "place": "Palenque",
+    "lat": 17.4836,
+    "lon": -92.0468,
+    "what": "Alberto Ruz reaches the tomb under the temple.",
+    "url": "https://en.wikipedia.org/wiki/Temple_of_the_Inscriptions"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "Was the man in the tomb really the eighty-year-old king of the text?",
+   "positions": [
+    {
+     "claim": "The bones look about forty years younger, so there may have been two men of the name or another way of counting years.",
+     "heldBy": "Alberto Ruz Lhuillier, as reported by Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/K%CA%BCinich_Janaab%CA%BC_Pakal"
+    },
+    {
+     "claim": "Yes: the dates leave no room for another reading, and he died at eighty after ruling 68 years.",
+     "heldBy": "Maya epigraphers, as reported by Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/K%CA%BCinich_Janaab%CA%BC_Pakal"
+    },
+    {
+     "claim": "A later study of the skeleton puts him well past fifty, most likely in his eighties or nineties.",
+     "heldBy": "Later study of the bones, as reported by Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/K%CA%BCinich_Janaab%CA%BC_Pakal"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "The Tomb of K'inich Janaab Pakal: The Temple of the Inscriptions at Palenque, by Stanley Guenter",
+    "publisher": "Mesoweb",
+    "url": "https://www.mesoweb.com/articles/guenter/TI.pdf",
+    "supports": "Text, translation, dates and history of research"
+   },
+   {
+    "title": "Pre-Hispanic City and National Park of Palenque",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/411",
+    "supports": "Site and monuments"
+   },
+   {
+    "title": "Temple of the Inscriptions",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Temple_of_the_Inscriptions",
+    "supports": "Building and find of the tomb"
+   },
+   {
+    "title": "Palenque",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Palenque",
+    "supports": "Explorers of the site"
+   }
+  ]
+ },
+ {
+  "id": "codex-mendoza",
+  "label": "Codex Mendoza",
+  "kind": "manuscript",
+  "startYear": 1529,
+  "endYear": 1553,
+  "dateLabel": "c. 1541; between 1529 and 1553",
+  "dateBasis": "It calls Cortés by a title granted in July 1529, and André Thevet wrote the year 1553 in it.",
+  "textDateNote": "The history it tells runs from 1325 to 1521.",
+  "found": {
+   "label": "Mexico City (made there)",
+   "lat": 19.4333,
+   "lon": -99.1333,
+   "certainty": "probable",
+   "note": "Place of making, not of discovery."
+  },
+  "foundYear": null,
+  "foundHow": "Never lost, but forgotten in Oxford until Lord Kingsborough drew attention to it in 1831.",
+  "held": [
+   {
+    "label": "Bodleian Library, Oxford",
+    "lat": 51.7539,
+    "lon": -1.2544,
+    "shelfmark": "MS. Arch. Selden. A. 1"
+   }
+  ],
+  "languages": [
+   "Spanish",
+   "Nahuatl"
+  ],
+  "scripts": [
+   "Aztec picture writing",
+   "Latin"
+  ],
+  "material": "Ink and colour on 71 leaves of Spanish paper",
+  "survivedBy": "It passed through the hands of careful collectors in France and England.",
+  "summary": "Picture book by Nahua painters with Spanish notes. It shows the conquests of the Aztec kings, the tribute each province had to pay and scenes of daily life.",
+  "surprise": "It was meant for Spain but turned up in France. A later owner wrote that French raiders had captured the ship.",
+  "journey": [
+   {
+    "year": 1541,
+    "place": "Mexico City",
+    "lat": 19.4333,
+    "lon": -99.1333,
+    "what": "Painted, on the usual dating, and annotated in haste before the fleet left.",
+    "url": "https://en.wikipedia.org/wiki/Codex_Mendoza"
+   },
+   {
+    "year": 1553,
+    "place": "Paris",
+    "lat": 48.8567,
+    "lon": 2.3522,
+    "what": "In the hands of the French geographer André Thevet, who signs it.",
+    "url": "https://en.wikipedia.org/wiki/Codex_Mendoza"
+   },
+   {
+    "year": 1625,
+    "place": "London",
+    "lat": 51.5072,
+    "lon": -0.1275,
+    "what": "Samuel Purchas prints woodcuts of it.",
+    "url": "https://ora.ox.ac.uk/objects/uuid:8d406dd3-0cd1-4900-a118-2dec89c9a06d/files/s8k71nj863"
+   },
+   {
+    "year": 1659,
+    "place": "Bodleian Library, Oxford",
+    "lat": 51.7539,
+    "lon": -1.2544,
+    "what": "Enters the library with John Selden's collection.",
+    "url": "https://en.wikipedia.org/wiki/Codex_Mendoza"
+   }
+  ],
+  "quote": {
+   "text": "The interpreter was given this history ten days prior to the departure of the fleet, and he interpreted it carelessly because the Indians came to agreement late",
+   "locator": "Note on the last page",
+   "translator": "Not named; as quoted by Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Codex_Mendoza"
+  },
+  "dispute": {
+   "question": "Did Viceroy Mendoza order it?",
+   "positions": [
+    {
+     "claim": "Yes: it is the book that a master painter said he was making for the viceroy about 1541.",
+     "heldBy": "Silvio Zavala, followed by Federico Gómez de Orozco",
+     "url": "https://en.wikipedia.org/wiki/Codex_Mendoza"
+    },
+    {
+     "claim": "The description of that book does not fit exactly, so the matter is open.",
+     "heldBy": "H. B. Nicholson",
+     "url": "https://en.wikipedia.org/wiki/Codex_Mendoza"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Codex Mendoza: report on the physical evidence, by Bruce Barker-Benfield",
+    "publisher": "Oxford University Research Archive",
+    "url": "https://ora.ox.ac.uk/objects/uuid:8d406dd3-0cd1-4900-a118-2dec89c9a06d/files/s8k71nj863",
+    "supports": "Paper, watermarks, signatures of Thevet, Purchas's woodcuts"
+   },
+   {
+    "title": "Codex Mendoza",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Codex_Mendoza",
+    "supports": "Contents, making, owners and dispute"
+   }
+  ]
+ },
+ {
+  "id": "madrid-codex",
+  "label": "Madrid Codex",
+  "kind": "manuscript",
+  "startYear": 1250,
+  "endYear": 1521,
+  "dateLabel": "Late Postclassic, perhaps 1250-1450",
+  "dateBasis": "Style and content; the Getty gives c. 900-1521 for the whole period.",
+  "textDateNote": "",
+  "found": {
+   "label": "Western or north-western Yucatán, Mexico (probable origin)",
+   "lat": 20.9,
+   "lon": -89.6,
+   "certainty": "possible",
+   "note": "Place of making is inferred; it was found in Spain."
+  },
+  "foundYear": 1866,
+  "foundHow": "One part turned up with Juan de Tro y Ortolano in Madrid, where Brasseur de Bourbourg saw it in 1866. The other was offered for sale the next year.",
+  "held": [
+   {
+    "label": "Museo de América, Madrid",
+    "lat": 40.4383,
+    "lon": -3.722
+   }
+  ],
+  "languages": [
+   "Yucatec Maya"
+  ],
+  "scripts": [
+   "Maya hieroglyphs"
+  ],
+  "material": "Fig-bark paper coated with fine plaster, folded like a screen; 56 sheets, 112 pages",
+  "survivedBy": "It reached Spain at an unknown date, perhaps with a conquistador or a priest.",
+  "summary": "Longest of the surviving Maya books, full of almanacs for priests. Its pages show rain rites, hunting, weaving, beekeeping and the ceremonies of the New Year. Several scribes worked on it.",
+  "surprise": "For years its two halves were taken for two different books. Léon de Rosny saw in 1880 that they belong together.",
+  "journey": [
+   {
+    "year": 1866,
+    "place": "Madrid",
+    "lat": 40.4169,
+    "lon": -3.7033,
+    "what": "Brasseur de Bourbourg recognises the first part as a Maya book.",
+    "url": "https://en.wikipedia.org/wiki/Madrid_Codex_(Maya)"
+   },
+   {
+    "year": 1872,
+    "place": "Madrid",
+    "lat": 40.4169,
+    "lon": -3.7033,
+    "what": "The archaeological museum buys the second part.",
+    "url": "https://en.wikipedia.org/wiki/Madrid_Codex_(Maya)"
+   },
+   {
+    "year": 1888,
+    "place": "Madrid",
+    "lat": 40.4169,
+    "lon": -3.7033,
+    "what": "The two parts are brought together.",
+    "url": "https://www.famsi.org/mayawriting/codices/madrid.html"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "Was it painted before or after the Spanish conquest?",
+   "positions": [
+    {
+     "claim": "After the conquest.",
+     "heldBy": "Michael Coe and Justin Kerr, as reported by Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Madrid_Codex_(Maya)"
+    },
+    {
+     "claim": "Before it, between about 1250 and 1450, in western Yucatán.",
+     "heldBy": "J. Eric S. Thompson, as reported by Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Madrid_Codex_(Maya)"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Madrid Codex, CONA record",
+    "publisher": "Getty Research Institute",
+    "url": "https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700002897",
+    "supports": "Material, size, date range, reunion of the parts"
+   },
+   {
+    "title": "The Madrid Codex",
+    "publisher": "Foundation for the Advancement of Mesoamerican Studies",
+    "url": "https://www.famsi.org/mayawriting/codices/madrid.html",
+    "supports": "The two parts, their owners and editions"
+   },
+   {
+    "title": "Madrid Codex (Maya)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Madrid_Codex_(Maya)",
+    "supports": "Contents, origin, discovery and dispute"
+   }
+  ]
  }
 ]

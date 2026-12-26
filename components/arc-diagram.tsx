@@ -23,20 +23,20 @@ type Props = {
 export function ArcDiagram({ width, sources, links, active, lit, onPick }: Props) {
   const wide = width >= 1000;
   const step = wide ? (width - 60) / sources.length : 11;
-  const margin = 178;
+  const margin = 204;
   const index = new Map(sources.map((source, i) => [source.id, i]));
   const position = (id: string) => (wide ? 46 : 14) + step * (index.get(id)! + 0.5);
   const spanOf = (link: LinkRecord) => Math.abs(position(link.from) - position(link.to));
   const longest = Math.max(...links.map(spanOf)) / 2;
   const base = wide ? Math.min(400, width * 0.33) : margin + 8;
-  const height = wide ? base + 190 : sources.length * step + 28;
+  const height = wide ? base + 224 : sources.length * step + 28;
   const room = wide ? base - 8 : width - margin - 18;
 
   const named = sources.filter(({ id }) => lit.has(id));
   const places = apart(
     named.map(({ id }) => position(id)),
     wide ? 18 : 20,
-    wide ? [24, width - 8] : [12, height - 12],
+    wide ? [54, width - 8] : [12, height - 12],
   );
   const labelAt = new Map(named.map(({ id }, i) => [id, places[i]!]));
 

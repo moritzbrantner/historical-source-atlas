@@ -2,7 +2,7 @@
 
 import { Button } from "@moritzbrantner/ui/components/stable/button";
 import Link from "next/link";
-import { useMemo } from "react";
+import { useMemo, useRef } from "react";
 
 import { examples } from "../lib/examples";
 import { type Edge, type Node, chain, neighbourhood } from "../lib/graph";
@@ -13,6 +13,8 @@ import { Constellation } from "./constellation";
 import { FindRecord } from "./find-record";
 import { KindIcon } from "./kind-icon";
 import { External, PageIntro } from "./parts";
+
+const strengths = { ...t.link.strengths, ...t.relations.strengths };
 
 type Props = { nodes: Readonly<Record<string, Node>>; edges: readonly Edge[] };
 
@@ -26,10 +28,13 @@ function Chain({ nodes, edges, query }: Props & { query: URLSearchParams }) {
     () => Object.values(nodes).toSorted((a, b) => (a.label < b.label ? -1 : 1)),
     [nodes],
   );
-  const known = (id: string | null) => (id ? nodes[id] : undefined);
-  const from = known(query.get("from")) ?? nodes[examples[0][0]]!;
-  const wanted = known(query.get("to"));
-  const to = wanted ?? nodes[examples[0][from.id === examples[0][1] ? 0 : 1]]!;
+  const heading = useRef<HTMLHeadingElement>(null);
+  const known = (id: string | null) => (id && Object.hasOwn(nodes, id) ? nodes[id] : undefined);
+  const [first, second] = examples[0];
+  const [asked, wanted] = [known(query.get("from")), known(query.get("to"))];
+  const from = asked ?? nodes[wanted?.id === first ? second : first]!;
+  const to = wanted ?? nodes[from.id === second ? first : second]!;
+  const joined = around.get(from.id) ?? [];
   const steps = useMemo(() => chain(around, from.id, to.id), [around, from, to]);
   const name = (node: Node) => (
     <>
@@ -90,7 +95,9 @@ function Chain({ nodes, edges, query }: Props & { query: URLSearchParams }) {
                     <p className="joint">
                       <b>{edge.to === next ? edge.says : edge.back}</b>
                       <span>
-                        {edge.explanation} <External href={edge.url} />
+                        {edge.explanation}{" "}
+                        <span className="quiet">{strengths[edge.strength]}.</span>{" "}
+                        <External href={edge.url} />
                       </span>
                     </p>
                     <h3>{name(nodes[next]!)}</h3>
@@ -102,16 +109,25 @@ function Chain({ nodes, edges, query }: Props & { query: URLSearchParams }) {
         </div>
       </section>
       <section className="band" aria-labelledby="around">
-        <h2 id="around">{t.subject.around(from.label)}</h2>
+        <h2 id="around" ref={heading} tabIndex={-1}>
+          {t.subject.around(from.label)}
+        </h2>
         <p>
-          {t.connections.around} <Link href={recordHref(from)}>{t.connections.open}</Link>
+          {joined.length > 0 ? t.connections.around : t.connections.alone}{" "}
+          <Link href={recordHref(from)}>{t.connections.open}</Link>
         </p>
-        <Constellation
-          center={from}
-          steps={around.get(from.id) ?? []}
-          nodes={nodes}
-          onPick={(id) => setQuery({ from: id, to: to.id })}
-        />
+        {joined.length > 0 && (
+          <Constellation
+            center={from}
+            steps={joined}
+            nodes={nodes}
+            onPick={(id) => {
+              setQuery({ from: id, to: to.id });
+              // The chosen name moves to the middle, so the focus needs another place.
+              heading.current?.focus({ preventScroll: true });
+            }}
+          />
+        )}
       </section>
     </>
   );

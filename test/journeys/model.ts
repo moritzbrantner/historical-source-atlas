@@ -17,7 +17,7 @@ const view: Parameter = {
 
 export const screens: Record<string, Screen> = {
   "/": {
-    heading: "104 ancient sources and the 185 links between them",
+    heading: "146 ancient sources and the 264 links between them",
     parameters: {
       thread: {
         "": { button: "Rivals disagree", shows: "Rivals disagree: 4 links" },

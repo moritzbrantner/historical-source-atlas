@@ -2,14 +2,16 @@ import { expect, test } from "bun:test";
 
 import { examples } from "../../lib/examples";
 import { edges, nodes, subjectCards, subjectPage } from "../../lib/atlas";
+import { findNamed } from "../../lib/find";
 import { type Edge, chain, neighbourhood } from "../../lib/graph";
-import { relations, subjects } from "../../lib/records";
+import { links, relations, subjects } from "../../lib/records";
 
-const edge = (from: string, to: string): Edge => ({
+const edge = (from: string, to: string, strength: Edge["strength"] = "documented"): Edge => ({
   from,
   to,
   says: "",
   back: "",
+  strength,
   explanation: "",
   url: "",
 });
@@ -35,6 +37,38 @@ test("a chain goes around a busy record if another way is as short", () => {
   expect(route(list, "a", "z")).toEqual(["quiet", "z"]);
 });
 
+test("a chain never takes a longer way to avoid a busy record", () => {
+  const list = [
+    ...["1", "2", "3", "4", "5", "6"].map((id) => edge("hub", id)),
+    edge("a", "hub"),
+    edge("hub", "z"),
+    edge("a", "b"),
+    edge("b", "c"),
+    edge("c", "z"),
+  ];
+  expect(route(list, "a", "z")).toEqual(["hub", "z"]);
+});
+
+test("a chain takes a tradition only where nothing firmer is as short", () => {
+  const told = [edge("a", "told", "tradition"), edge("told", "z")];
+  expect(route([...told, edge("a", "known"), edge("known", "z")], "a", "z")).toEqual([
+    "known",
+    "z",
+  ]);
+  const longer = [edge("a", "b"), edge("b", "c"), edge("c", "z")];
+  expect(route([...told, ...longer], "a", "z")).toEqual(["told", "z"]);
+});
+
+test("chains use every relation, and links that are more than a comparison", () => {
+  const proven = links.filter(({ strength }) => strength !== "thematic");
+  expect(edges).toHaveLength(relations.length + proven.length);
+  expect(edges.filter(({ strength }) => strength === "thematic")).toEqual([]);
+  expect(edges.find(({ from, to }) => from === "darius-i" && to === "persians")).toMatchObject({
+    says: "Ruled",
+    back: "Ruled by",
+  });
+});
+
 test("without a connection there is no chain", () => {
   expect(route([edge("a", "b"), edge("c", "d")], "a", "d")).toBeUndefined();
 });
@@ -45,6 +79,20 @@ test("the examples are joined", () => {
     expect(nodes.has(from) && nodes.has(to)).toBe(true);
     expect(chain(around, from, to)!.length).toBeGreaterThan(1);
   }
+});
+
+test("a name is found in full first, then by its start, then by another name", () => {
+  const records = [
+    { id: "1", label: "Ur-Nammu" },
+    { id: "2", label: "Ur" },
+    { id: "3", label: "Khufu", also: ["Cheops"] },
+  ];
+  expect(findNamed(records, " ur ")?.id).toBe("2");
+  expect(findNamed(records, "ur-")?.id).toBe("1");
+  expect(findNamed(records, "nammu")?.id).toBe("1");
+  expect(findNamed(records, "cheo")?.id).toBe("3");
+  expect(findNamed(records, "zzz")).toBeUndefined();
+  expect(findNamed(records, " ")).toBeUndefined();
 });
 
 test("a page has every relation of its record and no others", () => {

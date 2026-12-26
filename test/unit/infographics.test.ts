@@ -7,7 +7,7 @@ import { type Papyri, canon, papyri, variants, works } from "../../lib/records";
 import { t } from "../../lib/text";
 import { witnessGroup, witnessScale } from "../../lib/variants";
 import { shortLabel } from "../../lib/web";
-import { between, year, years } from "../../lib/years";
+import { between, span, year, years } from "../../lib/years";
 
 test("years read as people write them", () => {
   expect([year(-539), year(70), year(1066)]).toEqual(["539 BC", "AD 70", "1066"]);
@@ -123,4 +123,11 @@ test("ordinals", () => {
     "13th",
     "18th",
   ]);
+});
+
+test("a span says which end is not known", () => {
+  expect(span(-5, 10)).toBe("5 BC to AD 10");
+  expect(span(-5, null)).toBe("from 5 BC");
+  expect(span(null, 10)).toBe("until AD 10");
+  expect(span(null, null)).toBe("");
 });

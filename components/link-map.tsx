@@ -4,7 +4,7 @@ import { geoNaturalEarth1, geoPath } from "d3-geo";
 import { useMemo } from "react";
 
 import type { Card } from "../lib/atlas";
-import { type Point, areaAround, spread } from "../lib/dots";
+import { areaAround, placeNames, spread } from "../lib/dots";
 import type { LinkRecord } from "../lib/records";
 import { t } from "../lib/text";
 import { linkColour, shortLabel } from "../lib/web";
@@ -16,7 +16,7 @@ type MapSource = Pick<Card, "id" | "label" | "found">;
 /** The Americas would shrink the crowded middle of the map. */
 const onMap = ({ found }: MapSource) => found.lon > -30;
 
-/** Where the sources were found or the records belong. Labels that would overlap are left to the tooltip. */
+/** Where the sources were found, joined by their links. Labels that would overlap are left to the tooltip. */
 export function LinkMap({
   width,
   sources: all,
@@ -58,41 +58,13 @@ export function LinkMap({
 
   // With many sources lit, large dots would merge into one patch.
   const size = lit.size > 20 ? 4 : 6;
-  // A name may cover neither another name nor a lit dot.
-  const taken = sources
-    .filter(({ id }) => lit.has(id))
-    .map(({ id }): [number, number, number, number] => {
-      const [x, y] = at.get(id)!;
-      return [x - size, y - size, x + size, y + size];
-    });
-  function placeLabel(name: string, [x, y]: Point) {
-    const length = name.length * 7.2;
-    const left = x + length + 14 > width ? x - length - 10 : x + 10;
-    for (const shift of [5, 20, -10, 35, -25]) {
-      const box: [number, number, number, number] = [
-        left,
-        y + shift - 12,
-        left + length,
-        y + shift + 3,
-      ];
-      const free =
-        left >= 0 &&
-        box[1] >= 0 &&
-        box[3] <= height &&
-        taken.every(
-          (other) =>
-            box[0] >= other[2] || box[2] <= other[0] || box[1] >= other[3] || box[3] <= other[1],
-        );
-      if (!free) continue;
-      taken.push(box);
-      return (
-        <text x={left} y={y + shift}>
-          {name}
-        </text>
-      );
-    }
-    return null;
-  }
+  const named = sources.filter(({ id }) => lit.has(id));
+  const names = placeNames(
+    named.map(({ id, label }) => ({ at: at.get(id)!, radius: size, name: shortLabel(label) })),
+    width,
+    height,
+  );
+  const nameAt = new Map(named.map(({ id }, i) => [id, names[i]!]));
 
   return (
     <>
@@ -135,7 +107,9 @@ export function LinkMap({
               >
                 <polygon className="target" points={areas.get(source.id)!.join(" ")} />
                 <circle cx={x} cy={y} r={on ? size : 3} />
-                {on && placeLabel(shortLabel(source.label), [x, y])}
+                {nameAt.get(source.id) && (
+                  <text {...nameAt.get(source.id)!}>{shortLabel(source.label)}</text>
+                )}
               </SourceMark>
             );
           })}

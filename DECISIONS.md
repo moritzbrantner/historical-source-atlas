@@ -100,5 +100,5 @@ The atlas only had pages for sources. The owner wants the persons, peoples, plac
 
 ### Consequences
 
-- Every subject has a page with everything joined to it, and a chain can be found between any two records.
+- Every subject has a page with everything joined to it, and a chain can be found between most records. A few have no proven connection to the rest yet.
 - Subjects are added region by region. What is missing says nothing about its importance.

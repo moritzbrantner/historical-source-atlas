@@ -1,13 +1,15 @@
+import type { LinkStrength, RelationStrength } from "./records";
 import type { RecordKind } from "./relations";
 
 /** Everything with a page, and every proven connection, small enough to send to the browser. */
-export type Node = { id: string; label: string; kind: RecordKind };
+export type Node = { id: string; label: string; kind: RecordKind; also?: readonly string[] };
 export type Edge = {
   from: string;
   to: string;
   /** What `from` has to do with `to`, and the other way round. */
   says: string;
   back: string;
+  strength: LinkStrength | RelationStrength;
   explanation: string;
   url: string;
 };
@@ -26,7 +28,8 @@ export function neighbourhood(edges: readonly Edge[]): Map<string, Step[]> {
 
 /**
  * The shortest chain between two records. Each step costs more the busier the record it
- * reaches: otherwise nearly every chain would run through the British Museum.
+ * reaches: otherwise nearly every chain would run through the British Museum. A tradition
+ * costs a little extra, so that it is taken only where nothing firmer is as short.
  */
 export function chain(
   around: ReadonlyMap<string, readonly Step[]>,
@@ -43,7 +46,8 @@ export function chain(
     open.delete(here);
     for (const step of around.get(here) ?? []) {
       const busy = Math.log2(1 + (around.get(step.next)?.length ?? 0));
-      const total = cost.get(here)! + 1 + (step.next === to ? 0 : busy / 4);
+      const told = step.edge.strength === "tradition" ? 0.1 : 0;
+      const total = cost.get(here)! + 1 + told + (step.next === to ? 0 : busy / 4);
       if (total >= (cost.get(step.next) ?? Infinity)) continue;
       cost.set(step.next, total);
       came.set(step.next, { step, previous: here });

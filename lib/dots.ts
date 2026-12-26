@@ -73,3 +73,76 @@ export function apart(places: readonly number[], gap: number, ends: readonly [nu
   }
   return at;
 }
+
+export type Cluster<T> = { at: Point; members: T[]; radius: number };
+
+/** Dots grow with their number, but slower. */
+const radiusOf = (count: number) => (count === 1 ? 5 : Math.min(24, 8 + 1.6 * Math.sqrt(count)));
+
+/** Joins dots that would cover each other into one larger dot in their middle. */
+export function cluster<T>(dots: readonly { at: Point; member: T }[], gap = 2): Cluster<T>[] {
+  const spots = new Map<string, Cluster<T>>();
+  for (const { at, member } of dots) {
+    const key = at.map(Math.round).join(" ");
+    const spot = spots.get(key);
+    if (spot) spot.members.push(member);
+    else spots.set(key, { at, members: [member], radius: 0 });
+  }
+  const joined = [...spots.values()];
+  for (const spot of joined) spot.radius = radiusOf(spot.members.length);
+  for (;;) {
+    let nearest: [number, number] | undefined;
+    let least = 0;
+    for (let i = 0; i < joined.length; i++) {
+      for (let j = 0; j < i; j++) {
+        const [a, b] = [joined[i]!, joined[j]!];
+        const room = Math.hypot(a.at[0] - b.at[0], a.at[1] - b.at[1]) - a.radius - b.radius - gap;
+        if (room < least) [least, nearest] = [room, [i, j]];
+      }
+    }
+    if (!nearest) return joined;
+    const [a, b] = [joined[nearest[0]]!, joined[nearest[1]]!];
+    const [m, n] = [a.members.length, b.members.length];
+    const between = (axis: 0 | 1) => (a.at[axis] * m + b.at[axis] * n) / (m + n);
+    b.at = [between(0), between(1)];
+    b.members.push(...a.members);
+    b.radius = radiusOf(m + n);
+    joined.splice(nearest[0], 1);
+  }
+}
+
+type Box = readonly [left: number, top: number, right: number, bottom: number];
+
+export type NamePlace = { x: number; y: number; textAnchor: "start" | "end" };
+
+/** Where the name of each dot fits without covering another name or dot; null where it does not. */
+export function placeNames(
+  dots: readonly { at: Point; radius: number; name: string }[],
+  width: number,
+  height: number,
+): (NamePlace | null)[] {
+  const taken: Box[] = dots.map(({ at: [x, y], radius: r }) => [x - r, y - r, x + r, y + r]);
+  return dots.map(({ at: [x, y], radius, name }) => {
+    const length = name.length * 7.2;
+    const gap = radius + 4;
+    const before = x + gap + length + 4 > width;
+    const left = before ? x - length - gap : x + gap;
+    for (const shift of [5, 20, -10, 35, -25]) {
+      const box: Box = [left, y + shift - 12, left + length, y + shift + 3];
+      const free =
+        left >= 0 &&
+        box[1] >= 0 &&
+        box[3] <= height &&
+        taken.every(
+          (other) =>
+            box[0] >= other[2] || box[2] <= other[0] || box[1] >= other[3] || box[3] <= other[1],
+        );
+      if (!free) continue;
+      taken.push(box);
+      return before
+        ? { x: x - gap, y: y + shift, textAnchor: "end" }
+        : { x: left, y: y + shift, textAnchor: "start" };
+    }
+    return null;
+  });
+}
