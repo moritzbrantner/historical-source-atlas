@@ -3,7 +3,7 @@
 import { geoNaturalEarth1, geoPath } from "d3-geo";
 import { useMemo } from "react";
 
-import type { SourceCard } from "../lib/atlas";
+import type { Card } from "../lib/atlas";
 import { type Point, areaAround, spread } from "../lib/dots";
 import type { LinkRecord } from "../lib/records";
 import { t } from "../lib/text";
@@ -11,15 +11,15 @@ import { linkColour, shortLabel } from "../lib/web";
 import { SourceMark } from "./source-mark";
 import { land } from "./world";
 
-type MapSource = Pick<SourceCard, "id" | "label" | "found">;
+type MapSource = Pick<Card, "id" | "label" | "found">;
 
-/** Its find place would stretch the map to the Americas. */
-const offMap = "dresden-codex";
+/** The Americas would shrink the crowded middle of the map. */
+const onMap = ({ found }: MapSource) => found.lon > -30;
 
-/** Where the sources were found. Labels that would overlap are left to the tooltip. */
+/** Where the sources were found or the records belong. Labels that would overlap are left to the tooltip. */
 export function LinkMap({
   width,
-  sources,
+  sources: all,
   links,
   lit,
   label,
@@ -33,6 +33,7 @@ export function LinkMap({
   onPick: (id: string) => void;
 }) {
   const height = Math.max(300, Math.min(600, width * 0.52));
+  const sources = useMemo(() => all.filter(onMap), [all]);
   const { at, areas, coast } = useMemo(() => {
     const projection = geoNaturalEarth1().fitExtent(
       [
@@ -41,9 +42,7 @@ export function LinkMap({
       ],
       {
         type: "MultiPoint",
-        coordinates: sources
-          .filter(({ id }) => id !== offMap)
-          .map(({ found }) => [found.lon, found.lat]),
+        coordinates: sources.map(({ found }) => [found.lon, found.lat]),
       },
     );
     const dots = spread(
@@ -78,6 +77,8 @@ export function LinkMap({
       ];
       const free =
         left >= 0 &&
+        box[1] >= 0 &&
+        box[3] <= height &&
         taken.every(
           (other) =>
             box[0] >= other[2] || box[2] <= other[0] || box[1] >= other[3] || box[3] <= other[1],
@@ -104,7 +105,8 @@ export function LinkMap({
       >
         <path className="land" d={coast} />
         {links.map((link) => {
-          const [a, b] = [at.get(link.from)!, at.get(link.to)!];
+          const [a, b] = [at.get(link.from), at.get(link.to)];
+          if (!a || !b) return null;
           const bend = Math.hypot(a[0] - b[0], a[1] - b[1]) * 0.28;
           return (
             <path
@@ -119,7 +121,6 @@ export function LinkMap({
         })}
         {/* Lit sources come last, so nothing covers them. */}
         {sources
-          .filter(({ id }) => id !== offMap)
           .toSorted((a, b) => Number(lit.has(a.id)) - Number(lit.has(b.id)))
           .map((source) => {
             const [x, y] = at.get(source.id)!;

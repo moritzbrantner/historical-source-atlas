@@ -3,7 +3,6 @@
   "id": "diary-of-merer",
   "label": "Diary of Merer (Wadi al-Jarf Papyri)",
   "kind": "archive",
-  "cluster": "papyri",
   "startYear": -2600,
   "endYear": -2560,
   "dateLabel": "about 2600-2560 BC, last years of Khufu",
@@ -115,7 +114,6 @@
   "id": "indus-seals",
   "label": "Indus Seals",
   "kind": "collection",
-  "cluster": "scripts",
   "startYear": -2600,
   "endYear": -1900,
   "dateLabel": "About 2600-1900 BC",
@@ -258,7 +256,6 @@
   "id": "phaistos-disc",
   "label": "Phaistos Disc",
   "kind": "artifact",
-  "cluster": "scripts",
   "startYear": -1850,
   "endYear": -1600,
   "dateLabel": "Usually about 1850-1600 BC (uncertain)",
@@ -355,7 +352,6 @@
   "id": "plimpton-322",
   "label": "Plimpton 322",
   "kind": "manuscript",
-  "cluster": "sky",
   "startYear": -1822,
   "endYear": -1762,
   "dateLabel": "c. 1822-1762 BC",
@@ -462,7 +458,6 @@
   "id": "ea-nasir-complaint",
   "label": "Complaint Tablet to Ea-nasir",
   "kind": "inscription",
-  "cluster": "papyri",
   "startYear": -1820,
   "endYear": -1750,
   "dateLabel": "Old Babylonian period, usually given as about 1750 BC",
@@ -554,7 +549,6 @@
   "id": "stele-hammurabi",
   "label": "Stele of Hammurabi",
   "kind": "inscription",
-  "cluster": "kings",
   "startYear": -1792,
   "endYear": -1750,
   "dateLabel": "c. 1755-1750 BC (reign of Hammurabi, 1792-1750 BC, middle chronology)",
@@ -666,7 +660,6 @@
   "id": "rhind-papyrus",
   "label": "Rhind Mathematical Papyrus",
   "kind": "manuscript",
-  "cluster": "sky",
   "startYear": -1560,
   "endYear": -1540,
   "dateLabel": "c. 1550 BC (year 33 of Apophis)",
@@ -775,7 +768,6 @@
   "id": "amarna-letters",
   "label": "Amarna Letters",
   "kind": "archive",
-  "cluster": "kings",
   "startYear": -1360,
   "endYear": -1332,
   "dateLabel": "mid-14th century BC, about 25 years",
@@ -900,7 +892,6 @@
   "id": "treaty-of-kadesh",
   "label": "Egyptian-Hittite Peace Treaty (Treaty of Kadesh)",
   "kind": "inscription",
-  "cluster": "kings",
   "startYear": -1269,
   "endYear": -1213,
   "dateLabel": "13th century BC; the treaty is dated c. 1269 or c. 1259 BC",
@@ -1053,7 +1044,6 @@
   "id": "oracle-bones",
   "label": "Shang Oracle Bones",
   "kind": "collection",
-  "cluster": "sky",
   "startYear": -1254,
   "endYear": -1041,
   "dateLabel": "c. 1254-1041 BC",
@@ -1194,7 +1184,6 @@
   "id": "merneptah-stele",
   "label": "Merneptah Stele (Israel Stele)",
   "kind": "inscription",
-  "cluster": "kings",
   "startYear": -1208,
   "endYear": -1206,
   "dateLabel": "c. 1208 BC (also given as c. 1206 BC)",
@@ -1315,7 +1304,6 @@
   "id": "pylos-linear-b-tablets",
   "label": "Pylos Linear B Tablets",
   "kind": "archive",
-  "cluster": "scripts",
   "startYear": -1200,
   "endYear": -1180,
   "dateLabel": "About 1200-1180 BC (disputed)",
@@ -1445,7 +1433,6 @@
   "id": "tel-dan-stele",
   "label": "Tel Dan Stele",
   "kind": "inscription",
-  "cluster": "kings",
   "startYear": -870,
   "endYear": -750,
   "dateLabel": "9th century BC, probably c. 840-800 BC",
@@ -1574,7 +1561,6 @@
   "id": "mesha-stele",
   "label": "Mesha Stele (Moabite Stone)",
   "kind": "inscription",
-  "cluster": "kings",
   "startYear": -842,
   "endYear": -805,
   "dateLabel": "second half of the 9th century BC",
@@ -1703,7 +1689,6 @@
   "id": "karatepe-bilingual",
   "label": "Karatepe Bilingual (Azatiwada Inscription)",
   "kind": "inscription",
-  "cluster": "scripts",
   "startYear": -800,
   "endYear": -700,
   "dateLabel": "8th century BC (disputed)",
@@ -1842,7 +1827,6 @@
   "id": "venus-tablet-ammisaduqa",
   "label": "Venus Tablet of Ammisaduqa (K.160)",
   "kind": "manuscript",
-  "cluster": "sky",
   "startYear": -700,
   "endYear": -601,
   "dateLabel": "7th century BC copy",
@@ -1947,7 +1931,6 @@
   "id": "gilgamesh-flood-tablet",
   "label": "Flood Tablet (Epic of Gilgamesh, Tablet XI)",
   "kind": "manuscript",
-  "cluster": "kings",
   "startYear": -699,
   "endYear": -600,
   "dateLabel": "7th century BC",
@@ -2053,7 +2036,6 @@
   "id": "sennacherib-prism",
   "label": "Sennacherib Prisms (Taylor, Chicago and Jerusalem)",
   "kind": "inscription",
-  "cluster": "kings",
   "startYear": -691,
   "endYear": -689,
   "dateLabel": "691-689 BC",
@@ -2212,7 +2194,6 @@
   "id": "babylonian-astronomical-diaries",
   "label": "Babylonian Astronomical Diaries",
   "kind": "collection",
-  "cluster": "sky",
   "startYear": -652,
   "endYear": -61,
   "dateLabel": "652-61 BC (dated tablets)",
@@ -2308,7 +2289,6 @@
   "id": "ketef-hinnom-scrolls",
   "label": "Ketef Hinnom silver scrolls",
   "kind": "inscription",
-  "cluster": "scripture",
   "startYear": -650,
   "endYear": -587,
   "dateLabel": "About 600 BC (late 7th to early 6th century BC; later dates proposed)",
@@ -2414,7 +2394,6 @@
   "id": "cyrus-cylinder",
   "label": "Cyrus Cylinder",
   "kind": "inscription",
-  "cluster": "kings",
   "startYear": -539,
   "endYear": -530,
   "dateLabel": "shortly after 539 BC",
@@ -2560,7 +2539,6 @@
   "id": "nabonidus-chronicle",
   "label": "Nabonidus Chronicle",
   "kind": "manuscript",
-  "cluster": "kings",
   "startYear": -539,
   "endYear": -100,
   "dateLabel": "date of the tablet disputed: between the late 6th and the 2nd-1st century BC",
@@ -2669,7 +2647,6 @@
   "id": "behistun-inscription",
   "label": "Behistun Inscription",
   "kind": "inscription",
-  "cluster": "kings",
   "startYear": -521,
   "endYear": -519,
   "dateLabel": "c. 521-519 BC",
@@ -2795,7 +2772,6 @@
   "id": "pyrgi-tablets",
   "label": "Pyrgi Tablets",
   "kind": "inscription",
-  "cluster": "scripts",
   "startYear": -510,
   "endYear": -500,
   "dateLabel": "End of the 6th century BC",
@@ -2900,7 +2876,6 @@
   "id": "elephantine-papyri",
   "label": "Aramaic Papyri of Elephantine",
   "kind": "archive",
-  "cluster": "papyri",
   "startYear": -495,
   "endYear": -399,
   "dateLabel": "495 to about 399 BC (Aramaic documents of the Judaean garrison)",
@@ -3033,7 +3008,6 @@
   "id": "derveni-papyrus",
   "label": "Derveni Papyrus",
   "kind": "manuscript",
-  "cluster": "papyri",
   "startYear": -340,
   "endYear": -320,
   "dateLabel": "about 340-320 BC (the roll)",
@@ -3162,7 +3136,6 @@
   "id": "dead-sea-scrolls",
   "label": "Dead Sea Scrolls (Qumran caves)",
   "kind": "collection",
-  "cluster": "scripture",
   "startYear": -300,
   "endYear": 70,
   "dateLabel": "3rd century BC to 1st century AD",
@@ -3315,7 +3288,6 @@
   "id": "zenon-archive",
   "label": "Zenon Archive",
   "kind": "archive",
-  "cluster": "papyri",
   "startYear": -263,
   "endYear": -229,
   "dateLabel": "263-229 BC",
@@ -3452,7 +3424,6 @@
   "id": "kandahar-bilingual",
   "label": "Kandahar Bilingual Inscription of Ashoka",
   "kind": "inscription",
-  "cluster": "scripts",
   "startYear": -260,
   "endYear": -260,
   "dateLabel": "About 260 BC",
@@ -3556,7 +3527,6 @@
   "id": "ashoka-edicts",
   "label": "Edicts of Ashoka (represented by the Shahbazgarhi rock edicts)",
   "kind": "inscription",
-  "cluster": "routes",
   "startYear": -260,
   "endYear": -232,
   "dateLabel": "About 260-232 BCE",
@@ -3683,7 +3653,6 @@
   "id": "canopus-decree",
   "label": "Canopus Decree (Tanis stela)",
   "kind": "inscription",
-  "cluster": "scripts",
   "startYear": -238,
   "endYear": -238,
   "dateLabel": "7 March 238 BC",
@@ -3792,7 +3761,6 @@
   "id": "antikythera-mechanism",
   "label": "Antikythera Mechanism",
   "kind": "artifact",
-  "cluster": "sky",
   "startYear": -225,
   "endYear": -50,
   "dateLabel": "c. 225-50 BC; eclipse cycle starts in 205 BC",
@@ -3909,7 +3877,6 @@
   "id": "herculaneum-papyri",
   "label": "Herculaneum Papyri",
   "kind": "collection",
-  "cluster": "papyri",
   "startYear": -225,
   "endYear": 79,
   "dateLabel": "late 3rd century BC to AD 79",
@@ -4065,7 +4032,6 @@
   "id": "nash-papyrus",
   "label": "Nash Papyrus",
   "kind": "manuscript",
-  "cluster": "scripture",
   "startYear": -200,
   "endYear": -100,
   "dateLabel": "2nd century BC",
@@ -4157,7 +4123,6 @@
   "id": "oxyrhynchus-papyri",
   "label": "Oxyrhynchus Papyri",
   "kind": "collection",
-  "cluster": "papyri",
   "startYear": -200,
   "endYear": 700,
   "dateLabel": "2nd century BC to 7th century AD",
@@ -4270,7 +4235,6 @@
   "id": "rosetta-stone",
   "label": "Rosetta Stone",
   "kind": "inscription",
-  "cluster": "scripts",
   "startYear": -196,
   "endYear": -196,
   "dateLabel": "27 March 196 BC (decree date)",
@@ -4395,7 +4359,6 @@
   "id": "philae-obelisk",
   "label": "Philae Obelisk (Kingston Lacy)",
   "kind": "inscription",
-  "cluster": "scripts",
   "startYear": -131,
   "endYear": -116,
   "dateLabel": "About 131-116 BC",
@@ -4531,7 +4494,6 @@
   "id": "bloomberg-tablets",
   "label": "Bloomberg Tablets",
   "kind": "collection",
-  "cluster": "papyri",
   "startYear": 43,
   "endYear": 80,
   "dateLabel": "mainly about AD 43-80",
@@ -4642,7 +4604,6 @@
   "id": "vindolanda-tablets",
   "label": "Vindolanda Tablets",
   "kind": "archive",
-  "cluster": "papyri",
   "startYear": 92,
   "endYear": 130,
   "dateLabel": "about AD 92-130",
@@ -4748,7 +4709,6 @@
   "id": "bath-curse-tablets",
   "label": "Bath Curse Tablets",
   "kind": "collection",
-  "cluster": "papyri",
   "startYear": 100,
   "endYear": 400,
   "dateLabel": "2nd to 4th century AD",
@@ -4882,7 +4842,6 @@
   "id": "papyrus-p52",
   "label": "Rylands Papyrus P52 (St John Fragment)",
   "kind": "manuscript",
-  "cluster": "scripture",
   "startYear": 125,
   "endYear": 225,
   "dateLabel": "2nd century AD, possibly early 3rd",
@@ -4980,7 +4939,6 @@
   "id": "muziris-papyrus",
   "label": "Muziris Papyrus (P. Vindob. G 40822)",
   "kind": "manuscript",
-  "cluster": "routes",
   "startYear": 130,
   "endYear": 170,
   "dateLabel": "Mid-2nd century CE",
@@ -5089,7 +5047,6 @@
   "id": "codex-vaticanus",
   "label": "Codex Vaticanus (Vat. gr. 1209)",
   "kind": "manuscript",
-  "cluster": "scripture",
   "startYear": 300,
   "endYear": 399,
   "dateLabel": "4th century AD",
@@ -5202,7 +5159,6 @@
   "id": "nag-hammadi-codices",
   "label": "Nag Hammadi Codices",
   "kind": "collection",
-  "cluster": "scripture",
   "startYear": 300,
   "endYear": 400,
   "dateLabel": "4th century AD",
@@ -5338,7 +5294,6 @@
   "id": "codex-sinaiticus",
   "label": "Codex Sinaiticus",
   "kind": "manuscript",
-  "cluster": "scripture",
   "startYear": 300,
   "endYear": 425,
   "dateLabel": "4th century AD, possibly early 5th",
@@ -5500,7 +5455,6 @@
   "id": "sogdian-ancient-letters",
   "label": "Sogdian Ancient Letters",
   "kind": "archive",
-  "cluster": "routes",
   "startYear": 312,
   "endYear": 314,
   "dateLabel": "About 312-314 CE",
@@ -5618,7 +5572,6 @@
   "id": "ezana-stone",
   "label": "Ezana Stone (Aksum trilingual inscription, RIE 185 and 270, with second copy RIE 185 bis and 270 bis)",
   "kind": "inscription",
-  "cluster": "routes",
   "startYear": 330,
   "endYear": 360,
   "dateLabel": "Mid-4th century CE",
@@ -5734,7 +5687,6 @@
   "id": "cairo-geniza",
   "label": "Cairo Geniza",
   "kind": "archive",
-  "cluster": "scripture",
   "startYear": 500,
   "endYear": 1897,
   "dateLabel": "6th to 19th century, mostly from the 11th century on",
@@ -5875,7 +5827,6 @@
   "id": "birmingham-quran",
   "label": "Birmingham Qur'an manuscript",
   "kind": "manuscript",
-  "cluster": "scripture",
   "startYear": 568,
   "endYear": 645,
   "dateLabel": "Parchment AD 568-645; the writing may be later",
@@ -5995,7 +5946,6 @@
   "id": "dunhuang-star-chart",
   "label": "Dunhuang Star Chart",
   "kind": "manuscript",
-  "cluster": "sky",
   "startYear": 649,
   "endYear": 940,
   "dateLabel": "Probably 649-684; later dates also proposed",
@@ -6105,7 +6055,6 @@
   "id": "xian-stele",
   "label": "Xi'an Stele (Jingjiao Stele, 'Nestorian Monument')",
   "kind": "inscription",
-  "cluster": "routes",
   "startYear": 781,
   "endYear": 781,
   "dateLabel": "781 CE",
@@ -6234,7 +6183,6 @@
   "id": "almagest",
   "label": "Ptolemy's Almagest (Vatican manuscript gr. 1594)",
   "kind": "manuscript",
-  "cluster": "sky",
   "startYear": 801,
   "endYear": 900,
   "dateLabel": "9th century AD, probably about 850",
@@ -6344,7 +6292,6 @@
   "id": "belitung-wreck",
   "label": "Belitung shipwreck (Tang Shipwreck)",
   "kind": "artifact",
-  "cluster": "routes",
   "startYear": 826,
   "endYear": 840,
   "dateLabel": "Shortly after 826 CE",
@@ -6503,7 +6450,6 @@
   "id": "diamond-sutra",
   "label": "Diamond Sutra of 868 (Or.8210/P.2)",
   "kind": "manuscript",
-  "cluster": "routes",
   "startYear": 868,
   "endYear": 868,
   "dateLabel": "868 CE (conventionally 11 May)",
@@ -6629,7 +6575,6 @@
   "id": "anglo-saxon-chronicle",
   "label": "Anglo-Saxon Chronicle (Parker Chronicle, MS A)",
   "kind": "manuscript",
-  "cluster": "sky",
   "startYear": 890,
   "endYear": 1100,
   "dateLabel": "Begun c. 890-900, continued to the late 11th century or later",
@@ -6740,7 +6685,6 @@
   "id": "periplus-erythraean-sea",
   "label": "Periplus of the Erythraean Sea (Heidelberg codex)",
   "kind": "manuscript",
-  "cluster": "routes",
   "startYear": 901,
   "endYear": 1000,
   "dateLabel": "10th-century copy of a 1st-century CE text",
@@ -6867,7 +6811,6 @@
   "id": "aleppo-codex",
   "label": "Aleppo Codex",
   "kind": "manuscript",
-  "cluster": "scripture",
   "startYear": 920,
   "endYear": 930,
   "dateLabel": "About AD 920-930",
@@ -7011,7 +6954,6 @@
   "id": "archimedes-palimpsest",
   "label": "Archimedes Palimpsest",
   "kind": "manuscript",
-  "cluster": "sky",
   "startYear": 950,
   "endYear": 1229,
   "dateLabel": "Archimedes text c. 950-1000; prayer book 1229",
@@ -7133,7 +7075,6 @@
   "id": "novgorod-birch-bark",
   "label": "Novgorod Birch Bark Letters",
   "kind": "collection",
-  "cluster": "papyri",
   "startYear": 1000,
   "endYear": 1500,
   "dateLabel": "11th to 15th century AD, one find perhaps early 16th century",
@@ -7251,7 +7192,6 @@
   "id": "dresden-codex",
   "label": "Dresden Codex",
   "kind": "manuscript",
-  "cluster": "scripts",
   "startYear": 1001,
   "endYear": 1500,
   "dateLabel": "Disputed: 11th-12th century is often given, 13th century or 14th-15th century by others",
@@ -7376,7 +7316,6 @@
   "id": "leningrad-codex",
   "label": "Leningrad Codex",
   "kind": "manuscript",
-  "cluster": "scripture",
   "startYear": 1008,
   "endYear": 1010,
   "dateLabel": "AD 1008-1010",
@@ -7496,7 +7435,6 @@
   "id": "bayeux-tapestry",
   "label": "Bayeux Tapestry",
   "kind": "artifact",
-  "cluster": "sky",
   "startYear": 1067,
   "endYear": 1077,
   "dateLabel": "c. 1067-1077",
@@ -7623,7 +7561,6 @@
   "id": "geniza-india-book",
   "label": "The 'India Book': India trade letters from the Cairo Geniza",
   "kind": "archive",
-  "cluster": "routes",
   "startYear": 1130,
   "endYear": 1170,
   "dateLabel": "12th century CE (documents checked: 1132 to about 1170)",
@@ -7765,7 +7702,6 @@
   "id": "timbuktu-manuscripts",
   "label": "Timbuktu manuscripts",
   "kind": "collection",
-  "cluster": "routes",
   "startYear": 1200,
   "endYear": 1950,
   "dateLabel": "13th to 20th century CE as reported; most dates are uncertain",
@@ -7902,7 +7838,6 @@
   "id": "catalan-atlas",
   "label": "Catalan Atlas (BnF, Espagnol 30)",
   "kind": "manuscript",
-  "cluster": "routes",
   "startYear": 1375,
   "endYear": 1381,
   "dateLabel": "1375 by convention; perhaps late 1370s or about 1380",
@@ -8027,7 +7962,6 @@
   "id": "landa-relacion",
   "label": "Landa's Relación de las cosas de Yucatán",
   "kind": "manuscript",
-  "cluster": "scripts",
   "startYear": 1570,
   "endYear": 1720,
   "dateLabel": "Late 16th to early 18th century copy (disputed)",
@@ -8155,5 +8089,3579 @@
     "supports": "Quote; 'Ma in kati' example"
    }
   ]
+ },
+ {
+  "id": "narmer-palette",
+  "label": "Narmer Palette",
+  "kind": "artifact",
+  "startYear": -3200,
+  "endYear": -3000,
+  "dateLabel": "c. 3200-3000 BC",
+  "dateBasis": "Name of King Narmer and the style of the carving.",
+  "textDateNote": "",
+  "found": {
+   "label": "Temple of Horus, Nekhen (Hierakonpolis), Egypt",
+   "lat": 25.0972,
+   "lon": 32.7794,
+   "certainty": "certain",
+   "note": "The excavators did not record the exact layer clearly; their reports differ by a metre or two."
+  },
+  "foundYear": 1898,
+  "foundHow": "Excavated by James Quibell and Frederick Green in the season of 1897 to 1898, in or near a pit of old temple gifts they called the Main Deposit.",
+  "held": [
+   {
+    "label": "Egyptian Museum, Cairo",
+    "lat": 30.0478,
+    "lon": 31.2336,
+    "shelfmark": "JE 32169 (formerly CG 14716)"
+   }
+  ],
+  "languages": [
+   "Egyptian"
+  ],
+  "scripts": [
+   "Early Egyptian hieroglyphs"
+  ],
+  "material": "Dark grey-green greywacke (siltstone), one flat piece, 63 by 42 cm",
+  "survivedBy": "Buried in a temple with other discarded sacred gifts.",
+  "summary": "Large ceremonial palette with some of the oldest hieroglyphs known. One side shows King Narmer in the crown of Upper Egypt with a mace raised over a captive; the other shows him in the crown of Lower Egypt. Many read it as a record of the union of the two lands.",
+  "surprise": "Two men hold ropes tied to beasts with snake-like necks, and the necks curl round the hollow for grinding eye paint.",
+  "journey": [
+   {
+    "year": -3100,
+    "place": "Hierakonpolis",
+    "lat": 25.0972,
+    "lon": 32.7794,
+    "what": "Given to the temple, probably for use in its rituals rather than by a person.",
+    "url": "https://en.wikipedia.org/wiki/Narmer_Palette"
+   },
+   {
+    "year": 1898,
+    "place": "Hierakonpolis",
+    "lat": 25.0972,
+    "lon": 32.7794,
+    "what": "Found by Quibell and Green during the season of 1897 to 1898.",
+    "url": "https://en.wikipedia.org/wiki/Narmer_Palette"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "What does the palette show?",
+   "positions": [
+    {
+     "claim": "The conquest of Lower Egypt and the union of the two lands under Narmer.",
+     "heldBy": "Günter Dreyer, Toby Wilkinson and others, supported by a year label of Narmer from Abydos",
+     "url": "https://en.wikipedia.org/wiki/Narmer"
+    },
+    {
+     "claim": "Not a conquest, but the events of the year in which the palette was given to the temple.",
+     "heldBy": "Nicholas Millet, as reported",
+     "url": "https://en.wikipedia.org/wiki/Narmer_Palette"
+    },
+    {
+     "claim": "An object meant to establish the idea of united rule, not to report an event.",
+     "heldBy": "Other scholars, as reported",
+     "url": "https://en.wikipedia.org/wiki/Narmer_Palette"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Narmer Palette",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Narmer_Palette",
+    "supports": "Find, measurements, material, scenes"
+   },
+   {
+    "title": "Narmer",
+    "publisher": "UCL, Digital Egypt",
+    "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/narmer.html",
+    "supports": "Findspot and attestations of the king"
+   },
+   {
+    "title": "Narmer",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Narmer",
+    "supports": "Debate about the union of Egypt"
+   }
+  ]
+ },
+ {
+  "id": "palermo-stone",
+  "label": "Palermo Stone (Royal Annals)",
+  "kind": "inscription",
+  "startYear": -2500,
+  "endYear": -2400,
+  "dateLabel": "text composed c. 25th century BC; date of the carving disputed",
+  "dateBasis": "The last king named belongs to the middle of the Fifth Dynasty.",
+  "textDateNote": "The stone may be a much later copy of an Old Kingdom text.",
+  "found": {
+   "label": "Unknown; one related fragment is said to come from Memphis",
+   "lat": 29.8494,
+   "lon": 31.255,
+   "certainty": "uncertain",
+   "note": "The marker shows Memphis only because of that related fragment."
+  },
+  "foundYear": null,
+  "foundHow": "Bought by the Sicilian lawyer Ferdinand Guidano in 1859; how it left Egypt is not recorded.",
+  "held": [
+   {
+    "label": "Salinas Regional Archaeological Museum, Palermo",
+    "lat": 38.1157,
+    "lon": 13.3615
+   },
+   {
+    "label": "Egyptian Museum, Cairo (five related fragments)",
+    "lat": 30.0478,
+    "lon": 31.2336
+   },
+   {
+    "label": "Petrie Museum, University College London (one related fragment)",
+    "lat": 51.5246,
+    "lon": -0.134
+   }
+  ],
+  "languages": [
+   "Egyptian"
+  ],
+  "scripts": [
+   "Egyptian hieroglyphs"
+  ],
+  "material": "Hard black stone, probably a form of basalt; 43.5 by 25 by 6.5 cm",
+  "survivedBy": "Broken fragments of a stone slab reached the art market in the 19th century.",
+  "summary": "Main piece of a slab that listed the kings of Egypt year by year from before the First to the Fifth Dynasty. Each box holds one year with its festivals, buildings, taxes or wars and the height of the Nile flood. It is probably the oldest surviving historical text from Egypt.",
+  "surprise": "The flood heights in its boxes are measurements some 4,500 years old, taken down year after year.",
+  "journey": [
+   {
+    "year": 1859,
+    "place": "Sicily",
+    "lat": 38.1157,
+    "lon": 13.3615,
+    "what": "Bought by Ferdinand Guidano.",
+    "url": "https://en.wikipedia.org/wiki/Palermo_Stone"
+   },
+   {
+    "year": 1877,
+    "place": "Palermo",
+    "lat": 38.1157,
+    "lon": 13.3615,
+    "what": "Given to the archaeological museum by his family. Heinrich Schäfer published the first full translation in 1902.",
+    "url": "https://en.wikipedia.org/wiki/Palermo_Stone"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "When was the slab carved?",
+   "positions": [
+    {
+     "claim": "In the Fifth Dynasty, soon after the last events it lists.",
+     "heldBy": "One view, as reported",
+     "url": "https://en.wikipedia.org/wiki/Palermo_Stone"
+    },
+    {
+     "claim": "Much later, perhaps in the Twenty-fifth Dynasty, as a copy of an Old Kingdom text.",
+     "heldBy": "Another view, as reported",
+     "url": "https://en.wikipedia.org/wiki/Palermo_Stone"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Palermo Stone",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Palermo_Stone",
+    "supports": "Contents, fragments, purchase, dating problems"
+   },
+   {
+    "title": "Khufu",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Khufu",
+    "supports": "Entries on the related Cairo fragment about Khufu"
+   }
+  ]
+ },
+ {
+  "id": "turin-king-list",
+  "label": "Turin King List (Royal Canon)",
+  "kind": "manuscript",
+  "startYear": -1279,
+  "endYear": -1200,
+  "dateLabel": "13th century BC, reign of Ramesses II or a little later",
+  "dateBasis": "The other side is a tax register from the reign of Ramesses II; the list was written after it.",
+  "textDateNote": "",
+  "found": {
+   "label": "Thebes, perhaps Deir el-Medina, Egypt",
+   "lat": 25.7283,
+   "lon": 32.6014,
+   "certainty": "possible",
+   "note": "Bought on the market in Thebes; the museum gives the origin with a question mark."
+  },
+  "foundYear": 1818,
+  "foundHow": "Bought at Thebes by the consul Bernardino Drovetti in about 1818 to 1820.",
+  "held": [
+   {
+    "label": "Museo Egizio, Turin",
+    "lat": 45.068,
+    "lon": 7.684,
+    "shelfmark": "Cat. 1874"
+   }
+  ],
+  "languages": [
+   "Egyptian"
+  ],
+  "scripts": [
+   "Hieratic"
+  ],
+  "material": "Papyrus, broken into about 300 fragments",
+  "survivedBy": "Written on the back of a used tax roll and buried in the dry ground at Thebes.",
+  "summary": "List of the rulers of Egypt from the gods down to about 1550 BC, with the length of each reign in years, months and sometimes days. It names even the foreign Hyksos kings whom other lists leave out. For many rulers it is the main or only evidence of how long they reigned.",
+  "surprise": "It was written on recycled paper: the front is an old tax register.",
+  "journey": [
+   {
+    "year": 1820,
+    "place": "Livorno",
+    "lat": 43.5485,
+    "lon": 10.3106,
+    "what": "Shipped to Italy with the collection of Drovetti.",
+    "url": "https://en.wikipedia.org/wiki/Turin_King_List"
+   },
+   {
+    "year": 1824,
+    "place": "Turin",
+    "lat": 45.068,
+    "lon": 7.684,
+    "what": "Reached the museum in pieces; Champollion sorted the fragments and identified 47 of about 300.",
+    "url": "https://collezionepapiri.museoegizio.it/en-GB/section/Papyrus-Collection/History-and-content/History-and-content/"
+   },
+   {
+    "year": 1826,
+    "place": "Turin",
+    "lat": 45.068,
+    "lon": 7.684,
+    "what": "Gustav Seyffarth put the fragments in order by following the fibres of the papyrus.",
+    "url": "https://en.wikipedia.org/wiki/Turin_King_List"
+   },
+   {
+    "year": 1930,
+    "place": "Turin",
+    "lat": 45.068,
+    "lon": 7.684,
+    "what": "Hugo Ibscher and Erminia Caudana cleaned and repositioned the fragments.",
+    "url": "https://collezionepapiri.museoegizio.it/en-GB/section/Papyrus-Collection/History-and-content/History-and-content/"
+   },
+   {
+    "year": 2022,
+    "place": "Turin",
+    "lat": 45.068,
+    "lon": 7.684,
+    "what": "Myriam Krutzsch restored it completely, following a new reconstruction by Kim Ryholt.",
+    "url": "https://collezionepapiri.museoegizio.it/en-GB/section/Papyrus-Collection/History-and-content/History-and-content/"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "When did the papyrus fall to pieces?",
+   "positions": [
+    {
+     "claim": "On the way to Turin, through careless transport.",
+     "heldBy": "Gaston Maspero and older accounts, as reported",
+     "url": "https://en.wikipedia.org/wiki/Turin_King_List"
+    },
+    {
+     "claim": "It was probably already a heap of fragments when it was bought.",
+     "heldBy": "Museo Egizio, Turin",
+     "url": "https://collezionepapiri.museoegizio.it/en-GB/section/Papyrus-Collection/History-and-content/History-and-content/"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Papyrus Cat. 1874, Turin King List",
+    "publisher": "Museo Egizio, Turin",
+    "url": "https://collezionepapiri.museoegizio.it/en-GB/document/97/",
+    "supports": "Text, tax register on the front, origin, acquisition"
+   },
+   {
+    "title": "The papyrus collection: history and content",
+    "publisher": "Museo Egizio, Turin",
+    "url": "https://collezionepapiri.museoegizio.it/en-GB/section/Papyrus-Collection/History-and-content/History-and-content/",
+    "supports": "History of research and restoration"
+   },
+   {
+    "title": "Turin King List",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Turin_King_List",
+    "supports": "Kings listed and lengths of reign"
+   }
+  ]
+ },
+ {
+  "id": "ebers-papyrus",
+  "label": "Ebers Papyrus",
+  "kind": "manuscript",
+  "startYear": -1550,
+  "endYear": -1500,
+  "dateLabel": "c. 1550 BC",
+  "dateBasis": "A calendar on the back is dated to the reign of Amenhotep I.",
+  "textDateNote": "Much of the text was copied from older books.",
+  "found": {
+   "label": "Said to be the Assasif cemetery, Thebes, Egypt",
+   "lat": 25.7206,
+   "lon": 32.6103,
+   "certainty": "possible",
+   "note": "Reported as found between the legs of a mummy; no excavation record exists."
+  },
+  "foundYear": 1862,
+  "foundHow": "In the hands of the dealer Edwin Smith at Luxor by 1862; bought by Georg Ebers about ten years later.",
+  "held": [
+   {
+    "label": "Leipzig University Library",
+    "lat": 51.3326,
+    "lon": 12.3683
+   }
+  ],
+  "languages": [
+   "Egyptian"
+  ],
+  "scripts": [
+   "Hieratic"
+  ],
+  "material": "Papyrus roll of about 20 metres, 110 pages",
+  "survivedBy": "Said to have been buried with a mummy in a dry Theban tomb.",
+  "summary": "Longest and best preserved medical book from ancient Egypt, with more than 800 recipes and spells. A chapter on the heart describes vessels that run from it to every part of the body. The calendar on its back is a key piece of evidence for dating the New Kingdom.",
+  "surprise": "To drive mice from the grain store it advises spreading gazelle dung and mouse urine around a fire.",
+  "journey": [
+   {
+    "year": 1862,
+    "place": "Luxor",
+    "lat": 25.7206,
+    "lon": 32.6103,
+    "what": "In the possession of Edwin Smith.",
+    "url": "https://en.wikipedia.org/wiki/Ebers_Papyrus"
+   },
+   {
+    "year": 1872,
+    "place": "Luxor",
+    "lat": 25.7206,
+    "lon": 32.6103,
+    "what": "Bought by Georg Ebers; the year is also given as winter 1873 to 1874.",
+    "url": "https://en.wikipedia.org/wiki/Ebers_Papyrus"
+   },
+   {
+    "year": 1875,
+    "place": "Leipzig",
+    "lat": 51.3326,
+    "lon": 12.3683,
+    "what": "Ebers published a facsimile.",
+    "url": "https://en.wikipedia.org/wiki/Ebers_Papyrus"
+   }
+  ],
+  "quote": null,
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Ebers Papyrus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ebers_Papyrus",
+    "supports": "Contents, calendar, purchase, publication"
+   },
+   {
+    "title": "Edwin Smith Papyrus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Edwin_Smith_Papyrus",
+    "supports": "The other medical roll owned by the same dealer"
+   }
+  ]
+ },
+ {
+  "id": "edwin-smith-papyrus",
+  "label": "Edwin Smith Papyrus",
+  "kind": "manuscript",
+  "startYear": -1700,
+  "endYear": -1550,
+  "dateLabel": "copied c. 1600 BC (also given as c. 1700 BC)",
+  "dateBasis": "Handwriting; the old-fashioned grammar points to an older original.",
+  "textDateNote": "The text probably goes back to the Old Kingdom.",
+  "found": {
+   "label": "Bought at Luxor; probably from Thebes, Egypt",
+   "lat": 25.7206,
+   "lon": 32.6103,
+   "certainty": "probable",
+   "note": "No find spot was recorded."
+  },
+  "foundYear": 1862,
+  "foundHow": "Bought by the American dealer Edwin Smith at Luxor in 1862 from Mustafa Agha.",
+  "held": [
+   {
+    "label": "New York Academy of Medicine Library, New York",
+    "lat": 40.7919,
+    "lon": -73.9529
+   },
+   {
+    "label": "Brooklyn Museum, New York (1938 to 1948)",
+    "lat": 40.6712,
+    "lon": -73.9636
+   }
+  ],
+  "languages": [
+   "Egyptian"
+  ],
+  "scripts": [
+   "Hieratic"
+  ],
+  "material": "Papyrus roll, 4.68 metres long, black and red ink",
+  "survivedBy": "Kept dry in the ground at Thebes, then by a dealer until his death.",
+  "summary": "Handbook on wounds with 48 cases in order from the head downwards. Each gives the examination, the diagnosis, the chance of recovery and the treatment, almost without magic. It contains the oldest known word for the brain.",
+  "surprise": "For each injury the doctor must say one of three things: I will treat it, I will fight with it, or it cannot be treated.",
+  "journey": [
+   {
+    "year": 1862,
+    "place": "Luxor",
+    "lat": 25.7206,
+    "lon": 32.6103,
+    "what": "Bought by Edwin Smith.",
+    "url": "https://en.wikipedia.org/wiki/Edwin_Smith_Papyrus"
+   },
+   {
+    "year": 1930,
+    "place": "Chicago",
+    "lat": 41.7897,
+    "lon": -87.5975,
+    "what": "James Henry Breasted published the first translation.",
+    "url": "https://en.wikipedia.org/wiki/Edwin_Smith_Papyrus"
+   },
+   {
+    "year": 1938,
+    "place": "Brooklyn",
+    "lat": 40.6712,
+    "lon": -73.9636,
+    "what": "Kept at the Brooklyn Museum for ten years.",
+    "url": "https://en.wikipedia.org/wiki/Edwin_Smith_Papyrus"
+   },
+   {
+    "year": 1948,
+    "place": "New York",
+    "lat": 40.7919,
+    "lon": -73.9529,
+    "what": "Given to the New York Academy of Medicine.",
+    "url": "https://en.wikipedia.org/wiki/Edwin_Smith_Papyrus"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "Who wrote the original?",
+   "positions": [
+    {
+     "claim": "Possibly Imhotep, physician and architect of the Old Kingdom; offered as pure conjecture.",
+     "heldBy": "James Henry Breasted, as reported",
+     "url": "https://en.wikipedia.org/wiki/Edwin_Smith_Papyrus"
+    },
+    {
+     "claim": "An unknown author; the text breaks off without a name.",
+     "heldBy": "Common view, as reported",
+     "url": "https://en.wikipedia.org/wiki/Edwin_Smith_Papyrus"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "The Edwin Smith Surgical Papyrus",
+    "publisher": "Neuroscience for Kids, University of Washington",
+    "url": "https://faculty.washington.edu/chudler/papy.html",
+    "supports": "Cases, word for the brain, date"
+   },
+   {
+    "title": "Edwin Smith Papyrus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Edwin_Smith_Papyrus",
+    "supports": "Description, purchase, later owners"
+   }
+  ]
+ },
+ {
+  "id": "papyrus-of-ani",
+  "label": "Papyrus of Ani (Book of the Dead)",
+  "kind": "manuscript",
+  "startYear": -1275,
+  "endYear": -1225,
+  "dateLabel": "c. 1250 BC",
+  "dateBasis": "Style of the Nineteenth Dynasty.",
+  "textDateNote": "The spells are much older than this copy.",
+  "found": {
+   "label": "Tomb of Ani, Thebes, Egypt",
+   "lat": 25.7206,
+   "lon": 32.6103,
+   "certainty": "probable",
+   "note": "The tomb was opened by dealers; its exact place was not recorded."
+  },
+  "foundYear": 1888,
+  "foundHow": "Taken from the tomb by local dealers and bought by E. A. Wallis Budge for the British Museum.",
+  "held": [
+   {
+    "label": "British Museum, London",
+    "lat": 51.5194,
+    "lon": -0.127,
+    "shelfmark": "EA 10470"
+   }
+  ],
+  "languages": [
+   "Egyptian"
+  ],
+  "scripts": [
+   "Cursive hieroglyphs"
+  ],
+  "material": "Papyrus with coloured pictures, once a roll of about 24 metres",
+  "survivedBy": "Placed in a dry tomb as a guide for the dead man.",
+  "summary": "Book of the Dead made for the scribe Ani of Thebes: spells and pictures to help him through the next world. It includes the weighing of his heart. It is often called the finest copy that survives.",
+  "surprise": "When the police sealed the house where it lay, helpers fed the guards a meal and dug a tunnel through the wall to get it out.",
+  "journey": [
+   {
+    "year": 1888,
+    "place": "Thebes",
+    "lat": 25.7206,
+    "lon": 32.6103,
+    "what": "Bought by Budge and smuggled out of Egypt in tin boxes.",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_of_Ani"
+   },
+   {
+    "year": 1888,
+    "place": "London",
+    "lat": 51.5194,
+    "lon": -0.127,
+    "what": "Entered the British Museum.",
+    "url": "https://artsandculture.google.com/asset/papyrus-from-the-book-of-the-dead-of-ani/FQHmq_Q18F0OrA?hl=en"
+   }
+  ],
+  "quote": null,
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Papyrus from the Book of the Dead of Ani",
+    "publisher": "British Museum, via Google Arts & Culture",
+    "url": "https://artsandculture.google.com/asset/papyrus-from-the-book-of-the-dead-of-ani/FQHmq_Q18F0OrA?hl=en",
+    "supports": "Chapter 17, Ani and his wife Tutu, findspot, donor"
+   },
+   {
+    "title": "Papyrus of Ani",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Papyrus_of_Ani",
+    "supports": "Discovery, removal, size"
+   }
+  ]
+ },
+ {
+  "id": "strike-papyrus",
+  "label": "Turin Strike Papyrus",
+  "kind": "manuscript",
+  "startYear": -1158,
+  "endYear": -1150,
+  "dateLabel": "c. 1157 BC, year 29 of Ramesses III",
+  "dateBasis": "Dates written in the text.",
+  "textDateNote": "",
+  "found": {
+   "label": "Deir el-Medina, Thebes, Egypt",
+   "lat": 25.7283,
+   "lon": 32.6014,
+   "certainty": "probable",
+   "note": "Bought by a collector; the museum gives the place with a question mark."
+  },
+  "foundYear": null,
+  "foundHow": "Came to Turin with the collection of Bernardino Drovetti, bought in the early 19th century.",
+  "held": [
+   {
+    "label": "Museo Egizio, Turin",
+    "lat": 45.068,
+    "lon": 7.684,
+    "shelfmark": "Cat. 1880"
+   }
+  ],
+  "languages": [
+   "Egyptian"
+  ],
+  "scripts": [
+   "Hieratic"
+  ],
+  "material": "Papyrus",
+  "survivedBy": "Kept in or near the village of the tomb builders in dry desert ground.",
+  "summary": "Report by the scribe Amunnakht on the first strike known in history. The builders of the royal tombs had not received their grain and sat down behind the temples of dead kings until officials paid them. They asked for their words to be taken to the king himself.",
+  "surprise": "Hunger was not their only complaint: they also said they were not used to going without ointment, fish and greens.",
+  "journey": [
+   {
+    "year": -1157,
+    "place": "Deir el-Medina",
+    "lat": 25.7283,
+    "lon": 32.6014,
+    "what": "Amunnakht noted the strikes as they happened.",
+    "url": "https://collezionepapiri.museoegizio.it/en-GB/section/Papyrus-Collection/History-and-content/Highlights-Turin-Strike-Papyrus/"
+   },
+   {
+    "year": 1824,
+    "place": "Turin",
+    "lat": 45.068,
+    "lon": 7.684,
+    "what": "In the new Egyptian museum with the Drovetti collection.",
+    "url": "https://collezionepapiri.museoegizio.it/en-GB/document/131/"
+   }
+  ],
+  "quote": {
+   "text": "Year 29, second month of the Inundation, day 10. Today the work team passed the control post shouting “we are hungry!”",
+   "locator": "Opening of the report",
+   "translator": "Museo Egizio, Turin",
+   "url": "https://collezionepapiri.museoegizio.it/en-GB/section/Papyrus-Collection/History-and-content/Highlights-Turin-Strike-Papyrus/"
+  },
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Highlights: the Turin Strike Papyrus",
+    "publisher": "Museo Egizio, Turin",
+    "url": "https://collezionepapiri.museoegizio.it/en-GB/section/Papyrus-Collection/History-and-content/Highlights-Turin-Strike-Papyrus/",
+    "supports": "Contents, author, translation"
+   },
+   {
+    "title": "Papyrus Cat. 1880, Turin Strike Papyrus",
+    "publisher": "Museo Egizio, Turin",
+    "url": "https://collezionepapiri.museoegizio.it/en-GB/document/131/",
+    "supports": "Catalogue record"
+   },
+   {
+    "title": "Deir el-Medina strikes",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deir_el-Medina_strikes",
+    "supports": "Course of the strikes"
+   }
+  ]
+ },
+ {
+  "id": "victory-stele-of-piye",
+  "label": "Victory Stele of Piye",
+  "kind": "inscription",
+  "startYear": -728,
+  "endYear": -716,
+  "dateLabel": "c. 725 BC, year 21 of Piye",
+  "dateBasis": "Year date at the top of the text; the reign is placed in the later 8th century BC.",
+  "textDateNote": "",
+  "found": {
+   "label": "Temple of Amun, Jebel Barkal (Napata), Sudan",
+   "lat": 18.5367,
+   "lon": 31.8283,
+   "certainty": "certain",
+   "note": ""
+  },
+  "foundYear": 1862,
+  "foundHow": "Found in the ruins of the temple of Amun at Jebel Barkal in 1862.",
+  "held": [
+   {
+    "label": "Egyptian Museum, Cairo",
+    "lat": 30.0478,
+    "lon": 31.2336,
+    "shelfmark": "JE 48862"
+   }
+  ],
+  "languages": [
+   "Egyptian"
+  ],
+  "scripts": [
+   "Egyptian hieroglyphs"
+  ],
+  "material": "Granite slab, carved on front, back and sides",
+  "survivedBy": "Stood in a desert temple that fell into ruin and was not built over.",
+  "summary": "King Piye of Kush tells how he sailed down the Nile, besieged Hermopolis, stormed Memphis and received the oath of his rival Tefnakht of Sais. It is the main source for the Kushite conquest of Egypt. It presents him as a pious king acting for the god Amun.",
+  "surprise": "Of the rulers who came to submit at the end, only Namlot was let into the palace. The others were kept out as uncircumcised and eaters of fish.",
+  "journey": [
+   {
+    "year": -725,
+    "place": "Napata",
+    "lat": 18.5367,
+    "lon": 31.8283,
+    "what": "Set up in the temple of Amun after the campaign.",
+    "url": "http://www.attalus.org/egypt/piye.html"
+   },
+   {
+    "year": 1862,
+    "place": "Jebel Barkal",
+    "lat": 18.5367,
+    "lon": 31.8283,
+    "what": "Found in the temple ruins.",
+    "url": "https://en.wikipedia.org/wiki/Victory_Stele_of_Piye"
+   },
+   {
+    "year": 1872,
+    "place": "Cairo",
+    "lat": 30.0478,
+    "lon": 31.2336,
+    "what": "Published by Auguste Mariette.",
+    "url": "https://en.wikipedia.org/wiki/Victory_Stele_of_Piye"
+   }
+  ],
+  "quote": {
+   "text": "how much more painful it is in my heart that my horses have been starved than any other crime that you have committed at your discretion",
+   "locator": "Lines 65 to 66, to King Namlot of Hermopolis",
+   "translator": "Robert K. Ritner",
+   "url": "http://www.attalus.org/egypt/piye.html"
+  },
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Victory Stele of Piye, translated by R. K. Ritner",
+    "publisher": "Attalus",
+    "url": "http://www.attalus.org/egypt/piye.html",
+    "supports": "Full English translation"
+   },
+   {
+    "title": "Victory Stele of Piye",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Victory_Stele_of_Piye",
+    "supports": "Find, material, museum number, publication"
+   },
+   {
+    "title": "Gebel Barkal and the Sites of the Napatan Region",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1073/",
+    "supports": "Site of Napata"
+   }
+  ]
+ },
+ {
+  "id": "medinet-habu-inscriptions",
+  "label": "Medinet Habu Inscriptions of Ramesses III",
+  "kind": "inscription",
+  "startYear": -1182,
+  "endYear": -1155,
+  "dateLabel": "c. 1182-1155 BC, texts of years 5, 8, 11 and 12 of Ramesses III",
+  "dateBasis": "Regnal years in the texts.",
+  "textDateNote": "",
+  "found": {
+   "label": "Mortuary temple of Ramesses III, Medinet Habu, Thebes, Egypt",
+   "lat": 25.7197,
+   "lon": 32.6008,
+   "certainty": "certain",
+   "note": "The texts are still on the walls."
+  },
+  "foundYear": null,
+  "foundHow": "Never lost; described by Vivant Denon in 1799 to 1801 and copied by Champollion in 1829.",
+  "held": [
+   {
+    "label": "In place at Medinet Habu, Luxor",
+    "lat": 25.7197,
+    "lon": 32.6008
+   }
+  ],
+  "languages": [
+   "Egyptian"
+  ],
+  "scripts": [
+   "Egyptian hieroglyphs"
+  ],
+  "material": "Sandstone temple walls with carved and once painted texts and reliefs",
+  "survivedBy": "Carved on the walls of a stone temple that stayed standing while a Coptic town filled its grounds.",
+  "summary": "Long war texts and pictures in which Ramesses III claims victory over Libyans and over a league of peoples from the sea. They are the chief source for the Sea Peoples. The pictures show ships locked together and families travelling in ox carts.",
+  "surprise": "The text says no land could stand before the attackers and then describes how Egypt did.",
+  "journey": [
+   {
+    "year": -1178,
+    "place": "Medinet Habu",
+    "lat": 25.7197,
+    "lon": 32.6008,
+    "what": "Text of year 8 carved in the first court.",
+    "url": "https://en.wikipedia.org/wiki/Medinet_Habu"
+   },
+   {
+    "year": 1829,
+    "place": "Medinet Habu",
+    "lat": 25.7197,
+    "lon": 32.6008,
+    "what": "Champollion worked here for more than two weeks.",
+    "url": "https://en.wikipedia.org/wiki/Medinet_Habu"
+   },
+   {
+    "year": 1924,
+    "place": "Medinet Habu",
+    "lat": 25.7197,
+    "lon": 32.6008,
+    "what": "The University of Chicago began to record every wall; the work still goes on.",
+    "url": "https://en.wikipedia.org/wiki/Medinet_Habu"
+   }
+  ],
+  "quote": {
+   "text": "Their confederation was the Peleset, Theker, Shekelesh, Denye(n), and Weshesh, lands united.",
+   "locator": "Year 8 inscription",
+   "translator": "William F. Edgerton and John A. Wilson",
+   "url": "https://en.wikipedia.org/wiki/Medinet_Habu"
+  },
+  "dispute": {
+   "question": "Do the texts report a real invasion?",
+   "positions": [
+    {
+     "claim": "Yes, a great movement of peoples struck by land and sea.",
+     "heldBy": "Gaston Maspero, Eduard Meyer and the older consensus, as reported",
+     "url": "https://en.wikipedia.org/wiki/Sea_Peoples"
+    },
+    {
+     "claim": "The idea of one great seaborne migration is doubtful; the newcomers may have been refugees from a crisis already under way.",
+     "heldBy": "A number of scholars since the early 1990s, as reported",
+     "url": "https://en.wikipedia.org/wiki/Sea_Peoples"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Medinet Habu",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Medinet_Habu",
+    "supports": "Texts, translation, recording"
+   },
+   {
+    "title": "Sea Peoples",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sea_Peoples",
+    "supports": "Interpretation"
+   },
+   {
+    "title": "Battle of the Delta",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Delta",
+    "supports": "Sea battle"
+   },
+   {
+    "title": "Image details: Trafalgar on the Mediterranean",
+    "publisher": "Biblical Archaeology Society Library",
+    "url": "https://library.biblicalarchaeology.org/images/bsba170604400ljpg/",
+    "supports": "Relief of the sea battle and comparison with archaeology"
+   }
+  ]
+ },
+ {
+  "id": "sumerian-king-list",
+  "label": "Sumerian King List (Weld-Blundell Prism)",
+  "kind": "manuscript",
+  "startYear": -1827,
+  "endYear": -1750,
+  "dateLabel": "about 1800 BC",
+  "dateBasis": "The list on the prism ends with King Sin-magir of Isin, who reigned about 1827 to 1817 BC.",
+  "textDateNote": "This is one copy. A version written under King Shulgi of Ur, in the 21st century BC, is the oldest known. Scholars place the first form of the list in the time of the kings of Akkad or of the Third Dynasty of Ur.",
+  "found": {
+   "label": "Larsa (Tell as-Senkereh), Iraq",
+   "lat": 31.286,
+   "lon": 45.854,
+   "certainty": "probable",
+   "note": "The Ashmolean Museum gives Larsa as the probable place; the find was not recorded in detail."
+  },
+  "foundYear": null,
+  "foundHow": "It came to Oxford through Herbert Weld-Blundell, who gave it to the Ashmolean Museum in 1923.",
+  "held": [
+   {
+    "label": "Ashmolean Museum, Oxford",
+    "lat": 51.7554,
+    "lon": -1.26,
+    "shelfmark": "AN1923.444"
+   }
+  ],
+  "languages": [
+   "Sumerian"
+  ],
+  "scripts": [
+   "Cuneiform"
+  ],
+  "material": "Clay prism, 20 by 9 cm",
+  "survivedBy": "Dense writing on a small clay block that stayed whole; other copies survive only in pieces.",
+  "summary": "The list names the cities that held kingship over Sumer, one after another, from before a great flood down to the kings of Isin. It mixes kings known from their own records with others said to have reigned for thousands of years.",
+  "surprise": "The first eight kings alone are given reigns that add up to more than two hundred thousand years.",
+  "journey": [
+   {
+    "year": 1923,
+    "place": "Ashmolean Museum, Oxford",
+    "lat": 51.7554,
+    "lon": -1.26,
+    "what": "Given to the museum by Herbert Weld-Blundell.",
+    "url": "https://ashmolean.org/node/178641"
+   }
+  ],
+  "quote": {
+   "text": "After the kingship descended from heaven, the kingship was in Eridu.",
+   "locator": "Opening line",
+   "translator": "Not named on the page",
+   "url": "https://www.livius.org/sources/content/anet/266-the-sumerian-king-list/"
+  },
+  "dispute": {
+   "question": "Can the list be used as history?",
+   "positions": [
+    {
+     "claim": "Mainly as politics: it presents the kings of Isin as rightful heirs of older kingdoms",
+     "heldBy": "The Ashmolean Museum",
+     "url": "https://ashmolean.org/node/178641"
+    },
+    {
+     "claim": "As a useful historical source, in spite of its problems",
+     "heldBy": "Many scholars during much of the 20th century",
+     "url": "https://en.wikipedia.org/wiki/Sumerian_King_List"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Sumerian King List",
+    "publisher": "Ashmolean Museum",
+    "url": "https://ashmolean.org/node/178641",
+    "supports": "Number, size, date, probable place, gift of 1923 and political purpose"
+   },
+   {
+    "title": "The Sumerian King List",
+    "publisher": "Biblical Archaeology Society Library",
+    "url": "https://library.biblicalarchaeology.org/sidebar/the-sumerian-king-list/",
+    "supports": "Other copies and first find at Nippur"
+   },
+   {
+    "title": "The Weld-Blundell Prism or Sumerian King List",
+    "publisher": "Cuneiform Digital Library Initiative",
+    "url": "https://cdli.earth/postings/188",
+    "supports": "The prism and its place among the copies"
+   },
+   {
+    "title": "The Sumerian King List",
+    "publisher": "Livius.org",
+    "url": "https://www.livius.org/sources/content/anet/266-the-sumerian-king-list/",
+    "supports": "Translation"
+   },
+   {
+    "title": "Sumerian King List",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sumerian_King_List",
+    "supports": "Oldest version, find places of copies and debate"
+   }
+  ]
+ },
+ {
+  "id": "standard-of-ur",
+  "label": "Standard of Ur",
+  "kind": "artifact",
+  "startYear": -2600,
+  "endYear": -2400,
+  "dateLabel": "about 2550 BC",
+  "dateBasis": "Dated by its grave to the Early Dynastic III period.",
+  "textDateNote": "",
+  "found": {
+   "label": "Royal Cemetery, grave PG 779, Ur, Iraq",
+   "lat": 30.9615,
+   "lon": 46.1061,
+   "certainty": "certain",
+   "note": "In the corner of a chamber of a tomb robbed in antiquity."
+  },
+  "foundYear": 1928,
+  "foundHow": "Found by Leonard Woolley's team in the season of 1927 to 1928.",
+  "held": [
+   {
+    "label": "British Museum, London",
+    "lat": 51.5194,
+    "lon": -0.127,
+    "shelfmark": "1928,1010.3"
+   }
+  ],
+  "languages": [
+   "None (images only)"
+  ],
+  "scripts": [],
+  "material": "Shell, red limestone and lapis lazuli set in bitumen, once on a wooden box",
+  "survivedBy": "The wood rotted, but the inlay kept its pattern in the soil and was lifted with wax.",
+  "summary": "Two mosaic panels show a Sumerian king at war and at a feast. Chariots, prisoners, servants, animals and a musician make it a rich picture of life at Ur.",
+  "surprise": "The excavators lifted the loose inlay in small sections of about three square centimetres at a time, held together with wax.",
+  "journey": [
+   {
+    "year": 1928,
+    "place": "Ur, Iraq",
+    "lat": 30.9615,
+    "lon": 46.1061,
+    "what": "Excavated from the Royal Cemetery.",
+    "url": "https://en.wikipedia.org/wiki/Standard_of_Ur"
+   },
+   {
+    "year": 1928,
+    "place": "British Museum, London",
+    "lat": 51.5194,
+    "lon": -0.127,
+    "what": "Entered the museum's collection.",
+    "url": "https://artsandculture.google.com/asset/the-standard-of-ur/7gGnYlXZRuvAAA"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "What was it for?",
+   "positions": [
+    {
+     "claim": "A standard carried on a pole",
+     "heldBy": "Leonard Woolley",
+     "url": "https://artsandculture.google.com/asset/the-standard-of-ur/7gGnYlXZRuvAAA"
+    },
+    {
+     "claim": "Unknown; it may have been part of a musical instrument",
+     "heldBy": "Later scholars",
+     "url": "https://en.wikipedia.org/wiki/Standard_of_Ur"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "The Standard of Ur",
+    "publisher": "Google Arts & Culture",
+    "url": "https://artsandculture.google.com/asset/the-standard-of-ur/7gGnYlXZRuvAAA",
+    "supports": "Number, grave, materials and unknown use"
+   },
+   {
+    "title": "Standard of Ur",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Standard_of_Ur",
+    "supports": "Date, scenes, recovery with wax and ideas about its use"
+   },
+   {
+    "title": "Royal tombs of Ur",
+    "publisher": "National Geographic",
+    "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/mesopotamia-ur-royal-tombs",
+    "supports": "The cemetery and the dig"
+   }
+  ]
+ },
+ {
+  "id": "laws-of-ur-nammu",
+  "label": "Laws of Ur-Nammu",
+  "kind": "manuscript",
+  "startYear": -1900,
+  "endYear": -1600,
+  "dateLabel": "copies of about 1900 to 1600 BC",
+  "dateBasis": "The best-known tablets are Old Babylonian copies.",
+  "textDateNote": "The laws themselves were composed about 2100 BC, under Ur-Nammu or his son Shulgi. A clay cylinder of unknown origin, now in the Schøyen Collection, is dated to that same dynasty.",
+  "found": {
+   "label": "Nippur (Nuffar), Iraq",
+   "lat": 32.1264,
+   "lon": 45.2334,
+   "certainty": "certain",
+   "note": "Place of the first piece recognised. Other copies came from Ur and Sippar."
+  },
+  "foundYear": null,
+  "foundHow": "Two pieces from Nippur were joined in the Istanbul museum; Samuel Kramer translated them in 1952.",
+  "held": [
+   {
+    "label": "Istanbul Archaeological Museums",
+    "lat": 41.0117,
+    "lon": 28.9814,
+    "shelfmark": "Ni 3191 and Si 277"
+   },
+   {
+    "label": "British Museum, London",
+    "lat": 51.5194,
+    "lon": -0.127,
+    "shelfmark": "BM 54722+"
+   },
+   {
+    "label": "Iraq Museum, Baghdad",
+    "lat": 33.328,
+    "lon": 44.385,
+    "shelfmark": "IM 85688+85689"
+   }
+  ],
+  "languages": [
+   "Sumerian"
+  ],
+  "scripts": [
+   "Cuneiform"
+  ],
+  "material": "Clay tablets",
+  "survivedBy": "Scribes kept copying the text for training and study long after the dynasty had ended.",
+  "summary": "This is the oldest law code known to survive. For many injuries it sets a payment in silver, where the later laws of Hammurabi often demand the same injury in return.",
+  "surprise": "The curator F. R. Kraus had once joined the two pieces; years later, as a professor in Leiden, he wrote a letter that put Kramer on the track.",
+  "journey": [
+   {
+    "year": 1952,
+    "place": "Istanbul Archaeological Museums",
+    "lat": 41.0117,
+    "lon": 28.9814,
+    "what": "Samuel Kramer published his translation of the Nippur tablet.",
+    "url": "https://en.wikipedia.org/wiki/Code_of_Ur-Nammu"
+   }
+  ],
+  "quote": {
+   "text": "The orphan was not delivered up to the rich man; the widow was not delivered up to the mighty man",
+   "locator": "Prologue",
+   "translator": "Quoted without a named translator",
+   "url": "https://en.wikipedia.org/wiki/Code_of_Ur-Nammu"
+  },
+  "dispute": {
+   "question": "Which king issued the laws?",
+   "positions": [
+    {
+     "claim": "Ur-Nammu, whose name the prologue carries",
+     "heldBy": "The traditional view",
+     "url": "https://en.wikipedia.org/wiki/Code_of_Ur-Nammu"
+    },
+    {
+     "claim": "His son Shulgi",
+     "heldBy": "Some later scholars",
+     "url": "https://en.wikipedia.org/wiki/Code_of_Ur-Nammu"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Code of Ur-Nammu",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Code_of_Ur-Nammu",
+    "supports": "Copies, museum numbers, translation of 1952 and content"
+   },
+   {
+    "title": "Ur-Nammu",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/history/ur-nammu",
+    "supports": "The laws in the reign of the king"
+   },
+   {
+    "title": "Ur-Nammu",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ur-Nammu",
+    "supports": "Reign, building work and titles of the king"
+   }
+  ]
+ },
+ {
+  "id": "kultepe-archive",
+  "label": "Merchants' tablets of Kanesh",
+  "kind": "archive",
+  "startYear": -1945,
+  "endYear": -1700,
+  "dateLabel": "about 1945 to 1700 BC",
+  "dateBasis": "Dated by lists of Assyrian year officials found among the tablets and by tree rings.",
+  "textDateNote": "",
+  "found": {
+   "label": "Kültepe, near Kayseri, Türkiye",
+   "lat": 38.85,
+   "lon": 35.633,
+   "certainty": "certain",
+   "note": "From the merchants' quarter below the city mound."
+  },
+  "foundYear": null,
+  "foundHow": "Tablets were on sale by 1880. Bedřich Hrozný dug at Kültepe in 1925 and found over a thousand of them, and Turkish teams have dug there since 1948.",
+  "held": [
+   {
+    "label": "Museum of Anatolian Civilizations, Ankara",
+    "lat": 39.938,
+    "lon": 32.862
+   },
+   {
+    "label": "Istanbul Archaeological Museums",
+    "lat": 41.0117,
+    "lon": 28.9814
+   }
+  ],
+  "languages": [
+   "Akkadian (Old Assyrian)"
+  ],
+  "scripts": [
+   "Cuneiform"
+  ],
+  "material": "Clay tablets, many still in clay envelopes",
+  "survivedBy": "Fires destroyed the houses, and the merchants left their letters behind.",
+  "summary": "More than 23,000 tablets belonged to Assyrian traders who lived in central Anatolia. They wrote about tin, cloth, silver, debts, donkeys, marriages and quarrels.",
+  "surprise": "A large part of the community could write for themselves, women and enslaved people among them.",
+  "journey": [
+   {
+    "year": 1925,
+    "place": "Kültepe, near Kayseri, Türkiye",
+    "lat": 38.85,
+    "lon": 35.633,
+    "what": "Hrozný dug at the site and found over a thousand tablets.",
+    "url": "https://en.wikipedia.org/wiki/K%C3%BCltepe"
+   },
+   {
+    "year": 1948,
+    "place": "Kültepe, near Kayseri, Türkiye",
+    "lat": 38.85,
+    "lon": 35.633,
+    "what": "Regular Turkish excavations began under Tahsin Özgüç.",
+    "url": "https://whc.unesco.org/en/tentativelists/5905"
+   }
+  ],
+  "quote": null,
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "The Old Assyrian merchant archives of Kültepe",
+    "publisher": "Google Arts & Culture",
+    "url": "https://artsandculture.google.com/story/bgXRJMiP6qsVxA",
+    "supports": "Number of traders and letters, writing by ordinary people, museums"
+   },
+   {
+    "title": "Archaeological Site of Kültepe-Kanesh",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/tentativelists/5905",
+    "supports": "23,500 tablets and envelopes and excavations since 1948"
+   },
+   {
+    "title": "Kültepe",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/K%C3%BCltepe",
+    "supports": "Hrozný's work, fires, tree-ring dates and women of Kanesh"
+   }
+  ]
+ },
+ {
+  "id": "mari-archive",
+  "label": "Mari archive",
+  "kind": "archive",
+  "startYear": -1800,
+  "endYear": -1759,
+  "dateLabel": "about 1800 to 1759 BC",
+  "dateBasis": "Most tablets come from the last decades before Hammurabi's destruction of the city.",
+  "textDateNote": "",
+  "found": {
+   "label": "Mari (Tell Hariri), Syria",
+   "lat": 34.5494,
+   "lon": 40.89,
+   "certainty": "certain",
+   "note": "From the royal palace."
+  },
+  "foundYear": 1933,
+  "foundHow": "André Parrot of the Louvre began digging in 1933 after villagers had found a statue. Large numbers of tablets followed in the palace.",
+  "held": [
+   {
+    "label": "National Museum of Aleppo",
+    "lat": 36.2047,
+    "lon": 37.1503
+   },
+   {
+    "label": "National Museum of Damascus",
+    "lat": 33.5125,
+    "lon": 36.2903
+   },
+   {
+    "label": "Musée du Louvre, Paris",
+    "lat": 48.8606,
+    "lon": 2.3376
+   }
+  ],
+  "languages": [
+   "Akkadian"
+  ],
+  "scripts": [
+   "Cuneiform"
+  ],
+  "material": "Clay tablets",
+  "survivedBy": "Hammurabi's men looted the palace but passed over the documents before the city was burned.",
+  "summary": "About 25,000 tablets come from the palace of Mari on the Euphrates. More than 3,000 are letters, and the rest cover the running of the palace, trade and law in the age of Hammurabi.",
+  "surprise": "Some of the best evidence for the rise of Hammurabi lay in the palace of the city he destroyed.",
+  "journey": [
+   {
+    "year": 1933,
+    "place": "Mari (Tell Hariri), Syria",
+    "lat": 34.5494,
+    "lon": 40.89,
+    "what": "Excavations began in December.",
+    "url": "https://en.wikipedia.org/wiki/Mari,_Syria"
+   }
+  ],
+  "quote": null,
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Mighty Mari",
+    "publisher": "Biblical Archaeology Society Library",
+    "url": "https://library.biblicalarchaeology.org/sidebar/mighty-mari",
+    "supports": "Parrot's dig, the palace and about 25,000 tablets"
+   },
+   {
+    "title": "Mari, Syria",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mari,_Syria",
+    "supports": "Start of the dig, museums and language"
+   },
+   {
+    "title": "Hammurabi",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hammurabi",
+    "supports": "The letters as evidence for his rise"
+   }
+  ]
+ },
+ {
+  "id": "hattusa-archive",
+  "label": "Hittite tablets of Hattusa",
+  "kind": "archive",
+  "startYear": -1650,
+  "endYear": -1180,
+  "dateLabel": "about 1650 to 1180 BC",
+  "dateBasis": "Covers the centuries in which the city was the Hittite capital.",
+  "textDateNote": "",
+  "found": {
+   "label": "Hattusa (Boğazkale), Türkiye",
+   "lat": 40.0197,
+   "lon": 34.6153,
+   "certainty": "certain",
+   "note": "From palace, temple and other buildings."
+  },
+  "foundYear": 1906,
+  "foundHow": "Pieces were known from the 1890s, and Hugo Winckler found 35 more in 1905. The main archive came to light from 1906 in his dig with Theodore Makridi.",
+  "held": [
+   {
+    "label": "Istanbul Archaeological Museums",
+    "lat": 41.0117,
+    "lon": 28.9814
+   },
+   {
+    "label": "Museum of Anatolian Civilizations, Ankara",
+    "lat": 39.938,
+    "lon": 32.862
+   }
+  ],
+  "languages": [
+   "Hittite",
+   "Akkadian",
+   "Sumerian",
+   "Hurrian",
+   "Luwian",
+   "Palaic",
+   "Hattic"
+  ],
+  "scripts": [
+   "Cuneiform"
+  ],
+  "material": "Clay tablets",
+  "survivedBy": "The capital was given up around 1180 BC, and the tablets stayed in its ruins.",
+  "summary": "The kings of Hattusa kept treaties, letters, laws, rituals and myths. Nearly 25,000 tablets and pieces show how the Hittites governed and dealt with Egypt, Syria and Babylon.",
+  "surprise": "In 1919 Emil Forrer counted eight different languages among the tablets.",
+  "journey": [
+   {
+    "year": 1906,
+    "place": "Hattusa (Boğazkale), Türkiye",
+    "lat": 40.0197,
+    "lon": 34.6153,
+    "what": "Winckler and Makridi uncovered the archive.",
+    "url": "https://en.wikipedia.org/wiki/Bogazk%C3%B6y_Archive"
+   }
+  ],
+  "quote": null,
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "The Hittite cuneiform tablets from Bogazköy",
+    "publisher": "UNESCO Memory of the World",
+    "url": "https://www.unesco.org/en/memory-world/hittite-cuneiform-tablets-bogazkoy",
+    "supports": "Number of tablets, content and the Kadesh treaty"
+   },
+   {
+    "title": "Bogazköy Archive",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bogazk%C3%B6y_Archive",
+    "supports": "Discovery in 1906 and Forrer's eight languages"
+   },
+   {
+    "title": "Hattusa",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hattusa",
+    "supports": "The archives in the city and its end"
+   }
+  ]
+ },
+ {
+  "id": "black-obelisk",
+  "label": "Black Obelisk of Shalmaneser III",
+  "kind": "inscription",
+  "startYear": -827,
+  "endYear": -824,
+  "dateLabel": "about 825 BC",
+  "dateBasis": "Its account runs up to the last years of Shalmaneser III.",
+  "textDateNote": "",
+  "found": {
+   "label": "Nimrud (Kalhu), Iraq",
+   "lat": 36.0981,
+   "lon": 43.3289,
+   "certainty": "certain",
+   "note": "Set up in the central square of the city."
+  },
+  "foundYear": 1846,
+  "foundHow": "Found by Austen Henry Layard's workmen.",
+  "held": [
+   {
+    "label": "British Museum, London",
+    "lat": 51.5194,
+    "lon": -0.127,
+    "shelfmark": "ME 118885"
+   }
+  ],
+  "languages": [
+   "Akkadian (Assyrian)"
+  ],
+  "scripts": [
+   "Cuneiform"
+  ],
+  "material": "Black limestone, about 2 metres high",
+  "survivedBy": "Buried in the ruined Assyrian capital until 1846.",
+  "summary": "Four carved sides show five regions bringing tribute to Shalmaneser III. One panel shows a man bowing to the king, named in the caption as Jehu, son of Omri.",
+  "surprise": "If the caption is read correctly, the kneeling figure is the only image from the ancient Near East of a king of Israel or Judah.",
+  "journey": [
+   {
+    "year": 1846,
+    "place": "Nimrud (Kalhu), Iraq",
+    "lat": 36.0981,
+    "lon": 43.3289,
+    "what": "Dug up by Layard's team.",
+    "url": "https://library.biblicalarchaeology.org/sidebar/the-black-obelisk/"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "Who is the kneeling figure?",
+   "positions": [
+    {
+     "claim": "King Jehu of Israel, or an envoy in his name",
+     "heldBy": "Edward Hincks in 1851 and most scholars since",
+     "url": "https://en.wikipedia.org/wiki/Black_Obelisk_of_Shalmaneser_III"
+    },
+    {
+     "claim": "Perhaps another king, such as Jehoram of Israel, since Jehu was not of Omri's family",
+     "heldBy": "P. Kyle McCarter and Edwin R. Thiele",
+     "url": "https://en.wikipedia.org/wiki/Black_Obelisk_of_Shalmaneser_III"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "The Black Obelisk",
+    "publisher": "Biblical Archaeology Society Library",
+    "url": "https://library.biblicalarchaeology.org/sidebar/the-black-obelisk/",
+    "supports": "Find of 1846, size and the tribute of Jehu"
+   },
+   {
+    "title": "Black Obelisk of Shalmaneser III",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Black_Obelisk_of_Shalmaneser_III",
+    "supports": "Number, date, panels, captions and the dispute"
+   },
+   {
+    "title": "Persians",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Persians",
+    "supports": "The mention of Parsua"
+   }
+  ]
+ },
+ {
+  "id": "babylonian-world-map",
+  "label": "Babylonian Map of the World",
+  "kind": "artifact",
+  "startYear": -600,
+  "endYear": -501,
+  "dateLabel": "6th century BC",
+  "dateBasis": "Date given by the British Museum.",
+  "textDateNote": "The map was not drawn up before the 9th century BC, to judge from the places it shows.",
+  "found": {
+   "label": "Sippar (Tell Abu Habbah), Iraq",
+   "lat": 33.0588,
+   "lon": 44.2522,
+   "certainty": "possible",
+   "note": "It came with tablets from Sippar, but find records were confused; Borsippa has also been proposed."
+  },
+  "foundYear": 1882,
+  "foundHow": "It reached the British Museum in 1882 with tablets from Hormuzd Rassam's excavations.",
+  "held": [
+   {
+    "label": "British Museum, London",
+    "lat": 51.5194,
+    "lon": -0.127,
+    "shelfmark": "BM 92687"
+   }
+  ],
+  "languages": [
+   "Akkadian"
+  ],
+  "scripts": [
+   "Cuneiform"
+  ],
+  "material": "Clay tablet, 12.2 by 8.2 cm",
+  "survivedBy": "Hard clay; a missing corner was found among the museum's own fragments.",
+  "summary": "A circle of salt water surrounds a flat world with Babylon north of the centre and the Euphrates running through it. Beyond the water lie strange regions, described in the text.",
+  "surprise": "In 1995 the museum volunteer Edith Horsley found a missing triangle of the map among loose pieces.",
+  "journey": [
+   {
+    "year": 1882,
+    "place": "British Museum, London",
+    "lat": 51.5194,
+    "lon": -0.127,
+    "what": "Registered at the museum with a large shipment of tablets.",
+    "url": "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World"
+   },
+   {
+    "year": 1995,
+    "place": "British Museum, London",
+    "lat": 51.5194,
+    "lon": -0.127,
+    "what": "A missing piece was joined to the map.",
+    "url": "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "Where was it found?",
+   "positions": [
+    {
+     "claim": "At Sippar",
+     "heldBy": "The British Museum's register, which lists it with Hormuzd Rassam's finds from Sippar",
+     "url": "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World"
+    },
+    {
+     "claim": "Perhaps at Borsippa",
+     "heldBy": "Wayne Horowitz",
+     "url": "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "The Babylonian Map of the World (Wayne Horowitz)",
+    "publisher": "Cambridge University Press",
+    "url": "https://www.cambridge.org/core/journals/iraq/article/babylonian-map-of-the-world/0C3B3F98C5F40FFD54C5C9B3F01B800A",
+    "supports": "Number, date and study of the text"
+   },
+   {
+    "title": "Babylonian Map of the World",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World",
+    "supports": "Excavation, places shown, heroes named and piece joined in 1995"
+   }
+  ]
+ },
+ {
+  "id": "persepolis-fortification-archive",
+  "label": "Persepolis Fortification Archive",
+  "kind": "archive",
+  "startYear": -509,
+  "endYear": -493,
+  "dateLabel": "509 to 493 BC",
+  "dateBasis": "Many tablets carry dates in the reign of Darius I.",
+  "textDateNote": "",
+  "found": {
+   "label": "Fortification wall of the terrace, Persepolis, Iran",
+   "lat": 29.937,
+   "lon": 52.891,
+   "certainty": "certain",
+   "note": "From small rooms in the northeastern part of the wall."
+  },
+  "foundYear": 1933,
+  "foundHow": "Ernst Herzfeld's team from Chicago found the rooms while planning a path to clear rubble.",
+  "held": [
+   {
+    "label": "University of Chicago",
+    "lat": 41.7893,
+    "lon": -87.5975
+   },
+   {
+    "label": "Tehran, Iran (tablets already returned)",
+    "lat": 35.687,
+    "lon": 51.4146
+   }
+  ],
+  "languages": [
+   "Elamite",
+   "Aramaic",
+   "Greek",
+   "Old Persian"
+  ],
+  "scripts": [
+   "Cuneiform",
+   "Aramaic",
+   "Greek"
+  ],
+  "material": "Clay tablets, most with seal impressions",
+  "survivedBy": "The rooms had been bricked up, and the upper floor may have collapsed over the tablets.",
+  "summary": "These office records list food given to workers, travellers, priests, animals and members of the royal family. They show the Persian Empire at work from day to day.",
+  "surprise": "One tablet is written in Greek, and all it records is an amount of wine and the name of a month.",
+  "journey": [
+   {
+    "year": 1933,
+    "place": "Persepolis, Iran",
+    "lat": 29.935,
+    "lon": 52.89,
+    "what": "Found in March in the wall of the terrace.",
+    "url": "https://en.wikipedia.org/wiki/Persepolis_Administrative_Archives"
+   },
+   {
+    "year": 1936,
+    "place": "University of Chicago",
+    "lat": 41.7893,
+    "lon": -87.5975,
+    "what": "Arrived on loan for study.",
+    "url": "https://en.wikipedia.org/wiki/Persepolis_Administrative_Archives"
+   },
+   {
+    "year": 1969,
+    "place": "University of Chicago",
+    "lat": 41.7893,
+    "lon": -87.5975,
+    "what": "Richard Hallock published 2,087 tablets.",
+    "url": "https://en.wikipedia.org/wiki/Persepolis_Administrative_Archives"
+   }
+  ],
+  "quote": null,
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Persepolis Elamite Tablets",
+    "publisher": "Encyclopaedia Iranica",
+    "url": "https://www.iranicaonline.org/articles/persepolis-elamite-tablets",
+    "supports": "Size, dates, languages and content"
+   },
+   {
+    "title": "Persepolis Administrative Archives",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Persepolis_Administrative_Archives",
+    "supports": "Discovery, loan, publication and collapse of the wall"
+   },
+   {
+    "title": "Persepolis",
+    "publisher": "Encyclopaedia Iranica",
+    "url": "https://www.iranicaonline.org/articles/persepolis",
+    "supports": "The site and excavations"
+   }
+  ]
+ },
+ {
+  "id": "naram-sin-victory-stele",
+  "label": "Victory Stele of Naram-Sin",
+  "kind": "artifact",
+  "startYear": -2254,
+  "endYear": -2218,
+  "dateLabel": "about 2254 to 2218 BC",
+  "dateBasis": "Reign of Naram-Sin in the Middle Chronology.",
+  "textDateNote": "The Elamite text on the stone was added in the 12th century BC.",
+  "found": {
+   "label": "Susa (Shush), Iran",
+   "lat": 32.1906,
+   "lon": 48.2578,
+   "certainty": "certain",
+   "note": "It had been carried here from Sippar in antiquity."
+  },
+  "foundYear": 1898,
+  "foundHow": "Excavated by the French mission under Jacques de Morgan.",
+  "held": [
+   {
+    "label": "Musée du Louvre, Paris",
+    "lat": 48.8606,
+    "lon": 2.3376,
+    "shelfmark": "Sb 4"
+   }
+  ],
+  "languages": [
+   "Akkadian",
+   "Elamite"
+  ],
+  "scripts": [
+   "Cuneiform"
+  ],
+  "material": "Limestone, 2 metres high",
+  "survivedBy": "An Elamite king took it as booty and set it up at Susa instead of destroying it.",
+  "summary": "Naram-Sin of Akkad climbs a mountain over the bodies of his enemies, the Lullubi. The old inscription was left on the stone beside that of the Elamite king who seized it.",
+  "surprise": "The king wears a horned helmet, which was normally the mark of a god.",
+  "journey": [
+   {
+    "year": -1158,
+    "place": "Susa (Shush), Iran",
+    "lat": 32.1906,
+    "lon": 48.2578,
+    "what": "Shutruk-Nahhunte of Elam brought it from Sippar in the 12th century BC; the year is approximate.",
+    "url": "https://collections.louvre.fr/en/ark:/53355/cl010123450"
+   },
+   {
+    "year": 1898,
+    "place": "Susa (Shush), Iran",
+    "lat": 32.1906,
+    "lon": 48.2578,
+    "what": "Excavated by the French mission.",
+    "url": "https://en.wikipedia.org/wiki/Victory_Stele_of_Naram-Sin"
+   }
+  ],
+  "quote": {
+   "text": "I took the stele of Naram-Sin and carried it off, bringing it to the land of Elam.",
+   "locator": "Inscription added by Shutruk-Nahhunte",
+   "translator": "Not named on the page",
+   "url": "https://en.wikipedia.org/wiki/Victory_Stele_of_Naram-Sin"
+  },
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Victory stele of Naram-Sin",
+    "publisher": "Musée du Louvre",
+    "url": "https://collections.louvre.fr/en/ark:/53355/cl010123450",
+    "supports": "Museum record, subject and the statement about Sippar"
+   },
+   {
+    "title": "Victory Stele of Naram-Sin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Victory_Stele_of_Naram-Sin",
+    "supports": "Date, size, inscriptions and find of 1898"
+   },
+   {
+    "title": "Susa i. Excavations",
+    "publisher": "Encyclopaedia Iranica",
+    "url": "https://www.iranicaonline.org/articles/susa-i-excavations",
+    "supports": "The French digs at Susa"
+   }
+  ]
+ },
+ {
+  "id": "ugarit-archives",
+  "label": "Ugarit Archives",
+  "kind": "archive",
+  "startYear": -1400,
+  "endYear": -1185,
+  "dateLabel": "About 1400-1185 BC",
+  "dateBasis": "Kings named in the letters and the destruction of the city about 1185 BC.",
+  "textDateNote": "Most tablets date from the last phase of the city; some of the poems are older traditions.",
+  "found": {
+   "label": "Ugarit (Ras Shamra), Syria",
+   "lat": 35.602,
+   "lon": 35.782,
+   "certainty": "certain",
+   "note": "Smaller groups come from nearby Ras Ibn Hani."
+  },
+  "foundYear": 1929,
+  "foundHow": "A farmer hit a tomb while ploughing in 1928. Claude Schaeffer began to dig in spring 1929 and found the first tablets in that campaign.",
+  "held": [
+   {
+    "label": "National Museum of Damascus",
+    "lat": 33.5126,
+    "lon": 36.29
+   },
+   {
+    "label": "Musée du Louvre, Paris (tablets of the Baal Cycle and Danel epic)",
+    "lat": 48.8611,
+    "lon": 2.3364
+   }
+  ],
+  "languages": [
+   "Ugaritic",
+   "Akkadian"
+  ],
+  "scripts": [
+   "Ugaritic alphabetic cuneiform",
+   "Cuneiform"
+  ],
+  "material": "Clay tablets",
+  "survivedBy": "Buried in the ruins when the city was destroyed and never rebuilt.",
+  "summary": "Letters, treaties, lists, rituals and poems from a Bronze Age trading city. About 1,500 texts are in Ugaritic, a language nobody had known, written with an alphabet of thirty wedge-shaped signs.",
+  "surprise": "The scholars Bauer, Dhorme and Virolleaud read the unknown script soon after the first tablets were published in 1929.",
+  "journey": [
+   {
+    "year": 1928,
+    "place": "Ras Shamra",
+    "lat": 35.602,
+    "lon": 35.782,
+    "what": "A farmer opens an old tomb with his plough.",
+    "url": "https://en.wikipedia.org/wiki/Ugarit"
+   },
+   {
+    "year": 1929,
+    "place": "Ras Shamra",
+    "lat": 35.602,
+    "lon": 35.782,
+    "what": "Schaeffer starts the excavation and finds religious texts in an unknown script.",
+    "url": "https://www.universalis.fr/encyclopedie/claude-schaeffer/"
+   },
+   {
+    "year": 1931,
+    "place": "Ras Shamra",
+    "lat": 35.602,
+    "lon": 35.782,
+    "what": "A note at the end of a bilingual tablet names Ugarit and settles the identity of the city.",
+    "url": "https://www.universalis.fr/encyclopedie/claude-schaeffer/"
+   }
+  ],
+  "quote": null,
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Ugaritic texts",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ugaritic_texts",
+    "supports": "Number, kinds and date of texts"
+   },
+   {
+    "title": "Ugarit",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ugarit",
+    "supports": "Letters, alphabet, destruction"
+   },
+   {
+    "title": "Schaeffer, Claude",
+    "publisher": "Encyclopædia Universalis (in French)",
+    "url": "https://www.universalis.fr/encyclopedie/claude-schaeffer/",
+    "supports": "Excavation, decipherment, identification"
+   },
+   {
+    "title": "National Museum of Damascus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/National_Museum_of_Damascus",
+    "supports": "Ugarit collection"
+   }
+  ]
+ },
+ {
+  "id": "ahiram-sarcophagus",
+  "label": "Ahiram Sarcophagus",
+  "kind": "inscription",
+  "startYear": -1000,
+  "endYear": -900,
+  "dateLabel": "About 1000 BC, or a little later",
+  "dateBasis": "Shape of the letters. The stone coffin itself may be older than the inscription.",
+  "textDateNote": "",
+  "found": {
+   "label": "Royal necropolis of Byblos, Lebanon",
+   "lat": 34.1236,
+   "lon": 35.6519,
+   "certainty": "certain",
+   "note": "Tomb V."
+  },
+  "foundYear": 1923,
+  "foundHow": "The French archaeologist Pierre Montet found it in tomb V of the royal cemetery.",
+  "held": [
+   {
+    "label": "National Museum of Beirut",
+    "lat": 33.8784,
+    "lon": 35.515,
+    "shelfmark": "KAI 1"
+   }
+  ],
+  "languages": [
+   "Phoenician"
+  ],
+  "scripts": [
+   "Phoenician alphabet"
+  ],
+  "material": "Limestone",
+  "survivedBy": "Closed in a deep shaft tomb below the town.",
+  "summary": "Stone coffin of Ahiram, a ruler of Byblos, with carved lions on the lid and a king on a sphinx throne. Its text is the earliest long example of the fully formed Phoenician alphabet, the ancestor of the Greek and Latin letters.",
+  "surprise": "The text curses any king or governor who dares to open the coffin.",
+  "journey": [
+   {
+    "year": 1923,
+    "place": "Byblos",
+    "lat": 34.1236,
+    "lon": 35.6519,
+    "what": "Montet finds the coffin in tomb V.",
+    "url": "https://en.wikipedia.org/wiki/Ahiram_sarcophagus"
+   },
+   {
+    "year": 1924,
+    "place": "Published in Paris",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "what": "René Dussaud publishes the inscription in the journal Syria.",
+    "url": "https://en.wikipedia.org/wiki/Ahiram_sarcophagus"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "How old is the inscription?",
+   "positions": [
+    {
+     "claim": "About 1000 BC",
+     "heldBy": "Most scholars, according to Edward M. Cook",
+     "url": "https://en.wikipedia.org/wiki/Ahiram_sarcophagus"
+    },
+    {
+     "claim": "Thirteenth century BC",
+     "heldBy": "C. Garbini, followed by Martin Bernal",
+     "url": "https://en.wikipedia.org/wiki/Ahiram_sarcophagus"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Ahiram sarcophagus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ahiram_sarcophagus",
+    "supports": "Discovery, text, carving, dating debate"
+   },
+   {
+    "title": "Byblos",
+    "publisher": "Livius.org",
+    "url": "https://www.livius.org/articles/place/byblos/",
+    "supports": "Royal tombs of the city"
+   },
+   {
+    "title": "National Museum of Beirut",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/National_Museum_of_Beirut",
+    "supports": "Present home"
+   }
+  ]
+ },
+ {
+  "id": "gezer-calendar",
+  "label": "Gezer Calendar",
+  "kind": "inscription",
+  "startYear": -950,
+  "endYear": -900,
+  "dateLabel": "About 925 BC, tenth century BC",
+  "dateBasis": "Shape of the letters. The find spot was not recorded by layers, so the date is uncertain.",
+  "textDateNote": "",
+  "found": {
+   "label": "Tel Gezer, Israel",
+   "lat": 31.859,
+   "lon": 34.919,
+   "certainty": "certain",
+   "note": ""
+  },
+  "foundYear": 1908,
+  "foundHow": "R. A. S. Macalister found it while digging at Gezer for the Palestine Exploration Fund.",
+  "held": [
+   {
+    "label": "Istanbul Archaeology Museums",
+    "lat": 41.0109,
+    "lon": 28.9817,
+    "shelfmark": "2089 T"
+   }
+  ],
+  "languages": [
+   "Hebrew or Phoenician"
+  ],
+  "scripts": [
+   "Paleo-Hebrew or Phoenician alphabet"
+  ],
+  "material": "Limestone",
+  "survivedBy": "A small, hard stone lost in the mound of the town.",
+  "summary": "Palm-sized limestone tablet that divides the year into the tasks of the farmer, from harvest and sowing to pruning and summer fruit. It is one of the oldest texts in or close to Hebrew.",
+  "surprise": "It may have been the exercise of a schoolboy. The name Abijah, perhaps his own, stands in the margin.",
+  "journey": [
+   {
+    "year": 1908,
+    "place": "Gezer",
+    "lat": 31.859,
+    "lon": 34.919,
+    "what": "Found in the excavations of Macalister.",
+    "url": "https://en.wikipedia.org/wiki/Gezer_calendar"
+   },
+   {
+    "year": null,
+    "place": "Istanbul",
+    "lat": 41.0109,
+    "lon": 28.9817,
+    "what": "Taken to the Ottoman imperial museum, where it is still kept.",
+    "url": "https://en.wikipedia.org/wiki/Siloam_inscription"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "What language is it?",
+   "positions": [
+    {
+     "claim": "A northern dialect of Hebrew",
+     "heldBy": "Aaron Koller",
+     "url": "https://en.wikipedia.org/wiki/Gezer_calendar"
+    },
+    {
+     "claim": "Phoenician",
+     "heldBy": "Dennis Pardee",
+     "url": "https://en.wikipedia.org/wiki/Gezer_calendar"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "The Gezer Almanac",
+    "publisher": "K. C. Hanson's Collection of Ancient Documents",
+    "url": "http://www.kchanson.com/ANCDOCS/westsem/gezer.html",
+    "supports": "Text, translation, date, size"
+   },
+   {
+    "title": "Gezer calendar",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gezer_calendar",
+    "supports": "Discovery, purpose, language debate"
+   },
+   {
+    "title": "Tel Gezer",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tel_Gezer",
+    "supports": "Coordinates and history of the site"
+   }
+  ]
+ },
+ {
+  "id": "siloam-inscription",
+  "label": "Siloam Inscription",
+  "kind": "inscription",
+  "startYear": -701,
+  "endYear": -700,
+  "dateLabel": "About 700 BC",
+  "dateBasis": "Shape of the letters and the link with the tunnel of Hezekiah.",
+  "textDateNote": "",
+  "found": {
+   "label": "Siloam Tunnel, Jerusalem",
+   "lat": 31.7724,
+   "lon": 35.2357,
+   "certainty": "certain",
+   "note": "Cut in the rock wall about six metres from the Siloam end."
+  },
+  "foundYear": 1880,
+  "foundHow": "A sixteen-year-old pupil of Conrad Schick stumbled in the water of the tunnel and noticed letters on the wall.",
+  "held": [
+   {
+    "label": "Istanbul Archaeology Museums",
+    "lat": 41.0109,
+    "lon": 28.9817,
+    "shelfmark": "2195 T (KAI 189)"
+   }
+  ],
+  "languages": [
+   "Hebrew"
+  ],
+  "scripts": [
+   "Paleo-Hebrew alphabet"
+  ],
+  "material": "Limestone",
+  "survivedBy": "Hidden under mineral crust in the dark tunnel for some 2,600 years.",
+  "summary": "Six lines in which the builders of the Siloam Tunnel tell how two teams dug towards each other and broke through. It is the only known text from ancient Israel and Judah that celebrates a public building work.",
+  "surprise": "It names no king at all, only the stonecutters and their picks.",
+  "journey": [
+   {
+    "year": 1880,
+    "place": "Jerusalem",
+    "lat": 31.7724,
+    "lon": 35.2357,
+    "what": "Found by a schoolboy in the tunnel.",
+    "url": "https://en.wikipedia.org/wiki/Siloam_inscription"
+   },
+   {
+    "year": 1891,
+    "place": "Jerusalem",
+    "lat": 31.7789,
+    "lon": 35.2256,
+    "what": "After the stone had been cut out of the wall, the Ottoman governor recovers it together with a forged copy.",
+    "url": "https://en.wikipedia.org/wiki/Siloam_inscription"
+   },
+   {
+    "year": null,
+    "place": "Istanbul",
+    "lat": 41.0109,
+    "lon": 28.9817,
+    "what": "Sent to the museum in Istanbul.",
+    "url": "https://en.wikipedia.org/wiki/Siloam_inscription"
+   }
+  ],
+  "quote": {
+   "text": "the stonecutters hacked toward each other, pick against pick",
+   "locator": "Line 4",
+   "translator": "K. C. Hanson, adapted from Robert B. Coote",
+   "url": "http://www.kchanson.com/ANCDOCS/westsem/siloam.html"
+  },
+  "dispute": {
+   "question": "Does the inscription belong to the time of Hezekiah?",
+   "positions": [
+    {
+     "claim": "Yes, it celebrates his tunnel, dug before the Assyrian attack of 701 BC",
+     "heldBy": "The common view",
+     "url": "https://www.livius.org/sources/content/anet/321-the-siloam-inscription/"
+    },
+    {
+     "claim": "The tunnel is several decades older",
+     "heldBy": "Ronny Reich and Eli Shukron (2011)",
+     "url": "https://en.wikipedia.org/wiki/Siloam_tunnel"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Siloam Inscription",
+    "publisher": "K. C. Hanson's Collection of Ancient Documents",
+    "url": "http://www.kchanson.com/ANCDOCS/westsem/siloam.html",
+    "supports": "Text, translation, discovery"
+   },
+   {
+    "title": "The Siloam Inscription",
+    "publisher": "Livius.org",
+    "url": "https://www.livius.org/sources/content/anet/321-the-siloam-inscription/",
+    "supports": "Meaning and historical setting"
+   },
+   {
+    "title": "Siloam inscription",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Siloam_inscription",
+    "supports": "Discovery, removal, Israeli requests for return"
+   }
+  ]
+ },
+ {
+  "id": "lachish-letters",
+  "label": "Lachish Letters",
+  "kind": "archive",
+  "startYear": -590,
+  "endYear": -586,
+  "dateLabel": "About 590-587 BC",
+  "dateBasis": "Shape of the letters and the events they mention, just before the Babylonian conquest.",
+  "textDateNote": "",
+  "found": {
+   "label": "Lachish (Tel Lachish), Israel",
+   "lat": 31.565,
+   "lon": 34.8489,
+   "certainty": "certain",
+   "note": ""
+  },
+  "foundYear": 1935,
+  "foundHow": "James Leslie Starkey found the inscribed sherds in January and February 1935, in the third season of the Wellcome expedition.",
+  "held": [
+   {
+    "label": "British Museum, London",
+    "lat": 51.5194,
+    "lon": -0.127,
+    "shelfmark": "ME 125701 to 125707, 125715a"
+   },
+   {
+    "label": "Rockefeller Museum, Jerusalem",
+    "lat": 31.7842,
+    "lon": 35.2361,
+    "shelfmark": "IAA 1938.127, 1938.128"
+   }
+  ],
+  "languages": [
+   "Hebrew"
+  ],
+  "scripts": [
+   "Paleo-Hebrew alphabet"
+  ],
+  "material": "Carbon ink on pottery sherds",
+  "survivedBy": "Potsherds outlast papyrus: letters on scrap pottery stayed in the ruins of the burnt town.",
+  "summary": "Notes in ink on broken pottery. Some are lists; the best known are letters from an officer named Hoshayahu to his superior Yaush. They give a view of the last days of the kingdom of Judah before the Babylonians came.",
+  "surprise": "In one letter Hoshayahu indignantly rejects the suggestion that he cannot read.",
+  "journey": [
+   {
+    "year": 1935,
+    "place": "Lachish",
+    "lat": 31.565,
+    "lon": 34.8489,
+    "what": "Starkey finds the first group of sherds.",
+    "url": "https://en.wikipedia.org/wiki/Lachish_letters"
+   },
+   {
+    "year": 1938,
+    "place": "Published in London",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "what": "Harry Torczyner publishes the letters.",
+    "url": "https://en.wikipedia.org/wiki/Lachish_letters"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "Who is the unnamed prophet of letter 3?",
+   "positions": [
+    {
+     "claim": "Uriah, whom the Bible says was brought back from Egypt and killed",
+     "heldBy": "A proposal that goes back to Torczyner",
+     "url": "https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/the-lachish-letters/"
+    },
+    {
+     "claim": "Jeremiah, or one of many other prophets of the time",
+     "heldBy": "Other scholars, as summarised by the Biblical Archaeology Society",
+     "url": "https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/the-lachish-letters/"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "The Lachish Letters",
+    "publisher": "Biblical Archaeology Society",
+    "url": "https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/the-lachish-letters/",
+    "supports": "Contents, literacy, prophet, signal fires"
+   },
+   {
+    "title": "Lachish letters",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lachish_letters",
+    "supports": "Discovery, numbers, museums"
+   },
+   {
+    "title": "Jeremiah 34",
+    "publisher": "Mechon-Mamre, Jewish Publication Society translation of 1917",
+    "url": "https://mechon-mamre.org/e/et/et1134.htm",
+    "supports": "Lachish and Azekah as the last fortified cities"
+   }
+  ]
+ },
+ {
+  "id": "lachish-reliefs",
+  "label": "Lachish Reliefs",
+  "kind": "artifact",
+  "startYear": -700,
+  "endYear": -681,
+  "dateLabel": "700-681 BC",
+  "dateBasis": "Carved for the palace that Sennacherib built at Nineveh after the campaign of 701 BC.",
+  "textDateNote": "",
+  "found": {
+   "label": "South-West Palace, Nineveh, Iraq",
+   "lat": 36.3594,
+   "lon": 43.1525,
+   "certainty": "certain",
+   "note": "Coordinates are for the mound of Kuyunjik at Nineveh."
+  },
+  "foundYear": 1847,
+  "foundHow": "Austen Henry Layard uncovered the room in his excavations of 1845-1847.",
+  "held": [
+   {
+    "label": "British Museum, London",
+    "lat": 51.5194,
+    "lon": -0.127,
+    "shelfmark": "BM 124911 (with the label naming Lachish)"
+   }
+  ],
+  "languages": [
+   "Akkadian"
+  ],
+  "scripts": [
+   "Cuneiform"
+  ],
+  "material": "Carved stone wall panels",
+  "survivedBy": "The palace fell in ruins and its walls stayed under the rubble.",
+  "summary": "Wall carvings that filled a whole room in the palace of Sennacherib. They show the storming of Lachish in 701 BC, prisoners led away and the king on his throne as the spoils pass by.",
+  "surprise": "Sennacherib gave the fall of Lachish a whole room of his palace, but the account of the campaign on his prisms never names the town.",
+  "journey": [
+   {
+    "year": 1847,
+    "place": "Nineveh",
+    "lat": 36.3594,
+    "lon": 43.1525,
+    "what": "Layard reads the label above the king and connects the scene with the biblical Lachish.",
+    "url": "https://en.wikipedia.org/wiki/Lachish_reliefs"
+   }
+  ],
+  "quote": null,
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Lachish reliefs",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lachish_reliefs",
+    "supports": "Room, scenes, inscription, discovery"
+   },
+   {
+    "title": "Siege of Lachish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Lachish",
+    "supports": "Other sources for the siege"
+   },
+   {
+    "title": "2 Kings 18",
+    "publisher": "Mechon-Mamre, Jewish Publication Society translation of 1917",
+    "url": "https://mechon-mamre.org/e/et/et09b18.htm",
+    "supports": "Sennacherib at Lachish"
+   },
+   {
+    "title": "Sennacherib Prism, column 3",
+    "publisher": "K. C. Hanson's Collection of Ancient Documents",
+    "url": "http://www.kchanson.com/ANCDOCS/meso/sennprism3.html",
+    "supports": "Campaign against Judah without the name Lachish"
+   }
+  ]
+ },
+ {
+  "id": "kurkh-monolith",
+  "label": "Kurkh Monolith of Shalmaneser III",
+  "kind": "inscription",
+  "startYear": -853,
+  "endYear": -852,
+  "dateLabel": "About 852 BC",
+  "dateBasis": "The report ends with the campaign of 853 BC.",
+  "textDateNote": "The account breaks off at the battle of Qarqar, which suggests that the stone was made in haste soon after.",
+  "found": {
+   "label": "Kurkh (Üçtepe), near Diyarbakır, Turkey",
+   "lat": 37.825,
+   "lon": 40.54,
+   "certainty": "certain",
+   "note": "A second stele from the same place belongs to Ashurnasirpal II."
+  },
+  "foundYear": 1861,
+  "foundHow": "The British consul John George Taylor found the two stelae at Kurkh.",
+  "held": [
+   {
+    "label": "British Museum, London",
+    "lat": 51.5194,
+    "lon": -0.127,
+    "shelfmark": "ME 118884"
+   }
+  ],
+  "languages": [
+   "Akkadian"
+  ],
+  "scripts": [
+   "Cuneiform"
+  ],
+  "material": "Limestone",
+  "survivedBy": "A large stone slab set up at a distant provincial site.",
+  "summary": "Limestone stele more than two metres high with the figure of Shalmaneser III and a report of his first campaigns. It lists the kings who met him at Qarqar and holds the oldest mention of Ahab of Israel outside the Bible.",
+  "surprise": "It announces twelve enemy kings but names only eleven.",
+  "journey": [
+   {
+    "year": 1861,
+    "place": "Kurkh",
+    "lat": 37.825,
+    "lon": 40.54,
+    "what": "Found by the consul John George Taylor.",
+    "url": "https://en.wikipedia.org/wiki/Kurkh_Monoliths"
+   },
+   {
+    "year": 1863,
+    "place": "British Museum, London",
+    "lat": 51.5194,
+    "lon": -0.127,
+    "what": "Taylor gives both stelae to the museum.",
+    "url": "https://en.wikipedia.org/wiki/Kurkh_Monoliths"
+   }
+  ],
+  "quote": null,
+  "dispute": {
+   "question": "Does the text really mean Ahab of Israel?",
+   "positions": [
+    {
+     "claim": "Yes, A-ha-ab-bu Sir-ila-a-a is Ahab the Israelite",
+     "heldBy": "The usual reading",
+     "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/kurkh-monolith-black-obelisk/"
+    },
+    {
+     "claim": "Doubtful, because Assyrian texts otherwise call the kingdom the House of Omri",
+     "heldBy": "Critics, as summarised by Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kurkh_Monoliths"
+    }
+   ]
+  },
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Qarqar (853 BCE)",
+    "publisher": "Livius.org",
+    "url": "https://www.livius.org/articles/battle/qarqar-853-bce",
+    "supports": "Contents of the stele, coalition, haste"
+   },
+   {
+    "title": "Kurkh Monoliths",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kurkh_Monoliths",
+    "supports": "Size, discovery, museum numbers, disputed name"
+   },
+   {
+    "title": "The Kurkh Monolith and Black Obelisk",
+    "publisher": "Biblical Archaeology Society",
+    "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/kurkh-monolith-black-obelisk/",
+    "supports": "Meaning for the history of Israel"
+   }
+  ]
+ },
+ {
+  "id": "jehoiachin-ration-tablets",
+  "label": "Jehoiachin's Ration Tablets",
+  "kind": "archive",
+  "startYear": -595,
+  "endYear": -570,
+  "dateLabel": "About 595-570 BC",
+  "dateBasis": "Dates between the 10th and 35th year of Nebuchadnezzar II; the one dated text about Jehoiachin is of his 13th year, 592/591 BC.",
+  "textDateNote": "",
+  "found": {
+   "label": "Southern Palace, Babylon, Iraq",
+   "lat": 32.5425,
+   "lon": 44.4211,
+   "certainty": "certain",
+   "note": "Vaulted store rooms near the Ishtar Gate. Coordinates are for Babylon."
+  },
+  "foundYear": null,
+  "foundHow": "Robert Koldewey found nearly 300 tablets in the vaulted rooms during the excavations of 1899-1917.",
+  "held": [
+   {
+    "label": "Vorderasiatisches Museum, Berlin",
+    "lat": 52.5211,
+    "lon": 13.3969,
+    "shelfmark": "Babylon 28122 and others"
+   }
+  ],
+  "languages": [
+   "Akkadian"
+  ],
+  "scripts": [
+   "Cuneiform"
+  ],
+  "material": "Clay tablets",
+  "survivedBy": "Clay records left in palace store rooms.",
+  "summary": "Lists of oil and barley given out by the palace of Nebuchadnezzar II to captives and craftsmen from many lands. Four of them name Jehoiachin, the exiled king of Judah, and his five sons also receive oil.",
+  "surprise": "The same lists feed men from Tyre, woodworkers from Byblos, carpenters from Arvad and seven Greek craftsmen.",
+  "journey": [
+   {
+    "year": 1899,
+    "place": "Babylon",
+    "lat": 32.5425,
+    "lon": 44.4211,
+    "what": "Koldewey begins the excavation in which the tablets come to light.",
+    "url": "https://en.wikipedia.org/wiki/Jehoiachin's_Rations_Tablets"
+   }
+  ],
+  "quote": null,
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Babylonian Ration List: King Jehoiakhin in Exile",
+    "publisher": "Center for Online Judaic Studies",
+    "url": "https://cojs.org/babylonian_ration_list-_king_jehoiakhin_in_exile-_592-1_bce/",
+    "supports": "Number, date, find place, size of the rations"
+   },
+   {
+    "title": "Jehoiachin in Babylonia",
+    "publisher": "Livius.org",
+    "url": "https://www.livius.org/articles/person/jehoiachin-in-babylonia/",
+    "supports": "Translation, peoples named"
+   },
+   {
+    "title": "Jehoiachin's Rations Tablets",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jehoiachin's_Rations_Tablets",
+    "supports": "Excavation, Greeks and Phoenicians in the lists"
+   }
+  ]
+ },
+ {
+  "id": "temple-warning-inscription",
+  "label": "Temple Warning Inscription",
+  "kind": "inscription",
+  "startYear": -20,
+  "endYear": 70,
+  "dateLabel": "Between about 20 BC and AD 70",
+  "dateBasis": "From the rebuilding of the temple by Herod to its destruction.",
+  "textDateNote": "",
+  "found": {
+   "label": "Jerusalem, near the Temple Mount",
+   "lat": 31.7781,
+   "lon": 35.2353,
+   "certainty": "certain",
+   "note": "The complete stone was built into a school beside the Temple Mount; it had been moved from its first place."
+  },
+  "foundYear": 1871,
+  "foundHow": "Charles Clermont-Ganneau found the complete stone in a school building just outside the Temple Mount. A second, broken copy came to light near the Lions' Gate in 1935 or 1936.",
+  "held": [
+   {
+    "label": "Istanbul Archaeology Museums",
+    "lat": 41.0109,
+    "lon": 28.9817,
+    "shelfmark": "OGIS II 598"
+   },
+   {
+    "label": "Israel Museum, Jerusalem (fragment)",
+    "lat": 31.7725,
+    "lon": 35.2042
+   }
+  ],
+  "languages": [
+   "Greek"
+  ],
+  "scripts": [
+   "Greek alphabet"
+  ],
+  "material": "Limestone",
+  "survivedBy": "The complete stone survived in a school building beside the Temple Mount.",
+  "summary": "Greek notice from the balustrade of the Second Temple that forbids foreigners to go further. Whoever is caught inside has himself to blame for his death.",
+  "surprise": "Josephus describes these stones, and the words that he quotes are close to the real text.",
+  "journey": [
+   {
+    "year": 1871,
+    "place": "Jerusalem",
+    "lat": 31.7781,
+    "lon": 35.2353,
+    "what": "Clermont-Ganneau finds the complete stone; forgers soon make copies.",
+    "url": "https://en.wikipedia.org/wiki/Temple_Warning_inscription"
+   },
+   {
+    "year": null,
+    "place": "Istanbul",
+    "lat": 41.0109,
+    "lon": 28.9817,
+    "what": "The Ottoman authorities take the stone to the museum.",
+    "url": "https://en.wikipedia.org/wiki/Temple_Warning_inscription"
+   },
+   {
+    "year": 1936,
+    "place": "Jerusalem",
+    "lat": 31.7809,
+    "lon": 35.2369,
+    "what": "J. H. Iliffe finds the fragment during road works outside the Lions' Gate.",
+    "url": "https://en.wikipedia.org/wiki/Temple_Warning_inscription"
+   }
+  ],
+  "quote": {
+   "text": "No outsider shall enter the protective enclosure around the sanctuary.",
+   "locator": "Complete copy, lines 1-5",
+   "translator": "K. C. Hanson and Douglas E. Oakman",
+   "url": "http://www.kchanson.com/ANCDOCS/greek/templewarning.html"
+  },
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "The Jerusalem Temple Warning Inscription",
+    "publisher": "K. C. Hanson's Collection of Ancient Documents",
+    "url": "http://www.kchanson.com/ANCDOCS/greek/templewarning.html",
+    "supports": "Text, translation, size, discovery"
+   },
+   {
+    "title": "The Temple Inscription",
+    "publisher": "Livius.org",
+    "url": "https://www.livius.org/sources/content/the-temple-inscription/",
+    "supports": "Place in the temple of Herod"
+   },
+   {
+    "title": "Temple Warning inscription",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Temple_Warning_inscription",
+    "supports": "Discovery, fragment, forgeries"
+   },
+   {
+    "title": "Josephus, The Jewish War (translation by William Whiston)",
+    "publisher": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/files/2850/2850-h/2850-h.htm",
+    "supports": "Ancient description of the notices"
+   }
+  ]
+ },
+ {
+  "id": "babatha-archive",
+  "label": "Babatha Archive",
+  "kind": "archive",
+  "startYear": 94,
+  "endYear": 132,
+  "dateLabel": "AD 94-132",
+  "dateBasis": "Dates written in the documents.",
+  "textDateNote": "",
+  "found": {
+   "label": "Cave of Letters, Nahal Hever, Israel",
+   "lat": 31.4326,
+   "lon": 35.3429,
+   "certainty": "certain",
+   "note": ""
+  },
+  "foundYear": 1961,
+  "foundHow": "Yigael Yadin found the papers in a leather pouch in a hidden crevice of the cave, in the second season of his expedition.",
+  "held": [
+   {
+    "label": "Israel Museum, Jerusalem (the leather pouch)",
+    "lat": 31.7725,
+    "lon": 35.2042
+   }
+  ],
+  "languages": [
+   "Greek",
+   "Nabataean Aramaic",
+   "Jewish Aramaic"
+  ],
+  "scripts": [
+   "Greek alphabet",
+   "Nabataean script",
+   "Aramaic script"
+  ],
+  "material": "Papyrus",
+  "survivedBy": "Wrapped up and hidden in a dry cave by refugees who never came back.",
+  "summary": "About 35 legal papers of the Jewish landowner Babatha: marriage contracts, deeds of date orchards and court cases. They show how a woman used Nabataean and Roman law in the years before the Bar Kokhba revolt.",
+  "surprise": "One of the papers registers her four date orchards in a Roman census.",
+  "journey": [
+   {
+    "year": 1961,
+    "place": "Nahal Hever",
+    "lat": 31.4326,
+    "lon": 35.3429,
+    "what": "Found by the expedition of Yadin.",
+    "url": "https://cojs.org/the_babatha_archive-_93-132_ce/"
+   }
+  ],
+  "quote": null,
+  "dispute": null,
+  "imageUrl": null,
+  "citations": [
+   {
+    "title": "Babatha",
+    "publisher": "Jewish Women's Archive",
+    "url": "https://jwa.org/encyclopedia/article/babatha",
+    "supports": "Contents, orchards, census, lawsuits"
+   },
+   {
+    "title": "The Babatha Archive, 93-132 CE",
+    "publisher": "Center for Online Judaic Studies",
+    "url": "https://cojs.org/the_babatha_archive-_93-132_ce/",
+    "supports": "Discovery and languages"
+   },
+   {
+    "title": "Cave of Letters",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cave_of_Letters",
+    "supports": "Second season and hidden crevice"
+   },
+   {
+    "title": "Discovery Sites",
+    "publisher": "Leon Levy Dead Sea Scrolls Digital Library",
+    "url": "https://www.deadseascrolls.org.il/learn-about-the-scrolls/discovery-sites",
+    "supports": "Cave 5/6 and its archives"
+   }
+  ]
+ },
+ {
+  "id": "knossos-linear-b-tablets",
+  "label": "Knossos Linear B Tablets",
+  "kind": "archive",
+  "startYear": -1425,
+  "endYear": -1350,
+  "dateLabel": "c. 1425-1350 BC, date disputed",
+  "dateBasis": "The tablets were baked in palace fires; those of the Room of the Chariot Tablets seem to be older than the rest.",
+  "textDateNote": "Clay tablets were not fired on purpose. The fire gives the date of the last records, not of the whole system.",
+  "found": {
+   "label": "Palace of Knossos, Crete",
+   "lat": 35.2981,
+   "lon": 25.1631,
+   "certainty": "certain",
+   "note": "Found in many rooms of the palace."
+  },
+  "foundYear": 1900,
+  "foundHow": "Arthur Evans bought land at Knossos and began to dig in 1900. Tablets came to light at once. A first tablet had probably been found by Minos Kalokairinos in 1878.",
+  "held": [
+   {
+    "label": "Heraklion Archaeological Museum",
+    "lat": 35.3392,
+    "lon": 25.1375
+   },
+   {
+    "label": "Ashmolean Museum, Oxford (a small part)",
+    "lat": 51.7554,
+    "lon": -1.26
+   }
+  ],
+  "languages": [
+   "Mycenaean Greek"
+  ],
+  "scripts": [
+   "Linear B"
+  ],
+  "material": "Clay, sun-dried, then baked by accident",
+  "survivedBy": "The fire that destroyed the palace turned unfired clay into hard tablets.",
+  "summary": "Palace accounts from Crete: sheep, wool, women textile workers, chariots and precious vessels. They were the first big find of Linear B, and the wish to read them led to the decipherment by Michael Ventris in 1952.",
+  "surprise": "Evans waited for a reading all his life and thought the language could not be Greek. It is Greek.",
+  "journey": [
+   {
+    "year": 1878,
+    "place": "Knossos",
+    "lat": 35.2981,
+    "lon": 25.1631,
+    "what": "Minos Kalokairinos digs in the palace and probably finds a first tablet.",
+    "url": "https://www.classics.cam.ac.uk/system/files/documents/process.pdf"
+   },
+   {
+    "year": 1900,
+    "place": "Knossos",
+    "lat": 35.2981,
+    "lon": 25.1631,
+    "what": "Arthur Evans starts his excavation and finds the archive.",
+    "url": "https://sirarthurevans.ashmus.ox.ac.uk/collection/linearb/"
+   },
+   {
+    "year": 1936,
+    "place": "London",
+    "lat": 51.5085,
+    "lon": -0.139,
+    "what": "An exhibition on Minoan discoveries shows tablets. The schoolboy Michael Ventris hears Evans speak.",
+    "url": "https://en.wikipedia.org/wiki/Michael_Ventris"
+   },
+   {
+    "year": 1952,
+    "place": "London",
+    "lat": 51.5541,
+    "lon": -0.1744,
+    "what": "Ventris announces that the tablets are written in Greek.",
+    "url": "https://www.cam.ac.uk/research/news/cracking-the-code-the-decipherment-of-linear-b-60-years-on"
+   }
+  ],
+  "dispute": {
+   "question": "When were the tablets baked?",
+   "positions": [
+    {
+     "claim": "About 1400 BC",
+     "heldBy": "Arthur Evans, as reported by Sinclair Hood in Antiquity",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/date-of-the-linear-b-tablets-frome-knossos/0B3D066ABA00F01E23AC25DCA4F567AB"
+    },
+    {
+     "claim": "Some two hundred years later",
+     "heldBy": "L. R. Palmer, as reported by Sinclair Hood in Antiquity",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/date-of-the-linear-b-tablets-frome-knossos/0B3D066ABA00F01E23AC25DCA4F567AB"
+    },
+    {
+     "claim": "About 1375-1350 BC",
+     "heldBy": "Ashmolean Museum",
+     "url": "https://sirarthurevans.ashmus.ox.ac.uk/collection/linearb/"
+    }
+   ]
+  },
+  "citations": [
+   {
+    "title": "Linear B tablets from Knossos",
+    "publisher": "Ashmolean Museum",
+    "url": "https://sirarthurevans.ashmus.ox.ac.uk/collection/linearb/",
+    "supports": "Content, size and date of the archive, and the fire"
+   },
+   {
+    "title": "The Decipherment Process",
+    "publisher": "Faculty of Classics, University of Cambridge",
+    "url": "https://www.classics.cam.ac.uk/system/files/documents/process.pdf",
+    "supports": "Kalokairinos tablet and steps of the decipherment"
+   },
+   {
+    "title": "The Date of the Linear B Tablets from Knossos",
+    "publisher": "Antiquity, Cambridge University Press",
+    "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/date-of-the-linear-b-tablets-frome-knossos/0B3D066ABA00F01E23AC25DCA4F567AB",
+    "supports": "The dispute between Evans and Palmer"
+   },
+   {
+    "title": "Linear B",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Linear_B",
+    "supports": "Room of the Chariot Tablets, names in the texts"
+   }
+  ],
+  "imageUrl": null,
+  "quote": null
+ },
+ {
+  "id": "cup-of-nestor",
+  "label": "Nestor's Cup from Pithekoussai",
+  "kind": "artifact",
+  "startYear": -735,
+  "endYear": -710,
+  "dateLabel": "cup c. 735-720 BC, grave c. 720-710 BC",
+  "dateBasis": "Style of the pottery and the other finds in the grave.",
+  "textDateNote": "The verses were scratched in after firing, in the late 8th century BC.",
+  "found": {
+   "label": "San Montano cemetery, Lacco Ameno, Ischia",
+   "lat": 40.75,
+   "lon": 13.8833,
+   "certainty": "certain",
+   "note": "Coordinates are for the town of Lacco Ameno, not for Tomb 168."
+  },
+  "foundYear": 1954,
+  "foundHow": "Giorgio Buchner excavated it in a cremation grave that he numbered Tomb 168.",
+  "held": [
+   {
+    "label": "Archaeological Museum of Pithecusae, Villa Arbusto, Lacco Ameno",
+    "lat": 40.75,
+    "lon": 13.8833
+   }
+  ],
+  "languages": [
+   "Ancient Greek"
+  ],
+  "scripts": [
+   "Greek (Euboean alphabet, right to left)"
+  ],
+  "material": "Painted clay cup, about 10 cm high",
+  "survivedBy": "It was broken and buried with the ashes of the dead.",
+  "summary": "A clay drinking cup with painted geometric patterns and three lines of Greek scratched into its side, among the oldest known verses in the alphabet. The lines name a cup of Nestor and play on it, perhaps on the one in the Iliad.",
+  "surprise": "Homer's cup of Nestor was so heavy that others could hardly lift it. This one stands about 10 cm high.",
+  "journey": [
+   {
+    "year": -735,
+    "place": "Rhodes or northern Ionia",
+    "lat": 36.4333,
+    "lon": 28.2167,
+    "what": "The cup is made in the eastern Aegean.",
+    "url": "https://en.wikipedia.org/wiki/Nestor%27s_Cup_(Pithekoussai)"
+   },
+   {
+    "year": -710,
+    "place": "Pithekoussai",
+    "lat": 40.75,
+    "lon": 13.8833,
+    "what": "Placed in a cremation grave.",
+    "url": "https://en.wikipedia.org/wiki/Nestor%27s_Cup_(Pithekoussai)"
+   },
+   {
+    "year": 1954,
+    "place": "Lacco Ameno",
+    "lat": 40.75,
+    "lon": 13.8833,
+    "what": "Excavated by Giorgio Buchner.",
+    "url": "https://en.wikipedia.org/wiki/Nestor%27s_Cup_(Pithekoussai)"
+   }
+  ],
+  "quote": {
+   "text": "Whoever drinks from this cup, desire for beautifully crowned Aphrodite will seize him instantly.",
+   "locator": "Lines 2-3",
+   "translator": "C. A. Faraone",
+   "url": "https://en.wikipedia.org/wiki/Nestor%27s_Cup_(Pithekoussai)"
+  },
+  "dispute": {
+   "question": "Does the first line say that this is Nestor's cup?",
+   "positions": [
+    {
+     "claim": "It does: \"I am the cup of Nestor\", as a mark of its owner or as a joke.",
+     "heldBy": "The view that most scholars had come to by the 1990s, as reported by Wikipedia; C. A. Faraone translates it so",
+     "url": "https://en.wikipedia.org/wiki/Nestor%27s_Cup_(Pithekoussai)"
+    },
+    {
+     "claim": "It sets the clay cup against the cup of the hero, and does not claim to be Nestor's.",
+     "heldBy": "The first edition by Giorgio Buchner and C. F. Russo, and again Yves Gerhard in 2011",
+     "url": "https://en.wikipedia.org/wiki/Nestor%27s_Cup_(Pithekoussai)"
+    }
+   ]
+  },
+  "citations": [
+   {
+    "title": "Nestor's Cup (Pithekoussai)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nestor%27s_Cup_(Pithekoussai)",
+    "supports": "Find, grave, inscription, restorations, study of the bones"
+   },
+   {
+    "title": "Pithecusae",
+    "publisher": "Livius.org",
+    "url": "https://www.livius.org/articles/place/pithecusae/",
+    "supports": "The settlement and its Greek, Etruscan and Phoenician people"
+   }
+  ],
+  "imageUrl": null
+ },
+ {
+  "id": "gortyn-code",
+  "label": "Law Code of Gortyn",
+  "kind": "inscription",
+  "startYear": -500,
+  "endYear": -450,
+  "dateLabel": "first half of the 5th century BC",
+  "dateBasis": "Modern scholars place the carving in the first half of the 5th century BC, often about 450 BC.",
+  "textDateNote": "The laws were written down late and are used as evidence for older Cretan society.",
+  "found": {
+   "label": "Agora of Gortyn, Crete",
+   "lat": 35.0632,
+   "lon": 24.9469,
+   "certainty": "certain",
+   "note": ""
+  },
+  "foundYear": 1857,
+  "foundHow": "Georges Perrot and Louis Thenon saw a first fragment in 1857. In 1884 Federico Halbherr found four columns near a mill and uncovered eight more with Ernst Fabricius.",
+  "held": [
+   {
+    "label": "Gortyn, Crete (in place)",
+    "lat": 35.0632,
+    "lon": 24.9469
+   },
+   {
+    "label": "Louvre, Paris (one fragment)",
+    "lat": 48.8611,
+    "lon": 2.3358
+   }
+  ],
+  "languages": [
+   "Ancient Greek (Dorian dialect of Crete)"
+  ],
+  "scripts": [
+   "Greek (lines in alternating direction)"
+  ],
+  "material": "Stone wall blocks",
+  "survivedBy": "Roman builders reused the inscribed blocks for an odeion in the 1st century BC, which kept them together.",
+  "summary": "About 600 lines of family law in twelve columns on a wall: marriage, divorce, inheritance, adoption, assault, slaves. It is the only large body of Greek law that survives from outside Athens.",
+  "surprise": "The lines run left and right in turn, like an ox ploughing a field.",
+  "journey": [
+   {
+    "year": -475,
+    "place": "Gortyn",
+    "lat": 35.0632,
+    "lon": 24.9469,
+    "what": "Carved on the wall of a public building. The year is a rough middle value.",
+    "url": "https://en.wikipedia.org/wiki/Gortyn_code"
+   },
+   {
+    "year": 1857,
+    "place": "Gortyn",
+    "lat": 35.0632,
+    "lon": 24.9469,
+    "what": "Perrot and Thenon find the first fragment.",
+    "url": "https://en.wikipedia.org/wiki/Gortyn_code"
+   },
+   {
+    "year": 1884,
+    "place": "Gortyn",
+    "lat": 35.0632,
+    "lon": 24.9469,
+    "what": "Halbherr and Fabricius uncover the wall.",
+    "url": "https://en.wikipedia.org/wiki/Gortyn_code"
+   }
+  ],
+  "quote": {
+   "text": "Whoever intends to bring suit in relation to a free man or slave, shall not take action by seizure before trial",
+   "locator": "Opening clause",
+   "translator": null,
+   "url": "https://sourcebooks.fordham.edu/ancient/450-gortyn.asp"
+  },
+  "citations": [
+   {
+    "title": "Gortyn code",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gortyn_code",
+    "supports": "Find, size, date, reuse, content"
+   },
+   {
+    "title": "The Law Code of Gortyn (Crete), c. 450 BCE",
+    "publisher": "Internet Ancient History Sourcebook, Fordham University",
+    "url": "https://sourcebooks.fordham.edu/ancient/450-gortyn.asp",
+    "supports": "Translation and place among Greek laws"
+   },
+   {
+    "title": "Crete",
+    "publisher": "Livius.org",
+    "url": "https://www.livius.org/articles/place/crete/",
+    "supports": "Gortyn and Cretan law"
+   }
+  ],
+  "dispute": null,
+  "imageUrl": null
+ },
+ {
+  "id": "serpent-column",
+  "label": "Serpent Column",
+  "kind": "artifact",
+  "startYear": -479,
+  "endYear": -478,
+  "dateLabel": "479/478 BC",
+  "dateBasis": "Dedicated after the battle of Plataea in 479 BC.",
+  "found": {
+   "label": "Delphi, in front of the temple of Apollo",
+   "lat": 38.4823,
+   "lon": 22.5013,
+   "certainty": "certain",
+   "note": "It was never lost. Its base was found at Delphi; the column stands in Istanbul."
+  },
+  "foundYear": null,
+  "foundHow": "The column stayed visible in Constantinople. Its foot was dug free in 1855 under Charles Newton, and the list of cities could be read.",
+  "held": [
+   {
+    "label": "Hippodrome (Sultanahmet Square), Istanbul",
+    "lat": 41.00565,
+    "lon": 28.97512
+   },
+   {
+    "label": "Istanbul Archaeology Museums (upper jaw of one head)",
+    "lat": 41.0117,
+    "lon": 28.9814
+   }
+  ],
+  "languages": [
+   "Ancient Greek"
+  ],
+  "scripts": [
+   "Greek"
+  ],
+  "material": "Bronze",
+  "survivedBy": "Constantine moved it from Delphi to his new capital, where it stayed a landmark under Byzantines and Ottomans.",
+  "summary": "Three bronze snakes twisted into a column, once the stand of a golden tripod given to Apollo for the victory at Plataea. The coils carry the names of 31 Greek communities that fought the Persians, with Sparta first and Athens second.",
+  "surprise": "A dedication to a pagan god has stood on the racecourse of Constantinople and Istanbul for about 1,700 years.",
+  "journey": [
+   {
+    "year": -479,
+    "place": "Delphi",
+    "lat": 38.4823,
+    "lon": 22.5013,
+    "what": "Set up in front of the temple of Apollo.",
+    "url": "https://www.livius.org/articles/place/constantinople-istanbul/constantinople-photos/constantinople-hippodrome/constantinople-hippodrome-serpent-column/"
+   },
+   {
+    "year": -354,
+    "place": "Delphi",
+    "lat": 38.4823,
+    "lon": 22.5013,
+    "what": "The Phocians take the golden tripod to pay for war.",
+    "url": "https://en.wikipedia.org/wiki/Serpent_Column"
+   },
+   {
+    "year": 324,
+    "place": "Constantinople",
+    "lat": 41.00565,
+    "lon": 28.97512,
+    "what": "Constantine has the column brought to the Hippodrome.",
+    "url": "https://en.wikipedia.org/wiki/Serpent_Column"
+   },
+   {
+    "year": 1700,
+    "place": "Constantinople",
+    "lat": 41.00565,
+    "lon": 28.97512,
+    "what": "The snake heads break off: they fell in October 1700, or were taken off in 1702, as accounts differ. One upper jaw is now in a museum.",
+    "url": "https://en.wikipedia.org/wiki/Serpent_Column"
+   },
+   {
+    "year": 1855,
+    "place": "Constantinople",
+    "lat": 41.00565,
+    "lon": 28.97512,
+    "what": "The foot of the column is excavated under Charles Newton.",
+    "url": "https://en.wikipedia.org/wiki/Serpent_Column"
+   }
+  ],
+  "quote": {
+   "text": "This is the gift the saviors of far-flung Hellas upraised here, Having delivered their states from loathsome slavery's bonds.",
+   "locator": "Poem on the monument, quoted by Diodorus 11.33.2",
+   "translator": null,
+   "url": "https://www.livius.org/articles/place/constantinople-istanbul/constantinople-photos/constantinople-hippodrome/constantinople-hippodrome-serpent-column/"
+  },
+  "dispute": {
+   "question": "Who had the boast of the Spartan general Pausanias removed from the monument?",
+   "positions": [
+    {
+     "claim": "The Spartans erased it at once and wrote the names of the cities instead.",
+     "heldBy": "Thucydides 1.132",
+     "url": "https://topostext.org/work/52"
+    },
+    {
+     "claim": "The Plataeans took the case before the council of Delphi, which made the Spartans remove it.",
+     "heldBy": "Speech Against Neaera, transmitted under the name of Demosthenes",
+     "url": "https://en.wikipedia.org/wiki/Serpent_Column"
+    }
+   ]
+  },
+  "citations": [
+   {
+    "title": "Constantinople, Hippodrome, Serpent Column",
+    "publisher": "Livius.org",
+    "url": "https://www.livius.org/articles/place/constantinople-istanbul/constantinople-photos/constantinople-hippodrome/constantinople-hippodrome-serpent-column/",
+    "supports": "Dedication, list of cities, move to Constantinople"
+   },
+   {
+    "title": "Serpent Column",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Serpent_Column",
+    "supports": "Later history, heads, inscription"
+   },
+   {
+    "title": "Herodotus, Histories (translation of G. C. Macaulay)",
+    "publisher": "ToposText",
+    "url": "https://topostext.org/work/22",
+    "supports": "Herodotus 9.81 on the offering"
+   },
+   {
+    "title": "Thucydides, The Peloponnesian War (translation of Richard Crawley)",
+    "publisher": "ToposText",
+    "url": "https://topostext.org/work/52",
+    "supports": "Thucydides 1.132 on the erased couplet"
+   }
+  ],
+  "imageUrl": null,
+  "textDateNote": ""
+ },
+ {
+  "id": "athenian-tribute-lists",
+  "label": "Athenian Tribute Lists",
+  "kind": "inscription",
+  "startYear": -454,
+  "endYear": -431,
+  "dateLabel": "454/3-432/1 BC (first and second stone)",
+  "dateBasis": "Each list names the officials of its year.",
+  "found": {
+   "label": "Acropolis of Athens and its slopes",
+   "lat": 37.9717,
+   "lon": 23.7261,
+   "certainty": "certain",
+   "note": "Broken into many pieces."
+  },
+  "foundYear": null,
+  "foundHow": "Scholars joined 184 fragments of the first stone and 73 of the second.",
+  "held": [
+   {
+    "label": "Epigraphical Museum, Athens",
+    "lat": 37.9886,
+    "lon": 23.7323,
+    "shelfmark": "EM 6870"
+   }
+  ],
+  "languages": [
+   "Ancient Greek"
+  ],
+  "scripts": [
+   "Greek (Attic)"
+  ],
+  "material": "Tall inscribed stone slabs",
+  "survivedBy": "The stones were smashed, but the pieces stayed on and around the Acropolis.",
+  "summary": "Every year Athens gave its goddess one sixtieth of the tribute paid by its allies, and carved the sums in stone. From these shares the income and the reach of the Athenian empire can be worked out, city by city.",
+  "surprise": "The first stone is about 3.8 m high, the most massive inscription of Athens.",
+  "journey": [
+   {
+    "year": -454,
+    "place": "Athens",
+    "lat": 37.9717,
+    "lon": 23.7261,
+    "what": "The league treasury comes from Delos to Athens, and the first list is cut.",
+    "url": "https://www.atticinscriptions.com/inscription/IGI3/259"
+   }
+  ],
+  "quote": {
+   "text": "were the first to be declared to the Thirty by the hellenotamiai",
+   "locator": "Heading of the first list; Greek words in brackets left out",
+   "translator": "Stephen Lambert and Robin Osborne",
+   "url": "https://www.atticinscriptions.com/inscription/IGI3/259"
+  },
+  "citations": [
+   {
+    "title": "IG I3 259: Athenian Tribute List, 454/3 BC",
+    "publisher": "Attic Inscriptions Online",
+    "url": "https://www.atticinscriptions.com/inscription/IGI3/259",
+    "supports": "Translation of the first list and commentary"
+   },
+   {
+    "title": "Athenian Tribute Lists",
+    "publisher": "ToposText",
+    "url": "https://topostext.org/work/32",
+    "supports": "The cities and their payments"
+   },
+   {
+    "title": "Delian League",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Delian_League",
+    "supports": "The league and its treasury"
+   }
+  ],
+  "dispute": null,
+  "imageUrl": null,
+  "textDateNote": "The record covers the first two stones. Later lists run down to 409 BC."
+ },
+ {
+  "id": "parian-marble",
+  "label": "Parian Marble",
+  "kind": "inscription",
+  "startYear": -264,
+  "endYear": -263,
+  "dateLabel": "264/263 BC",
+  "dateBasis": "The text counts all years back from 264/263 BC.",
+  "textDateNote": "The entries run from 1582/81 BC, in the age of myth, to 299/98 BC.",
+  "found": {
+   "label": "Paros",
+   "lat": 37.0846,
+   "lon": 25.1527,
+   "certainty": "probable",
+   "note": "The lower piece was found on Paros. The upper piece was probably bought in Smyrna."
+  },
+  "foundYear": 1897,
+  "foundHow": "The upper piece came to London in 1627 for the Earl of Arundel. The lower piece was found on Paros in 1897.",
+  "held": [
+   {
+    "label": "Ashmolean Museum, Oxford (upper piece)",
+    "lat": 51.7554,
+    "lon": -1.26
+   },
+   {
+    "label": "Archaeological Museum of Paros (lower piece)",
+    "lat": 37.0846,
+    "lon": 25.1527
+   }
+  ],
+  "languages": [
+   "Ancient Greek"
+  ],
+  "scripts": [
+   "Greek"
+  ],
+  "material": "Marble slab",
+  "survivedBy": "The top part was lost after it reached England. It is known only because John Selden had copied it and printed the text in 1628-1629.",
+  "summary": "A stone chronicle that lists kings, wars, poets and inventions with their distance in years from 264/263 BC. It treats the flood of Deucalion and the fall of Troy as dates like any other.",
+  "surprise": "It dates the capture of Troy to the very day of the month, in 1209/1208 BC.",
+  "journey": [
+   {
+    "year": -264,
+    "place": "Paros",
+    "lat": 37.0846,
+    "lon": 25.1527,
+    "what": "The chronicle is composed and carved.",
+    "url": "http://www.digitalmarmorparium.org/"
+   },
+   {
+    "year": 1627,
+    "place": "London",
+    "lat": 51.5108,
+    "lon": -0.1147,
+    "what": "The upper piece reaches the palace of the Earl of Arundel.",
+    "url": "http://www.digitalmarmorparium.org/"
+   },
+   {
+    "year": 1667,
+    "place": "Oxford",
+    "lat": 51.7554,
+    "lon": -1.26,
+    "what": "Given to the university.",
+    "url": "https://en.wikipedia.org/wiki/Parian_Chronicle"
+   },
+   {
+    "year": 1897,
+    "place": "Paros",
+    "lat": 37.0846,
+    "lon": 25.1527,
+    "what": "The lower piece is found.",
+    "url": "http://www.digitalmarmorparium.org/"
+   }
+  ],
+  "quote": {
+   "text": "the Athenians fought at Marathon against the Persians",
+   "locator": "Entry 50",
+   "translator": "Gillian Newing",
+   "url": "https://topostext.org/work/119"
+  },
+  "citations": [
+   {
+    "title": "Digital Marmor Parium",
+    "publisher": "Digital Marmor Parium",
+    "url": "http://www.digitalmarmorparium.org/",
+    "supports": "Pieces, find, purchase, museums"
+   },
+   {
+    "title": "Marmor Parium, translated by Gillian Newing",
+    "publisher": "ToposText",
+    "url": "https://topostext.org/work/119",
+    "supports": "The entries"
+   },
+   {
+    "title": "Time in the Parian Marble",
+    "publisher": "Center for Hellenic Studies, Harvard",
+    "url": "https://www-current.chs.harvard.edu/chapter/5-time-in-the-parian-marble/",
+    "supports": "How the chronicle counts time"
+   },
+   {
+    "title": "Parian Chronicle",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Parian_Chronicle",
+    "supports": "Range of dates and gift to Oxford"
+   }
+  ],
+  "dispute": null,
+  "imageUrl": null
+ },
+ {
+  "id": "constitution-of-the-athenians-papyrus",
+  "label": "Constitution of the Athenians Papyrus",
+  "kind": "manuscript",
+  "startYear": 79,
+  "endYear": 105,
+  "dateLabel": "c. AD 100 (this copy)",
+  "dateBasis": "The front carries farm accounts of AD 78-79; the text on the back is later. The British Library catalogue puts it at about AD 100.",
+  "textDateNote": "The work itself was written in the 320s BC, more than four centuries before this copy.",
+  "found": {
+   "label": "Region of Hermopolis, Egypt",
+   "lat": 27.7814,
+   "lon": 30.8039,
+   "certainty": "possible",
+   "note": "The accounts on the front concern an estate near Hermopolis. The purchase stories name different places."
+  },
+  "foundYear": 1890,
+  "foundHow": "Bought in Egypt for the British Museum. The catalogue says three rolls came in April 1890 and a fourth in July 1890; an older printed catalogue has the papyrus under 1889.",
+  "held": [
+   {
+    "label": "British Library, London",
+    "lat": 51.5294,
+    "lon": -0.1269,
+    "shelfmark": "Papyrus 131"
+   }
+  ],
+  "languages": [
+   "Ancient Greek"
+  ],
+  "scripts": [
+   "Greek"
+  ],
+  "material": "Four papyrus rolls, reused",
+  "survivedBy": "Four hands copied it on the back of old farm accounts, and by the purchase stories the rolls then lay in a dry Egyptian tomb.",
+  "summary": "The only nearly complete copy of a lost work from the school of Aristotle on how Athens was governed. It gives a history of the city's constitution from its beginnings and then describes its offices and courts.",
+  "surprise": "The other side of the rolls is the bookkeeping of a farm, day by day.",
+  "journey": [
+   {
+    "year": 78,
+    "place": "Hermopolite district, Egypt",
+    "lat": 27.7814,
+    "lon": 30.8039,
+    "what": "Didymus, son of Aspasius, writes farm accounts on the front.",
+    "url": "https://searcharchives.bl.uk/catalog/040-002104511"
+   },
+   {
+    "year": 1890,
+    "place": "London",
+    "lat": 51.5294,
+    "lon": -0.1269,
+    "what": "The rolls are bought for the British Museum.",
+    "url": "https://searcharchives.bl.uk/catalog/040-002104511"
+   },
+   {
+    "year": 1891,
+    "place": "London",
+    "lat": 51.5294,
+    "lon": -0.1269,
+    "what": "F. G. Kenyon publishes the text.",
+    "url": "https://searcharchives.bl.uk/catalog/040-002104511"
+   }
+  ],
+  "dispute": {
+   "question": "Who wrote the work?",
+   "positions": [
+    {
+     "claim": "Aristotle himself, since Athens was the most important case and he lived there at the time",
+     "heldBy": "A case set out by Wikipedia, which names no scholar for it",
+     "url": "https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Aristotle)"
+    },
+    {
+     "claim": "Not Aristotle: one or more of his students wrote it, perhaps under his guidance",
+     "heldBy": "Scholars who doubt his authorship, whom Wikipedia does not name",
+     "url": "https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Aristotle)"
+    }
+   ]
+  },
+  "citations": [
+   {
+    "title": "Papyrus 131, catalogue record",
+    "publisher": "British Library",
+    "url": "https://searcharchives.bl.uk/catalog/040-002104511",
+    "supports": "Contents, date, hands, purchase"
+   },
+   {
+    "title": "The Papyrus of Aristotle's Constitution of the Athenians: Provenance Questions",
+    "publisher": "Brent Nongbri, Variant Readings",
+    "url": "https://brentnongbri.com/2019/01/01/the-papyrus-of-aristotles-constitution-of-the-athenians-provenance-questions/",
+    "supports": "The rival stories of where it was found"
+   },
+   {
+    "title": "Constitution of the Athenians (Aristotle)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Aristotle)",
+    "supports": "Authorship and the leaves in Berlin"
+   }
+  ],
+  "imageUrl": null,
+  "quote": null
+ },
+ {
+  "id": "venetus-a",
+  "label": "Venetus A (Iliad)",
+  "kind": "manuscript",
+  "startYear": 950,
+  "endYear": 1000,
+  "dateLabel": "mid to late 10th century",
+  "dateBasis": "Handwriting.",
+  "textDateNote": "The Iliad is usually placed in the 8th or 7th century BC. The notes in the margin go back in part to Aristarchus of Alexandria.",
+  "found": {
+   "label": "Constantinople (Istanbul)",
+   "lat": 41.0136,
+   "lon": 28.955,
+   "certainty": "probable",
+   "note": "Place where it was written."
+  },
+  "foundYear": null,
+  "foundHow": "A few scholars used it in Venice about 1480 to 1550. Then it was largely forgotten until Villoison published the text and its notes in 1788.",
+  "held": [
+   {
+    "label": "Biblioteca Marciana, Venice",
+    "lat": 45.4333,
+    "lon": 12.3392,
+    "shelfmark": "Gr. Z. 454 (= 822)"
+   }
+  ],
+  "languages": [
+   "Ancient Greek"
+  ],
+  "scripts": [
+   "Greek minuscule"
+  ],
+  "material": "Parchment, 327 leaves",
+  "survivedBy": "Cardinal Bessarion collected Greek books to save them after the fall of Constantinople and gave them to Venice. This one seems to have arrived there after his death.",
+  "summary": "The oldest complete copy of the Iliad, with thick margins of ancient commentary. The notes keep readings and arguments of the scholars of Alexandria whose own books are gone.",
+  "surprise": "It also holds summaries of lost poems about the rest of the Trojan War, and is by far the best source for most of them.",
+  "journey": [
+   {
+    "year": 975,
+    "place": "Constantinople",
+    "lat": 41.0136,
+    "lon": 28.955,
+    "what": "Written. The year is a rough middle value.",
+    "url": "https://chs.harvard.edu/wp-content/uploads/2021/02/Recapturing_Homeric_Legacy.pdf"
+   },
+   {
+    "year": 1468,
+    "place": "Rome",
+    "lat": 41.9,
+    "lon": 12.5,
+    "what": "Cardinal Bessarion gives his library to Venice. This book is not in the list made then and seems to have come to Venice after his death.",
+    "url": "https://chs.harvard.edu/wp-content/uploads/2021/02/Recapturing_Homeric_Legacy.pdf"
+   },
+   {
+    "year": 1788,
+    "place": "Venice",
+    "lat": 45.4333,
+    "lon": 12.3392,
+    "what": "Villoison publishes the text and the notes.",
+    "url": "https://en.wikipedia.org/wiki/Venetus_A"
+   },
+   {
+    "year": 2007,
+    "place": "Venice",
+    "lat": 45.4333,
+    "lon": 12.3392,
+    "what": "Photographed page by page for free use online.",
+    "url": "https://en.wikipedia.org/wiki/Venetus_A"
+   }
+  ],
+  "quote": {
+   "text": "famed for its walls",
+   "locator": "Iliad 2.646, on Gortyn; the translation is not made from this book alone",
+   "translator": "A. T. Murray",
+   "url": "https://topostext.org/work/2"
+  },
+  "dispute": {
+   "question": "When was it written?",
+   "positions": [
+    {
+     "claim": "In the middle or second half of the 10th century",
+     "heldBy": "Center for Hellenic Studies volume on the manuscript",
+     "url": "https://chs.harvard.edu/wp-content/uploads/2021/02/Recapturing_Homeric_Legacy.pdf"
+    },
+    {
+     "claim": "In the 9th century",
+     "heldBy": "LMU Munich, in a short page for the public that also puts the notes in the 12th and 13th centuries",
+     "url": "https://www.lmu.de/crossculturalphilology/en/discover-philology/game-script-challenge/challenge-14/solution-challenge-14/"
+    }
+   ]
+  },
+  "citations": [
+   {
+    "title": "Recapturing a Homeric Legacy (ed. Casey Due)",
+    "publisher": "Center for Hellenic Studies, Harvard",
+    "url": "https://chs.harvard.edu/wp-content/uploads/2021/02/Recapturing_Homeric_Legacy.pdf",
+    "supports": "Date, origin, Bessarion, restoration"
+   },
+   {
+    "title": "Venetus A",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Venetus_A",
+    "supports": "Contents, notes, epic cycle, publication"
+   },
+   {
+    "title": "Solution: Codex Venetus A",
+    "publisher": "LMU Munich",
+    "url": "https://www.lmu.de/crossculturalphilology/en/discover-philology/game-script-challenge/challenge-14/solution-challenge-14/",
+    "supports": "The notes and the library of Alexandria"
+   }
+  ],
+  "imageUrl": null
+ },
+ {
+  "id": "brothers-poem-papyrus",
+  "label": "Brothers Poem Papyrus",
+  "kind": "manuscript",
+  "startYear": 1,
+  "endYear": 300,
+  "dateLabel": "1st to 3rd century AD (this copy)",
+  "dateBasis": "Radiocarbon date between the 1st and 3rd centuries; the handwriting suggests the 3rd.",
+  "textDateNote": "Sappho lived around 600 BC.",
+  "found": {
+   "label": "Egypt, exact place unknown",
+   "lat": 30.0444,
+   "lon": 31.2357,
+   "certainty": "uncertain",
+   "note": "The point only marks Egypt. No findspot is documented."
+  },
+  "foundYear": null,
+  "foundHow": "Made public by Dirk Obbink in January 2014. The accounts given of its origin have been withdrawn or rejected.",
+  "held": [
+   {
+    "label": "In police custody since 2022, last reported in London",
+    "lat": 51.5085,
+    "lon": -0.139
+   }
+  ],
+  "languages": [
+   "Ancient Greek (Aeolic dialect)"
+  ],
+  "scripts": [
+   "Greek"
+  ],
+  "material": "Papyrus",
+  "survivedBy": "It was torn up and reused as stiffening, perhaps for a book cover.",
+  "summary": "Five stanzas by Sappho about her brothers Charaxos and Larichos, unknown until 2014, with part of a second poem to Aphrodite. The poem is usually accepted as hers, but the papyrus has become a case study in hidden provenance.",
+  "surprise": "Before 2014 the names of her brothers were known only from other writers. This is the only text under her name that has two of them.",
+  "journey": [
+   {
+    "year": 2014,
+    "place": "Oxford",
+    "lat": 51.752,
+    "lon": -1.2577,
+    "what": "Dirk Obbink makes the find public.",
+    "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+   },
+   {
+    "year": 2022,
+    "place": "London",
+    "lat": 51.5085,
+    "lon": -0.139,
+    "what": "Police take the papyrus from storage at Christie's. The place is assumed from the auction house.",
+    "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+   }
+  ],
+  "dispute": {
+   "question": "Where does the papyrus come from?",
+   "positions": [
+    {
+     "claim": "From the Robinson papyri sold at Christie's in 2011",
+     "heldBy": "Dirk Obbink, in an account of 2015 that the editors of the volume retracted",
+     "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+    },
+    {
+     "claim": "From the family collection of the Turkish dealer Yakup Eksioglu",
+     "heldBy": "Eksioglu himself; Theodore Nash thinks a link to him almost certain, while Hyland rejects the story of an old family collection",
+     "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+    },
+    {
+     "claim": "The accounts of 2014 and 2015 were made up to hide an undocumented origin.",
+     "heldBy": "Michael Sampson",
+     "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+    },
+    {
+     "claim": "It was probably smuggled out of Egypt about 2011.",
+     "heldBy": "Suggested by Hyland, and held by Roberta Mazza",
+     "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+    }
+   ]
+  },
+  "citations": [
+   {
+    "title": "Brothers Poem",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Brothers_Poem",
+    "supports": "Text, date, content, provenance debate"
+   },
+   {
+    "title": "Sappho's new poems and their discovery",
+    "publisher": "Live Science",
+    "url": "https://www.livescience.com/49543-sappho-new-poems-discovery.html",
+    "supports": "The announcement and the names of the brothers"
+   }
+  ],
+  "imageUrl": null,
+  "quote": null
  }
 ]

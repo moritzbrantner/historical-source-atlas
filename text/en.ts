@@ -1,4 +1,11 @@
-import type { Agreement, LinkStrength, LinkType } from "../lib/records";
+import type {
+  Agreement,
+  LinkStrength,
+  LinkType,
+  RelationStrength,
+  RelationType,
+} from "../lib/records";
+import type { RecordKind } from "../lib/relations";
 import type { WitnessGroup } from "../lib/variants";
 import type { DatingSchool } from "../lib/papyri";
 
@@ -10,6 +17,8 @@ export const en = {
   nav: {
     web: "Web of links",
     sources: "Sources",
+    subjects: "People and places",
+    connections: "Connections",
     infographics: "Infographics",
     method: "Method",
     main: "Main",
@@ -40,8 +49,7 @@ export const en = {
     legend: ["they disagree", "shared event, person, text or history", "similar in kind"],
     arcLabel: "Arc diagram of the sources in order of age, with their links",
     mapLabel: "Map of the places where the sources were found, with their links",
-    offMap:
-      "The Dresden Codex, from Mexico, lies off this map. Dots that would cover each other stand a little apart.",
+    offMap: "The Americas lie off this map. Dots that would cover each other stand a little apart.",
     threadHint: "Select a source name for its dates, disputes and travels.",
     openSource: "Open its page",
     noLinks: "No link here passed the filter.",
@@ -93,7 +101,106 @@ export const en = {
     none: "No source matches. Try a shorter word.",
     mapLabel: "Map of the places where these sources were found",
   },
+  subjects: {
+    title: "People, places, buildings and events",
+    lead: "Who the sources speak of, where they come from and what they tell. Each entry leads back to the sources behind it.",
+    search: "Search",
+    searchPlaceholder: "Darius, temple, Phoenicians",
+    kind: "Kind",
+    allKinds: "All kinds",
+    kinds: {
+      person: "Persons",
+      people: "Peoples and states",
+      place: "Places",
+      building: "Buildings",
+      event: "Events",
+    } as Record<string, string>,
+    timeline: "Timeline",
+    map: "Map",
+    results: (count: number, total: number) =>
+      count === total ? `${total} entries` : `${count} of ${total} entries`,
+    none: "No entry matches. Try a shorter word.",
+    mapLabel: "Map of these people, places, buildings and events",
+  },
+  subject: {
+    kinds: {
+      source: "Source",
+      person: "Person",
+      people: "People or state",
+      place: "Place",
+      building: "Building",
+      event: "Event",
+    } satisfies Record<RecordKind, string>,
+    also: "Also called",
+    date: "Date",
+    basis: "Known from",
+    where: "Where",
+    map: "On the map",
+    mapLabel: (label: string) => `Map of ${label} and the places joined to it`,
+    connections: (count: number) => `${count} ${count === 1 ? "connection" : "connections"}`,
+    chain: "Find a chain from here to something else",
+    around: (label: string) => `What is joined to ${label}`,
+    more: (count: number) => `${count} more in the list`,
+  },
+  relations: {
+    evidence: "See the evidence",
+    /** Read from the left record, then from the right one. */
+    types: {
+      names: ["Names", "Named in"],
+      depicts: ["Shows", "Shown on"],
+      "tells-of": ["Tells of", "Told in"],
+      "made-by": ["Made or written by", "Made or wrote"],
+      "made-for": ["Made for", "Ordered or owned"],
+      "made-in": ["Made in", "Made here"],
+      "found-in": ["Found in", "Found here"],
+      "kept-in": ["Kept in", "Kept here, now or once"],
+      "found-by": ["Found by", "Found"],
+      "read-by": ["Read or edited by", "Read or edited"],
+      "belonged-to": ["Belonged to", "Among them"],
+      ruled: ["Ruled", "Ruled by"],
+      "lived-in": ["Lived in", "Lived here"],
+      built: ["Built or founded", "Built or founded by"],
+      destroyed: ["Destroyed or damaged", "Destroyed or damaged by"],
+      conquered: ["Conquered", "Conquered by"],
+      "took-part-in": ["Took part in", "Took part"],
+      "happened-at": ["Happened at", "Happened here"],
+      "led-to": ["Led to", "Came out of"],
+      "lies-in": ["Lies in", "Holds"],
+      "family-of": ["Family", "Family"],
+      taught: ["Taught", "Taught by"],
+      met: ["Met or dealt with", "Met or dealt with"],
+      fought: ["Fought", "Fought"],
+      influenced: ["Influenced", "Influenced by"],
+      "wrote-about": ["Wrote about", "Written about by"],
+      explored: ["Explored", "Explored by"],
+      "worshipped-at": ["Worshipped at", "Worshipped here"],
+    } satisfies Record<RelationType, readonly [string, string]>,
+    strengths: {
+      documented: "Documented",
+      "scholarly-inference": "Inferred by scholars",
+      tradition: "Told by tradition",
+    } satisfies Record<RelationStrength, string>,
+  },
+  connections: {
+    title: "How is one thing connected to another?",
+    lead: "Choose any two records. The chain between them uses only connections that a cited page supports, and goes around the busiest records where it can.",
+    from: "From",
+    to: "To",
+    find: "Name of a person, place or source",
+    examples: "Try",
+    none: "No chain joins these two yet.",
+    same: "Choose two different records.",
+    steps: (count: number) => `${count} ${count === 1 ? "step" : "steps"}`,
+    label: (from: string, to: string) => `From ${from} to ${to}`,
+    swap: "Swap",
+    around: "Select a name to start from there.",
+    open: "Open its page",
+  },
   source: {
+    subjects: (count: number) =>
+      count === 1
+        ? "1 person, place or event"
+        : `${count} connections to people, places and events`,
     date: "Date",
     basis: "Known from",
     textDate: "Text and object",
@@ -311,7 +418,11 @@ export const en = {
     notes: [
       [
         "What was checked",
-        "A second reviewer opened the cited pages and tried to refute the links, quotations and main facts. Seven links were dropped and others were weakened. Both rounds were done by AI agents, not by historians. “A comparison only” means the similarity is ours and proves no contact.",
+        "A second reviewer opened the cited pages and tried to refute the links, quotations and main facts. Links and relations that a page did not support were dropped or weakened. Both rounds were done by AI agents, not by historians. “A comparison only” means the similarity is ours and proves no contact.",
+      ],
+      [
+        "People, places and what joins them",
+        "More than half of these connections rest on a Wikipedia page, because many museums refuse automated readers. The check shows that the cited page says it, not that the literature behind it agrees. “Told by tradition” marks what only later or religious texts tell. Entries are being added region by region, so a missing name says nothing about its importance.",
       ],
       [
         "How sources were chosen",
@@ -336,8 +447,9 @@ export const en = {
     ] as const,
     review: "What the review changed",
     reviewBody:
-      "The review log lists every link that was dropped or weakened, with the reason. A second file lists 26 mistakes in the first version of this atlas that this one corrects.",
-    reviewLog: "Review log",
+      "The review logs list what was dropped, weakened or corrected, with the reason. Another file lists 26 mistakes in the first version of this atlas that this one corrects.",
+    reviewLog: "Review of the links",
+    subjectLog: "Review of people and places",
     corrections: "Corrections",
   },
   theme: { label: "Theme", light: "Light", dark: "Dark" },

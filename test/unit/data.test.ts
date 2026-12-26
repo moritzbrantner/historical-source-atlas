@@ -5,13 +5,17 @@ import {
   centuries,
   links,
   papyri,
+  relations,
   scrolls,
   sources,
+  subjectKinds,
+  subjects,
   tellings,
   threads,
   variants,
   works,
 } from "../../lib/records";
+import { type RecordKind, relationRules, symmetric } from "../../lib/relations";
 import { infographicSlugs } from "../../lib/site";
 import { t } from "../../lib/text";
 
@@ -97,6 +101,76 @@ describe("links", () => {
       for (const id of thread.links) expect(known.has(id)).toBe(true);
     }
   });
+});
+
+describe("persons, peoples, places, buildings and events", () => {
+  test("have addresses that no source has", () => {
+    unique([...ids, ...subjects.map(({ id }) => id)]);
+    for (const { id } of subjects) expect(id).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
+  });
+
+  test("are complete and name their evidence", () => {
+    for (const subject of subjects) {
+      const { point, dispute, citations } = subject;
+      expect(subjectKinds).toContain(subject.kind);
+      range(subject.startYear, subject.endYear);
+      for (const text of [subject.label, subject.dateLabel, subject.summary, point.label]) {
+        expect(text.trim()).not.toBe("");
+      }
+      expect(Math.abs(point.lat)).toBeLessThanOrEqual(90);
+      expect(Math.abs(point.lon)).toBeLessThanOrEqual(180);
+      expect(["certain", "probable", "possible", "uncertain"]).toContain(point.certainty);
+      expect(citations.length).toBeGreaterThan(0);
+      citations.forEach(({ url }) => web(url));
+      if (dispute) {
+        expect(dispute.positions.length).toBeGreaterThan(1);
+        dispute.positions.forEach(({ url }) => web(url));
+      }
+    }
+  });
+
+  test("are each joined to something", () => {
+    const joined = new Set(relations.flatMap(({ from, to }) => [from, to]));
+    expect(subjects.filter(({ id }) => !joined.has(id)).map(({ id }) => id)).toEqual([]);
+  });
+});
+
+describe("relations", () => {
+  const kinds = new Map<string, RecordKind>([
+    ...ids.map((id) => [id, "source"] as const),
+    ...subjects.map(({ id, kind }) => [id, kind] as const),
+  ]);
+
+  test("join two known records of the right kinds", () => {
+    const wrong = relations.filter(({ from, type, to }) => {
+      const [left, right]: readonly (readonly RecordKind[])[] = relationRules[type];
+      return from === to || !left!.includes(kinds.get(from)!) || !right!.includes(kinds.get(to)!);
+    });
+    expect(wrong.map(({ from, type, to }) => `${from} ${type} ${to}`)).toEqual([]);
+  });
+
+  test("are told once", () => {
+    unique(
+      relations.map(({ from, type, to }) =>
+        [...(symmetric.has(type) ? [from, to].toSorted() : [from, to]), type].join(" "),
+      ),
+    );
+  });
+
+  test("say what they rest on", () => {
+    for (const relation of relations) {
+      web(relation.url);
+      range(relation.startYear, relation.endYear);
+      expect(relation.explanation.trim()).not.toBe("");
+      expect(relation.evidence.trim()).not.toBe("");
+      expect(t.relations.strengths[relation.strength]).toBeDefined();
+    }
+  });
+});
+
+test("the method page is right about how much rests on Wikipedia", () => {
+  const share = relations.filter(({ url }) => url.includes("wikipedia.org")).length;
+  expect(share / relations.length).toBeGreaterThan(0.5);
 });
 
 test("rival tellings name known sources", () => {
@@ -202,13 +276,26 @@ test("thirteen canon lists give each book a known status", () => {
 });
 
 test("no working note of the research is shown to visitors", () => {
-  const all = JSON.stringify([sources, links, tellings, works, papyri, scrolls, variants, canon]);
+  const all = JSON.stringify([
+    sources,
+    subjects,
+    relations,
+    links,
+    tellings,
+    works,
+    papyri,
+    scrolls,
+    variants,
+    canon,
+  ]);
   expect(all.match(/.{40}(?:pages? (?:I )?opened|not opened|\[\d+\]").{20}/)).toBeNull();
 });
 
 test("every address in the data is a web address", () => {
   const all = addresses([
     sources,
+    subjects,
+    relations,
     links,
     tellings,
     works,

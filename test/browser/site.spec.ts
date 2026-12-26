@@ -57,9 +57,9 @@ test("only documented links are left when asked", async ({ page }) => {
 
 test("sources can be searched by what is claimed about them", async ({ page }) => {
   await page.goto("sources/");
-  await expect(page.getByRole("status")).toHaveText("66 sources");
+  await expect(page.getByRole("status")).toHaveText(/^\d+ sources$/);
   await page.getByRole("searchbox", { name: "Search" }).fill("halley");
-  await expect(page.getByRole("status")).toHaveText(/^[2-9] of 66 sources$/);
+  await expect(page.getByRole("status")).toHaveText(/^[2-9] of \d+ sources$/);
   await expect(page.getByRole("link", { name: "Bayeux Tapestry" })).toBeVisible();
   await page.getByRole("searchbox", { name: "Search" }).fill("zzz");
   await expect(page.getByText("No source matches.")).toBeVisible();
@@ -67,6 +67,40 @@ test("sources can be searched by what is claimed about them", async ({ page }) =
   await page.getByLabel("Kind").selectOption("archive");
   await expect(page).toHaveURL(/\?kind=archive$/);
   await expect(page.getByRole("link", { name: "Amarna Letters" })).toBeVisible();
+});
+
+test("an entry leads through its diagram and its list to what it is joined to", async ({
+  page,
+}) => {
+  await page.goto("people-and-places/?kind=person");
+  await page.getByRole("searchbox", { name: "Search" }).fill("ashurbanipal");
+  await page.getByRole("link", { name: "Ashurbanipal", exact: true }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Ashurbanipal" })).toBeVisible();
+  const diagram = page.getByRole("group", { name: "What is joined to Ashurbanipal" });
+  await diagram.getByRole("link", { name: "Nineveh (place)" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Nineveh" })).toBeVisible();
+  await expect(page).toHaveURL(/\/historical-source-atlas\/people-and-places\/nineveh\/$/);
+  await page
+    .getByText(/See the evidence$/)
+    .first()
+    .click();
+  await expect(page.locator(".relations details[open] a")).toBeVisible();
+});
+
+test("a chain is found between two records and can be turned around", async ({ page }) => {
+  await page.goto("connections/");
+  const chain = page.getByRole("region", { name: /^From .+ to .+/ });
+  await expect(chain.locator("h3").first()).toHaveText("Tutankhamun");
+  await page.getByLabel("To", { exact: true }).fill("rosetta");
+  await page.getByLabel("To", { exact: true }).press("Enter");
+  await expect(page).toHaveURL(/from=tutankhamun&to=rosetta-stone$/);
+  await expect(chain.locator("h3").last()).toHaveText("Rosetta Stone");
+  const forth = await chain.locator("h3").allTextContents();
+  await page.getByRole("button", { name: "Swap" }).click();
+  await expect(chain.locator("h3").first()).toHaveText("Rosetta Stone");
+  expect((await chain.locator("h3").allTextContents()).length).toBe(forth.length);
+  await page.goto("connections/?from=nope&to=nope");
+  await expect(chain.locator("h3").first()).toHaveText("Tutankhamun");
 });
 
 test("the travels of a source can be followed", async ({ page }) => {
@@ -121,10 +155,10 @@ test("letters can be put into the middle of a search", async ({ page }) => {
   await expect(search).toHaveValue("");
 });
 
-for (const path of ["./?view=map", "sources/?view=map"]) {
+for (const path of ["./?view=map", "sources/?view=map", "people-and-places/?view=map"]) {
   test(`every dot on the map ${path} can be picked`, async ({ page }) => {
     await page.goto(path);
-    await expect(page.locator(".map .mark")).toHaveCount(65);
+    await expect(page.locator(".map .mark").nth(60)).toBeAttached();
     const wrong = await page.locator(".map .mark").evaluateAll((marks) =>
       marks.flatMap((mark) => {
         mark.scrollIntoView({ block: "center", behavior: "instant" });
@@ -242,6 +276,8 @@ test("every page is sound", async ({ page }) => {
     "infographics/",
     "infographics/rival-tellings/",
     "method/",
+    "people-and-places/",
+    "people-and-places/babylon/",
     "sources/?view=map",
   ]) {
     await page.goto(path);

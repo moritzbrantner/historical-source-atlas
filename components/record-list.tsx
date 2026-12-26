@@ -10,41 +10,45 @@ import { useRouter } from "next/navigation";
 import { useEffect, useId, useState } from "react";
 
 import { WithQuery, oneOf, setQuery } from "../lib/query";
-import type { SourceCard } from "../lib/atlas";
-import { sourceHref } from "../lib/site";
+import type { Card } from "../lib/atlas";
+import { sourceHref, subjectHref } from "../lib/site";
 import { t } from "../lib/text";
-import { years } from "../lib/years";
+import { span, year } from "../lib/years";
 import { LinkMap } from "./link-map";
 import { Choice, useWidth } from "./parts";
 
-type Props = { sources: readonly SourceCard[] };
+/** `section` names the interface text of the list. */
+type Props = { records: readonly Card[]; section: "sources" | "subjects" };
 
-const first = -2700;
+const first = -3300;
 const last = 2000;
-const at = (year: number) => ((year - first) / (last - first)) * 100;
-const ticks = [-2000, -1000, 1, 1000];
+/** Older records start at the left edge. */
+const at = (value: number) => ((Math.max(first, value) - first) / (last - first)) * 100;
+const ticks = [-3000, -2000, -1000, 1, 1000];
 
-export function SourceList(props: Props) {
+export function RecordList(props: Props) {
   return <WithQuery>{(query) => <List {...props} query={query} />}</WithQuery>;
 }
 
-function List({ sources, query }: Props & { query: URLSearchParams }) {
+function List({ records, section, query }: Props & { query: URLSearchParams }) {
+  const text = t[section];
+  const href = section === "sources" ? sourceHref : subjectHref;
   const search = useId();
   const router = useRouter();
   const [space, width] = useWidth<HTMLDivElement>();
-  const kinds = [...new Set(sources.map(({ kind }) => kind))].sort();
+  const kinds = [...new Set(records.map(({ kind }) => kind))].sort();
   const kind = oneOf(["all", ...kinds], query.get("kind"), "all");
   const view = oneOf(["timeline", "map"], query.get("view"), "timeline");
-  const text = query.get("q") ?? "";
+  const asked = query.get("q") ?? "";
   // The address follows a moment after the typing; the field itself must not wait for it.
-  const [typed, setTyped] = useState(text);
+  const [typed, setTyped] = useState(asked);
   useEffect(() => {
     setTyped(new URLSearchParams(window.location.search).get("q") ?? "");
-  }, [text]);
-  const words = text.toLowerCase().split(/\s+/).filter(Boolean);
-  const found = sources.filter(
-    (source) =>
-      (kind === "all" || source.kind === kind) && words.every((word) => source.text.includes(word)),
+  }, [asked]);
+  const words = asked.toLowerCase().split(/\s+/).filter(Boolean);
+  const found = records.filter(
+    (record) =>
+      (kind === "all" || record.kind === kind) && words.every((word) => record.text.includes(word)),
   );
   const lit = new Set(found.map(({ id }) => id));
 
@@ -52,12 +56,12 @@ function List({ sources, query }: Props & { query: URLSearchParams }) {
     <section className="band">
       <div className="controls">
         <div className="control" role="search">
-          <label htmlFor={search}>{t.sources.search}</label>
+          <label htmlFor={search}>{text.search}</label>
           <Input
             id={search}
             type="search"
             value={typed}
-            placeholder={t.sources.searchPlaceholder}
+            placeholder={text.searchPlaceholder}
             onChange={(event) => {
               setTyped(event.target.value);
               setQuery({ q: event.target.value }, "replace");
@@ -65,17 +69,17 @@ function List({ sources, query }: Props & { query: URLSearchParams }) {
           />
         </div>
         <label className="control">
-          {t.sources.kind}
+          {text.kind}
           <NativeSelect
             value={kind}
             onChange={(event) =>
               setQuery({ kind: event.target.value === "all" ? undefined : event.target.value })
             }
           >
-            <NativeSelectOption value="all">{t.sources.allKinds}</NativeSelectOption>
+            <NativeSelectOption value="all">{text.allKinds}</NativeSelectOption>
             {kinds.map((value) => (
               <NativeSelectOption key={value} value={value}>
-                {t.sources.kinds[value]}
+                {text.kinds[value]}
               </NativeSelectOption>
             ))}
           </NativeSelect>
@@ -83,24 +87,24 @@ function List({ sources, query }: Props & { query: URLSearchParams }) {
         <Choice
           label={t.web.view}
           options={[
-            { value: "timeline", label: t.sources.timeline },
-            { value: "map", label: t.sources.map },
+            { value: "timeline", label: text.timeline },
+            { value: "map", label: text.map },
           ]}
           value={view}
           onPick={(next) => setQuery({ view: next === "map" ? "map" : undefined })}
         />
-        <p role="status">{t.sources.results(found.length, sources.length)}</p>
+        <p role="status">{text.results(found.length, records.length)}</p>
       </div>
-      {found.length === 0 && <p>{t.sources.none}</p>}
+      {found.length === 0 && <p>{text.none}</p>}
       <div ref={space} className={view === "map" ? "chart-space stage-map dark" : undefined}>
         {view === "map" && width !== null && (
           <LinkMap
             width={width}
-            sources={sources}
+            sources={records}
             links={[]}
             lit={lit}
-            label={t.sources.mapLabel}
-            onPick={(id) => router.push(sourceHref(id))}
+            label={text.mapLabel}
+            onPick={(id) => router.push(href(id))}
           />
         )}
       </div>
@@ -109,32 +113,39 @@ function List({ sources, query }: Props & { query: URLSearchParams }) {
           <div className="time-axis" aria-hidden="true">
             {ticks.map((tick) => (
               <span key={tick} style={{ left: `${at(tick)}%` }}>
-                {tick === 1 ? t.gap.ad1 : years(tick, tick)}
+                {tick === 1 ? t.gap.ad1 : year(tick)}
               </span>
             ))}
           </div>
           <ol>
-            {found.map((source) => (
-              <li key={source.id}>
-                <Link href={sourceHref(source.id)}>{source.label}</Link>
-                <span className="track" data-tip={source.dateLabel}>
+            {found.map((record) => (
+              <li key={record.id}>
+                <Link href={href(record.id)}>{record.label}</Link>
+                <span className="track" data-tip={record.dateLabel}>
                   {ticks.map((tick) => (
                     <i key={tick} className="rule" style={{ left: `${at(tick)}%` }} />
                   ))}
-                  <i
-                    className="bar"
-                    style={{
-                      left: `${at(source.startYear)}%`,
-                      width: `max(8px, ${at(source.endYear) - at(source.startYear)}%)`,
-                    }}
-                  />
+                  <Bar {...record} />
                 </span>
-                <span className="quiet">{years(source.startYear, source.endYear)}</span>
+                <span className="quiet">{span(record.startYear, record.endYear)}</span>
               </li>
             ))}
           </ol>
         </div>
       )}
     </section>
+  );
+}
+
+/** A record without an end still stands, is still lived in, or its end is not known. */
+function Bar({ startYear, endYear }: Card) {
+  if (startYear === null && endYear === null) return null;
+  const from = at(startYear ?? endYear!);
+  const width = endYear === null ? 0 : at(endYear) - from;
+  return (
+    <i
+      className={startYear !== null && endYear !== null ? "bar" : "bar open"}
+      style={{ left: `${from}%`, width: `max(8px, ${width}%)` }}
+    />
   );
 }

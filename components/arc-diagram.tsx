@@ -1,6 +1,7 @@
 "use client";
 
 import type { LinkRecord } from "../lib/records";
+import { apart } from "../lib/dots";
 import { t } from "../lib/text";
 import { linkColour, shortLabel } from "../lib/web";
 import type { WebSource } from "./web-of-links";
@@ -15,10 +16,13 @@ type Props = {
   onPick: (id: string) => void;
 };
 
-/** Sources in order of age on one line, joined by arcs. Narrow screens turn it on its side. */
+/**
+ * Sources in order of age on one line, joined by arcs. Narrow screens turn it on its side.
+ * There are too many to name them all, so the unlit ones have their names in the tooltip.
+ */
 export function ArcDiagram({ width, sources, links, active, lit, onPick }: Props) {
   const wide = width >= 1000;
-  const step = wide ? (width - 60) / sources.length : 24;
+  const step = wide ? (width - 60) / sources.length : 11;
   const margin = 178;
   const index = new Map(sources.map((source, i) => [source.id, i]));
   const position = (id: string) => (wide ? 46 : 14) + step * (index.get(id)! + 0.5);
@@ -27,6 +31,14 @@ export function ArcDiagram({ width, sources, links, active, lit, onPick }: Props
   const base = wide ? Math.min(400, width * 0.33) : margin + 8;
   const height = wide ? base + 190 : sources.length * step + 28;
   const room = wide ? base - 8 : width - margin - 18;
+
+  const named = sources.filter(({ id }) => lit.has(id));
+  const places = apart(
+    named.map(({ id }) => position(id)),
+    wide ? 18 : 20,
+    wide ? [24, width - 8] : [12, height - 12],
+  );
+  const labelAt = new Map(named.map(({ id }, i) => [id, places[i]!]));
 
   function arc(link: LinkRecord) {
     const [a, b] = [position(link.from), position(link.to)].toSorted((x, y) => x - y);
@@ -74,22 +86,37 @@ export function ArcDiagram({ width, sources, links, active, lit, onPick }: Props
             tip={`${source.label}, ${source.dateLabel}`}
             onPick={onPick}
           >
-            {/* The slanted labels sit close together, so the target stays near the dot. */}
             {wide ? (
               <rect x={p - step / 2} y={base - 8} width={step} height={18} />
             ) : (
               <rect x={0} y={p - step / 2} width={base + 8} height={step} />
             )}
             <circle cx={wide ? p : base} cy={wide ? base : p} r={on ? 5.5 : 3} />
-            {wide ? (
-              <text transform={`translate(${p + 4},${base + 14}) rotate(-62)`} textAnchor="end">
-                {name}
-              </text>
-            ) : (
-              <text x={margin - 4} y={p + 5} textAnchor="end">
-                {name}
-              </text>
-            )}
+            {on &&
+              (wide ? (
+                <>
+                  <path
+                    className="lead-line"
+                    d={`M${p} ${base + 8}L${labelAt.get(source.id)} ${base + 26}`}
+                  />
+                  <text
+                    transform={`translate(${labelAt.get(source.id)! + 4},${base + 36}) rotate(-62)`}
+                    textAnchor="end"
+                  >
+                    {name}
+                  </text>
+                </>
+              ) : (
+                <>
+                  <path
+                    className="lead-line"
+                    d={`M${base - 8} ${p}L${margin - 10} ${labelAt.get(source.id)}`}
+                  />
+                  <text x={margin - 14} y={labelAt.get(source.id)! + 5} textAnchor="end">
+                    {name}
+                  </text>
+                </>
+              ))}
           </SourceMark>
         );
       })}

@@ -2,14 +2,17 @@ import canonData from "../data/canon.json";
 import centuriesData from "../data/centuries.json";
 import linksData from "../data/links.json";
 import papyriData from "../data/papyri.json";
+import relationsData from "../data/relations.json";
 import scrollsData from "../data/scrolls.json";
 import sourcesData from "../data/sources.json";
+import subjectsData from "../data/subjects.json";
 import tellingsData from "../data/tellings.json";
 import threadsData from "../data/threads.json";
 import variantsData from "../data/variants.json";
 import worksData from "../data/works.json";
 import type { CertaintyLevel } from "../domain/qualification";
 import type { DocumentarySourceKind } from "../domain/records";
+import type { relationRules } from "./relations";
 
 export type Point = { lat: number; lon: number };
 
@@ -67,6 +70,43 @@ export type LinkRecord = {
   explanation: string;
   strength: LinkStrength;
   /** What the cited page says, in our words or quoted. */
+  evidence: string;
+  url: string;
+};
+
+export const subjectKinds = ["person", "people", "place", "building", "event"] as const;
+export type SubjectKind = (typeof subjectKinds)[number];
+
+/** Someone or something the sources speak of: a person, a people, a place, a building, an event. */
+export type SubjectRecord = {
+  id: string;
+  kind: SubjectKind;
+  label: string;
+  also: string[];
+  /** Null where nothing is known, and at the end of what still stands or is still lived in. */
+  startYear: number | null;
+  endYear: number | null;
+  dateLabel: string;
+  dateBasis: string;
+  point: Point & { label: string; certainty: CertaintyLevel };
+  summary: string;
+  surprise: string;
+  dispute: SourceRecord["dispute"];
+  citations: SourceRecord["citations"];
+};
+
+/** Read from left to right: `from` built `to`. `lib/relations.ts` says which kinds each may join. */
+export type RelationType = keyof typeof relationRules;
+/** A tradition is told by later or religious texts and is not shown independently. */
+export type RelationStrength = "documented" | "scholarly-inference" | "tradition";
+export type RelationRecord = {
+  from: string;
+  type: RelationType;
+  to: string;
+  explanation: string;
+  strength: RelationStrength;
+  startYear: number | null;
+  endYear: number | null;
   evidence: string;
   url: string;
 };
@@ -197,6 +237,8 @@ export type Canon = {
 // JSON imports widen every literal to string; `test/unit/data.test.ts` checks the values.
 export const sources = sourcesData as unknown as SourceRecord[];
 export const links = linksData as LinkRecord[];
+export const subjects = subjectsData as unknown as SubjectRecord[];
+export const relations = relationsData as unknown as RelationRecord[];
 export const threads: Thread[] = threadsData;
 export const tellings: Telling[] = tellingsData;
 export const works = worksData as unknown as WorkRecord[];
