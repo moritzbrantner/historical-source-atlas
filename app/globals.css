@@ -479,7 +479,8 @@ button.c3 {
 .map .mark text {
   pointer-events: none;
 }
-.records-map .mark circle {
+.records-map .mark circle,
+.records-map .mark .name {
   pointer-events: auto;
 }
 .records-map .mark circle.target {

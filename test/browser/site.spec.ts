@@ -156,6 +156,12 @@ test("a dot for several entries lists them", async ({ page }) => {
   await expect(page).toHaveURL(/\/people-and-places\/[a-z-]+\/$/);
 });
 
+test("a name on the closer map can be picked like its dot", async ({ page }) => {
+  await page.goto("people-and-places/?view=map&near=byblos");
+  await page.locator(".map .name", { hasText: "Jerusalem" }).click();
+  await expect(page).toHaveURL(/near=byblos\+/);
+});
+
 test("the travels of a source can be followed", async ({ page }) => {
   await page.goto("sources/leningrad-codex/");
   const map = page.getByRole("img", { name: /Map of its travels/ });

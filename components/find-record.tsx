@@ -1,7 +1,7 @@
 "use client";
 
 import { Input } from "@moritzbrantner/ui/components/stable/input";
-import { useEffect, useId, useState } from "react";
+import { useId, useState } from "react";
 
 import { type Named, findNamed } from "../lib/find";
 import { t } from "../lib/text";
@@ -21,12 +21,13 @@ export function FindRecord({
   value?: string;
   onPick: (id: string) => void;
 }) {
-  const [text, setText] = useState(value);
+  /** Null while the visitor is not typing, so a late answer to a choice cannot replace new text. */
+  const [typed, setTyped] = useState<string | null>(null);
+  const text = typed ?? value;
   const [missed, setMissed] = useState(false);
-  useEffect(() => setText(value), [value]);
   const list = useId();
   function pick(record: Named) {
-    setText(value && record.label);
+    setTyped(null);
     onPick(record.id);
   }
   return (
@@ -50,11 +51,11 @@ export function FindRecord({
         onFocus={(event) => event.target.select()}
         onBlur={() => {
           // The field names what is shown, so a name that led nowhere does not stay.
-          setText(value);
+          setTyped(null);
           setMissed(false);
         }}
         onChange={(event) => {
-          setText(event.target.value);
+          setTyped(event.target.value);
           setMissed(false);
           // Only a suggestion comes in one piece; typing "Uruk" must not stop at "Ur".
           const { inputType } = event.nativeEvent as InputEvent;
