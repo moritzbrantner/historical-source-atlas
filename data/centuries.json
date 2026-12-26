@@ -1,0 +1,146 @@
+{
+ "source": {
+  "title": "Peter Gurry, Distribution of New Testament Manuscripts by Century, from the online Kurzgefasste Liste",
+  "date": "2015-05-27",
+  "url": "https://evangelicaltextualcriticism.blogspot.com/2015/05/distribution-of-new-testament.html",
+  "notes": "Values read from the chart labels. A manuscript dated 2nd/3rd is counted in the 3rd. The 17th and 18th century labels are identical (48 and 78), which may be a slip in the chart."
+ },
+ "centuries": [
+  {
+   "century": 2,
+   "papyri": 4,
+   "majuscules": 0,
+   "minuscules": 0,
+   "lectionaries": 0,
+   "total": 4
+  },
+  {
+   "century": 3,
+   "papyri": 47,
+   "majuscules": 3,
+   "minuscules": 0,
+   "lectionaries": 0,
+   "total": 50
+  },
+  {
+   "century": 4,
+   "papyri": 30,
+   "majuscules": 17,
+   "minuscules": 0,
+   "lectionaries": 1,
+   "total": 48
+  },
+  {
+   "century": 5,
+   "papyri": 11,
+   "majuscules": 51,
+   "minuscules": 0,
+   "lectionaries": 2,
+   "total": 64
+  },
+  {
+   "century": 6,
+   "papyri": 16,
+   "majuscules": 65,
+   "minuscules": 0,
+   "lectionaries": 2,
+   "total": 83
+  },
+  {
+   "century": 7,
+   "papyri": 18,
+   "majuscules": 35,
+   "minuscules": 0,
+   "lectionaries": 2,
+   "total": 55
+  },
+  {
+   "century": 8,
+   "papyri": 3,
+   "majuscules": 31,
+   "minuscules": 0,
+   "lectionaries": 17,
+   "total": 51
+  },
+  {
+   "century": 9,
+   "papyri": 0,
+   "majuscules": 59,
+   "minuscules": 14,
+   "lectionaries": 117,
+   "total": 190
+  },
+  {
+   "century": 10,
+   "papyri": 0,
+   "majuscules": 19,
+   "minuscules": 143,
+   "lectionaries": 159,
+   "total": 321
+  },
+  {
+   "century": 11,
+   "papyri": 0,
+   "majuscules": 3,
+   "minuscules": 443,
+   "lectionaries": 302,
+   "total": 748
+  },
+  {
+   "century": 12,
+   "papyri": 0,
+   "majuscules": 0,
+   "minuscules": 591,
+   "lectionaries": 518,
+   "total": 1109
+  },
+  {
+   "century": 13,
+   "papyri": 0,
+   "majuscules": 0,
+   "minuscules": 602,
+   "lectionaries": 414,
+   "total": 1016
+  },
+  {
+   "century": 14,
+   "papyri": 0,
+   "majuscules": 0,
+   "minuscules": 555,
+   "lectionaries": 338,
+   "total": 893
+  },
+  {
+   "century": 15,
+   "papyri": 0,
+   "majuscules": 0,
+   "minuscules": 247,
+   "lectionaries": 186,
+   "total": 433
+  },
+  {
+   "century": 16,
+   "papyri": 0,
+   "majuscules": 0,
+   "minuscules": 150,
+   "lectionaries": 210,
+   "total": 360
+  },
+  {
+   "century": 17,
+   "papyri": 0,
+   "majuscules": 0,
+   "minuscules": 48,
+   "lectionaries": 78,
+   "total": 126
+  },
+  {
+   "century": 18,
+   "papyri": 0,
+   "majuscules": 0,
+   "minuscules": 48,
+   "lectionaries": 78,
+   "total": 126
+  }
+ ]
+}

@@ -1,0 +1,635 @@
+[
+ [
+  "weakened",
+  {
+   "from": "cyrus-cylinder",
+   "to": "nabonidus-chronicle",
+   "type": "contradicts",
+   "topic": "Fall of Babylon, 539 BC",
+   "explanation": "The cylinder says Cyrus entered Babylon without fighting. The chronicle agrees about the city itself, but first reports a battle at Opis with plunder and slaughter.",
+   "strength": "documented",
+   "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-7-nabonidus-chronicle?level=3",
+   "evidence": "Column iii 12-16: Cyrus did battle at Opis, plundered and slaughtered the people; then his army entered Babylon without battle."
+  },
+  "The facts are right, but 'contradicts' is too strong. Both texts say Babylon was entered without battle (cylinder line 17; chronicle iii 15-16). The chronicle adds the battle and slaughter at Opis, which the cylinder leaves out. Use 'same-event', or 'corroborates' with the omission explained."
+ ],
+ [
+  "dropped",
+  {
+   "from": "behistun-inscription",
+   "to": "rosetta-stone",
+   "type": "deciphered-with",
+   "topic": "Texts in several scripts that opened a lost writing system",
+   "explanation": "Behistun did for cuneiform what the Rosetta Stone did for hieroglyphs. The two were not used together.",
+   "strength": "thematic",
+   "url": "https://whc.unesco.org/en/list/1222",
+   "evidence": "UNESCO says Behistun's value for Assyriology is comparable to that of the Rosetta Stone for Egyptology."
+  },
+  "UNESCO does make the comparison and 'thematic' is honest. But the type 'deciphered-with' says something false, because the two were never used together, as the explanation itself admits. Use 'same-genre'."
+ ],
+ [
+  "weakened",
+  {
+   "from": "tel-dan-stele",
+   "to": "leningrad-codex",
+   "type": "contradicts",
+   "topic": "Deaths of Jehoram of Israel and Ahaziah of Judah (2 Kings 9)",
+   "explanation": "The Aramean king claims to have killed both kings. 2 Kings 9 gives the deed to Jehu.",
+   "strength": "documented",
+   "url": "https://thejewishmuseum.org/wp-content/uploads/2025/07/JM_Collection_Tel_Dan_Section_Text_FINAL-2.pdf",
+   "evidence": "The gallery text says the inscription is not consistent with 2 Kings 9, in which Jehu kills Jehoram and Ahaziahu."
+  },
+  "The gallery text states the conflict, and 2 Kings 9:24-27 does credit Jehu. But both the killing and the names depend on restored text ('[I killed Jeho]ram son of [Ahab]'). Use 'scholarly-inference' and say that the names are partly restored."
+ ],
+ [
+  "weakened",
+  {
+   "from": "gilgamesh-flood-tablet",
+   "to": "stele-hammurabi",
+   "type": "same-findspot",
+   "topic": "Library of Ashurbanipal, Nineveh",
+   "explanation": "A catalogue from the library that held the Flood Tablet lists a copy of Hammurabi's judgments, about a thousand years after the stele was carved.",
+   "strength": "documented",
+   "url": "https://en.wikipedia.org/wiki/Code_of_Hammurabi",
+   "evidence": "The page says a catalogue from Ashurbanipal's library lists a copy of the 'judgments of Hammurabi', and that manuscripts of the laws were found at Nineveh."
+  },
+  "The catalogue entry is supported, but 'same-findspot' is false: the stele was found at Susa. Only copies of its text belong to Nineveh. Change the type to 'transmission' and call the topic 'Copies of Hammurabi's laws at Nineveh'."
+ ],
+ [
+  "weakened",
+  {
+   "from": "gilgamesh-flood-tablet",
+   "to": "sennacherib-prism",
+   "type": "same-findspot",
+   "topic": "Nineveh",
+   "explanation": "Both come from the Assyrian capital Nineveh: the tablet from the mound of Kuyunjik, the Taylor Prism probably from Nebi Yunus.",
+   "strength": "documented",
+   "url": "https://artsandculture.google.com/asset/sennacherib-the-assyrian-lays-siege-to-jerusalem/jQGyPHzdLoU8lw",
+   "evidence": "The record says the prism was discovered at Nineveh and gives Nebi Yunus; the Flood Tablet record gives Kouyunjik."
+  },
+  "The Taylor Prism was bought, not excavated, and its listed mound, Nebi Yunus, differs from Kuyunjik. The record itself marks the find place as only 'probable'. Use 'scholarly-inference' and say 'same ancient city, different mounds'."
+ ],
+ [
+  "dropped",
+  {
+   "from": "nash-papyrus",
+   "to": "dead-sea-scrolls",
+   "type": "same-genre",
+   "topic": "Ten Commandments and Shema (phylacteries)",
+   "explanation": "The Nash Papyrus joins the Ten Commandments to the Shema, and it may have been a phylactery text. Phylacteries with biblical passages were found at Qumran, though on parchment.",
+   "strength": "documented",
+   "url": "https://cudl.lib.cam.ac.uk/view/MS-OR-00233/3",
+   "evidence": "Cambridge says that the papyrus was probably folded or rolled and 'bears similarities with the phylacteries from Qumran (though these are all on parchment)'."
+  },
+  "The cited Cambridge page refused automated access, so the sentence about Qumran phylacteries could not be read. Cambridge's text on Google Arts & Culture confirms only that the papyrus may come from a phylactery; it does not mention Qumran."
+ ],
+ [
+  "weakened",
+  {
+   "from": "aleppo-codex",
+   "to": "cairo-geniza",
+   "type": "same-person",
+   "topic": "The Aleppo Codex in Egypt",
+   "explanation": "A letter kept in the Geniza, sent from Alexandria to Fustat in 1208, mentions a reading that the writer had seen in 'the Taj'. Editors identify this book as the Aleppo Codex.",
+   "strength": "scholarly-inference",
+   "url": "https://geniza.princeton.edu/en/documents/3333/",
+   "evidence": "The Princeton description says Yehuda asks for his note 'about the reading of Deut. 1:44, which Yehuda had seen in the Tāj (the Aleppo Codex)'. The shared subject is a book, not a person."
+  },
+  "Princeton supports the content: the 1208 letter mentions a reading seen 'in the Taj (the Aleppo Codex)'. But 'same-person' is wrong because no person is shared. Use 'corroborates': the letter supports the codex's stay in Egypt. The strength is honest."
+ ],
+ [
+  "weakened",
+  {
+   "from": "cairo-geniza",
+   "to": "diamond-sutra",
+   "type": "same-way-of-survival",
+   "topic": "Sealed or forgotten storerooms of old writings",
+   "explanation": "The Geniza kept worn-out writings in a synagogue storeroom. The Diamond Sutra survived in a cave library at Dunhuang that was closed around the year 1000. Each was largely removed by a visiting scholar within about ten years of the other.",
+   "strength": "thematic",
+   "url": "https://www.smithsonianmag.com/smart-news/Five-things-to-know-about-diamond-sutra-worlds-oldest-dated-printed-book-180959052/",
+   "evidence": "The page says that the sutra was one of 40,000 documents in a secret library sealed around the year 1000, and that Aurel Stein took it away in 1907."
+  },
+  "The comparison is fine as 'thematic', but one sentence is wrong. Stein took thousands of the roughly 40,000 documents, not most of them; Pelliot (1908), Otani (1911) and Oldenburg (1914) took more. Also, the Geniza was never sealed. Write 'Visiting scholars removed large parts of both within about ten years'."
+ ],
+ [
+  "weakened",
+  {
+   "from": "landa-relacion",
+   "to": "dresden-codex",
+   "type": "deciphered-with",
+   "topic": "Decipherment of Maya writing",
+   "explanation": "Landa's sign list gave sounds and the Dresden Codex gave running texts with pictures. Knorozov used them together in 1952 to show that Maya writing includes syllable signs.",
+   "strength": "documented",
+   "url": "https://www.pbs.org/wgbh/nova/mayacode/time-nf.html",
+   "evidence": "Calls Landa's manuscript and the Dresden Codex essential to the decipherment and describes Förstemann's and Knorozov's work with them."
+  },
+  "NOVA calls the two books essential for decoding the calendar, astronomy and mathematics, and describes Förstemann using both. It does not say that Knorozov used the Dresden Codex in 1952. The UNC page says only that he had a facsimile of 'Maya codices' and used Landa. Keep the link, but rest it on Förstemann or lower the strength for the Knorozov sentence to scholarly-inference."
+ ],
+ [
+  "weakened",
+  {
+   "from": "dresden-codex",
+   "to": "landa-relacion",
+   "type": "same-event",
+   "topic": "Burning of Maya books in Yucatán, 1562",
+   "explanation": "Landa's text says that the friars burned the Maya books they found. The Dresden Codex is one of four that are known to survive.",
+   "strength": "documented",
+   "url": "https://sacred-texts.com/nam/maya/ybac/ybac45.htm",
+   "evidence": "Landa's text says a great number of books were found and that 'we burned them all'."
+  },
+  "Landa's text supports the burning but gives no year there, and nothing connects the Dresden Codex with the event of 1562. Scholars place its departure for Europe earlier (gift of 1536-1539 or tribute of 1519). 'same-event' with strength 'documented' is too strong: use 'thematic' and cite the Hamburg page, which gives 14 July 1562 at Maní and says that how the codex survived is unknown."
+ ],
+ [
+  "dropped",
+  {
+   "from": "indus-seals",
+   "to": "ea-nasir-complaint",
+   "type": "corroborates",
+   "topic": "Gulf trade between Ur, Dilmun and Meluhha",
+   "explanation": "Seals of Indian style found at Ur show contact by way of the Gulf. Ea-nasir's copper business at Ur used the Dilmun part of the same sea route some centuries later.",
+   "strength": "thematic",
+   "url": "https://www.penn.museum/sites/expedition?p=9444",
+   "evidence": "Describes seals of Indian style from Ur and texts naming Dilmun, Magan and Meluhha as trading partners. It does not mention Ea-nasir."
+  },
+  "The page supports seals of Indian style at Ur and trade with Dilmun, Magan and Meluhha, but not Ea-nasir. Wikipedia confirms that he belonged to the 'Dilmun traders'. The texts do not back each other up about a fact, so 'corroborates' is too strong a type. Keep it as thematic, reword it, and add a source for Ea-nasir."
+ ],
+ [
+  "weakened",
+  {
+   "from": "babylonian-astronomical-diaries",
+   "to": "almagest",
+   "type": "same-event",
+   "topic": "Lunar eclipse of 16 July 523 BC",
+   "explanation": "A tablet from Babylon and Ptolemy's Almagest both report a lunar eclipse in year 7 of Cambyses. The tablet (BM 33066) is an astronomical text related to the Diaries, not strictly one of them.",
+   "strength": "documented",
+   "url": "https://library.biblicalarchaeology.org/sidebar/the-evidence-astronomy/",
+   "evidence": "The page states that the tablet Strassmaier Cambyses 400 and Ptolemy give dates in two calendars that both equal 16 July 523 BC."
+  },
+  "The match between the tablet Strassmaier Cambyses 400 and Ptolemy is on the page, but the tablet is not one of the Diaries, so the link does not document the 'from' source itself. Use scholarly-inference and keep the caveat visible."
+ ],
+ [
+  "weakened",
+  {
+   "from": "babylonian-astronomical-diaries",
+   "to": "almagest",
+   "type": "transmission",
+   "topic": "Babylonian period relations for the Moon and planets",
+   "explanation": "Generations of Babylonian observation produced numerical cycles that Hipparchus took over and Ptolemy used in the Almagest. The Diaries are part of the observing tradition behind them, not the direct copy text.",
+   "strength": "documented",
+   "url": "https://mathshistory.st-andrews.ac.uk/DSB/Ptolemy.pdf",
+   "evidence": "The entry says cuneiform documents show that the lunar parameters were established by Babylonian astronomers and that all the planetary period relations Ptolemy quotes from Hipparchus are Babylonian in origin."
+  },
+  "The page proves that the parameters are Babylonian but never mentions the Diaries. Their role as the observing tradition behind the numbers is an inference, so the strength should be scholarly-inference, not documented."
+ ],
+ [
+  "weakened",
+  {
+   "from": "babylonian-astronomical-diaries",
+   "to": "antikythera-mechanism",
+   "type": "transmission",
+   "topic": "Saros cycle and Babylonian period relations",
+   "explanation": "The Greek device predicts eclipses with the 223-month cycle first recognised in Babylonia. Its planetary periods are probably refined from Babylonian ones.",
+   "strength": "documented",
+   "url": "https://classicalstudies.org/dating-and-dating-antikythera-mechanism",
+   "evidence": "The abstract calls the Saros a period of 223 lunar months first recognised by the Babylonians in the Neo-Babylonian period and says the lower back dial shows it."
+  },
+  "The page confirms that the Babylonians first recognised the 223-month Saros and that the lower back dial shows it, but it does not mention the Diaries. Documented for Babylonian astronomy, scholarly-inference for this source."
+ ],
+ [
+  "weakened",
+  {
+   "from": "archimedes-palimpsest",
+   "to": "antikythera-mechanism",
+   "type": "same-person",
+   "topic": "Archimedes",
+   "explanation": "The palimpsest preserves works by Archimedes. Cicero credits him with a device showing the motions of Sun, Moon and planets, but nothing proves he made this one.",
+   "strength": "scholarly-inference",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0103275",
+   "evidence": "Freeth quotes Cicero on the device of Archimedes, notes that the 205 BC epoch is close to his lifetime, and says a direct link would be purely speculative."
+  },
+  "Freeth quotes Cicero on Archimedes' device but calls a link to this mechanism 'purely speculative'. 'same-person' with scholarly-inference says more than the source does; use thematic."
+ ],
+ [
+  "dropped",
+  {
+   "from": "almagest",
+   "to": "behistun-inscription",
+   "type": "same-person",
+   "topic": "Darius I and Cambyses II",
+   "explanation": "Darius tells his own story at Behistun. Ptolemy's king list, made for dating astronomical records, counts his 36 years after the 8 years of Cambyses.",
+   "strength": "documented",
+   "url": "https://www.livius.org/articles/concept/ptolemys-canon",
+   "evidence": "The list gives Cambyses II 8 years (529-522 BC) and Darius I 36 years (521-486 BC). It is Ptolemy's separate Canon, not a chapter confirmed here in the Almagest."
+  },
+  "The cited page covers only Ptolemy's separate Canon, not the Almagest. A better proof exists: Almagest IV 9 itself uses eclipses from years 20 and 31 of Darius 'who succeeded Cambyses'. Replace this link with the one in extraLinks."
+ ],
+ [
+  "weakened",
+  {
+   "from": "almagest",
+   "to": "nabonidus-chronicle",
+   "type": "same-person",
+   "topic": "Nabonidus and Cyrus",
+   "explanation": "The Babylonian chronicle narrates the fall of Nabonidus to Cyrus. Ptolemy's king list records the same change of rule as a count of years for astronomers.",
+   "strength": "documented",
+   "url": "https://www.livius.org/articles/concept/ptolemys-canon",
+   "evidence": "The list gives Nabonidus 17 years (555-539 BC), followed directly by Cyrus with 9 years. It is Ptolemy's separate Canon rather than the Almagest text itself."
+  },
+  "The Canon does list Nabonidus with 17 years, then Cyrus with 9, but it is a separate table that the Almagest record does not describe. Use scholarly-inference."
+ ],
+ [
+  "weakened",
+  {
+   "from": "canopus-decree",
+   "to": "almagest",
+   "type": "contradicts",
+   "topic": "The Egyptian year of 365 days",
+   "explanation": "In 238 BC the priests at Canopus ordered an extra day every four years. Some four centuries later Ptolemy's tables still used the old year without it.",
+   "strength": "scholarly-inference",
+   "url": "https://www.attalus.org/docs/ogis/s56.html",
+   "evidence": "The decree orders one day to be added every four years to the five additional days. Van Gent's page on the Almagest says its tables use a constant year of 365 days with no intercalary days."
+  },
+  "Both facts hold (extra day in the decree; constant 365-day year without intercalary days in van Gent's page). But Ptolemy does not contradict the decree, he simply uses the old civil calendar for reckoning. 'contradicts' is the wrong type; use thematic and cite van Gent's page as well."
+ ],
+ [
+  "dropped",
+  {
+   "from": "oxyrhynchus-papyri",
+   "to": "papyrus-p52",
+   "type": "same-findspot",
+   "topic": "Possible origin of P52 at Oxyrhynchus",
+   "explanation": "The small fragment of John's Gospel in Manchester has no recorded findspot. It has been suggested that it comes from Oxyrhynchus, where Grenfell and Hunt dug.",
+   "strength": "scholarly-inference",
+   "url": "https://bible-researcher.com/papyrus.52.html",
+   "evidence": "\"It was originally discovered in Egypt, and may come from the famous site of Oxyrhynchus\""
+  },
+  "The page only says it 'may come from' Oxyrhynchus. The fragment was bought on the Egyptian market in 1920 (Wikipedia, P52), so there is no find context. The type same-findspot overstates this. Use thematic and state the purchase, or drop the link."
+ ],
+ [
+  "weakened",
+  {
+   "from": "oxyrhynchus-papyri",
+   "to": "babylonian-astronomical-diaries",
+   "type": "transmission",
+   "topic": "Babylonian astronomy in Roman Egypt",
+   "explanation": "Astronomers in Babylon kept records and built arithmetical schemes for the planets. Tables from Oxyrhynchus show Greek-speaking users in Egypt working with Babylonian planetary theory.",
+   "strength": "scholarly-inference",
+   "url": "https://isaw.nyu.edu/members/alexander.jones-40nyu.edu/alexander-joness-publications",
+   "evidence": "Alexander Jones's publication list includes \"Two astronomical tables from Oxyrhynchus based on Babylonian planetary theory\" and Astronomical Papyri from Oxyrhynchus (1999). Only the titles were seen; they do not name the Diaries."
+  },
+  "Only a publication title supports it, and that title concerns Babylonian planetary theory, not the Diaries, which are observation records. Use thematic."
+ ],
+ [
+  "weakened",
+  {
+   "from": "ea-nasir-complaint",
+   "to": "indus-seals",
+   "type": "corroborates",
+   "topic": "Gulf sea trade at Ur",
+   "explanation": "Nanni compares Ea-nasir with other merchants who trade with Telmun (Dilmun). Seals with Indus signs or in Gulf style, found at Ur, are physical traces of the same sea trade.",
+   "strength": "scholarly-inference",
+   "url": "https://www.penn.museum/sites/expedition?p=9444",
+   "evidence": "Describes Gadd's seals from Ur, one with Indus script on a Persian Gulf-style seal, and the lands Dilmun, Magan and Meluhha in the texts Oppenheim studied. It does not name Ea-nasir."
+  },
+  "The tablet does mention merchants who trade with Telmun, but the cited page does not name Ea-nasir or connect him with the seals. The connection is the record's own, so use thematic."
+ ],
+ [
+  "weakened",
+  {
+   "from": "ea-nasir-complaint",
+   "to": "stele-hammurabi",
+   "type": "same-genre",
+   "topic": "Dishonest merchants in Old Babylonian society",
+   "explanation": "Nanni's letter shows a private quarrel over goods and payment. Hammurabi's laws, from the same broad period, set penalties for merchants who cheated their agents.",
+   "strength": "thematic",
+   "url": "https://www.guinnessworldrecords.com/world-records/537889-oldest-written-customer-complaint",
+   "evidence": "The page cites law 107 of the Code of Hammurabi: a merchant who cheated his agent must pay six times the sum."
+  },
+  "Guinness does cite law 107 beside the tablet, so the thematic content holds. But a private letter and a royal law code are not the same genre; change the type (for example to corroborates)."
+ ],
+ [
+  "dropped",
+  {
+   "from": "herculaneum-papyri",
+   "to": "dead-sea-scrolls",
+   "type": "deciphered-with",
+   "topic": "Virtual unwrapping of damaged scrolls",
+   "explanation": "The method used on the Herculaneum rolls was first established on the badly damaged Hebrew scroll from En-Gedi, near the Dead Sea. That scroll comes from a different place than the Qumran finds.",
+   "strength": "thematic",
+   "url": "https://arxiv.org/pdf/2606.29085",
+   "evidence": "\"The recovery of two columns of Hebrew text from the severely damaged En-Gedi scroll established a general framework for this approach\""
+  },
+  "The method claim is right, but the En-Gedi scroll is a 3rd-4th century AD synagogue scroll found in 1970, not one of the Dead Sea Scrolls. No Qumran scroll was read this way on the cited page, so the type deciphered-with does not fit this target. Use same-genre, or link only if En-Gedi has its own entry."
+ ],
+ [
+  "dropped",
+  {
+   "from": "sogdian-ancient-letters",
+   "to": "xian-stele",
+   "type": "same-journey",
+   "topic": "Central Asians on the road to Chang'an",
+   "explanation": "Sogdian merchants wrote home to Samarkand about Chang'an and Luoyang around 313. In 781 a priest whose father came from Balkh set up the stele at Chang'an.",
+   "strength": "thematic",
+   "url": "https://sourcebooks.fordham.edu/eastasia/781nestorian.asp",
+   "evidence": "The Syriac text names Jazedbuzid, priest of 'Cumdan the royal city, son of the enlightened Mailas, Priest of Balkh', as the one who set up the tablet. Letter 2 of the Sogdian letters mentions Chang'an, Luoyang and Samarkand."
+  },
+  "The facts are right, but the two do not share a journey: they are about 470 years apart, and Balkh is in Bactria, not Sogdiana. The type same-journey overstates it. Keep it only as a thematic link with another type, or drop it."
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "codex-vaticanus",
+   "field": "journey[1].year",
+   "was": "1809",
+   "shouldBe": "1799 (note: many older accounts give 1809)",
+   "reason": "The record's own cited Wikipedia page says the codex was sent to Paris in 1799 as a result of the Treaty of Tolentino. Popular secondary accounts found by search give 1809. The New Advent page gives no year. State the disagreement and cite the Wikipedia page for the year.",
+   "url": "https://en.wikipedia.org/wiki/Codex_Vaticanus"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "codex-vaticanus",
+   "field": "journey[2].what",
+   "was": "The codex is returned to the Vatican after Napoleon. The exact year was not confirmed.",
+   "shouldBe": "The codex is returned to the Vatican Library in 1815.",
+   "reason": "The year 1815 is stated on the Wikipedia page. The New Advent page cited here gives no year, so change the journey url as well.",
+   "url": "https://en.wikipedia.org/wiki/Codex_Vaticanus"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "codex-sinaiticus",
+   "field": "held[0].shelfmark",
+   "was": "(missing)",
+   "shouldBe": "Add MS 43725",
+   "reason": "The British Library shelfmark is known and is missing from the record.",
+   "url": "https://en.wikipedia.org/wiki/Codex_Sinaiticus"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "dead-sea-scrolls",
+   "field": "held[2].label",
+   "was": "Jordan Archaeological Museum, Amman (as listed by the Israel Museum)",
+   "shouldBe": "The Jordan Museum, Amman (formerly the Jordan Archaeological Museum on Citadel Hill)",
+   "reason": "The Israel Museum page is out of date. The Copper Scroll has been shown at the new Jordan Museum since about 2013-2014, and that museum also has other scroll fragments.",
+   "url": "https://en.wikipedia.org/wiki/The_Jordan_Museum"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "dead-sea-scrolls",
+   "field": "held[2].lat",
+   "was": "31.9545",
+   "shouldBe": "31.9456",
+   "reason": "The Jordan Museum is in Ras al-Ein, not on Citadel Hill.",
+   "url": "https://en.wikipedia.org/wiki/The_Jordan_Museum"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "dead-sea-scrolls",
+   "field": "held[2].lon",
+   "was": "35.9345",
+   "shouldBe": "35.9265",
+   "reason": "The Jordan Museum is in Ras al-Ein, not on Citadel Hill.",
+   "url": "https://en.wikipedia.org/wiki/The_Jordan_Museum"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "nag-hammadi-codices",
+   "field": "found.label",
+   "was": "Near Jabal al-Tarif, about 5 km north of Nag Hammadi, Upper Egypt",
+   "shouldBe": "Near Jabal al-Tarif, roughly 9 km north of Nag Hammadi, Upper Egypt",
+   "reason": "The '5 km' is on the Wikipedia page for the cliff, but it conflicts with the coordinates used. From the town (26.05, 32.25) to the cliff (26.1286, 32.2161) is about 9 km in a straight line (our calculation). Dropping the distance is also safe.",
+   "url": "https://en.wikipedia.org/wiki/Nag_Hammadi"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "cairo-geniza",
+   "field": "quote.translator",
+   "was": "Not named in the listing",
+   "shouldBe": "S. D. Goitein",
+   "reason": "The Princeton document page for T-S 10J5.6 + T-S 20.113 names Goitein as translator of the version with this exact sentence. A second translation there, by Ashur and Outhwaite, is worded differently.",
+   "url": "https://geniza.princeton.edu/en/documents/1560/"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "cairo-geniza",
+   "field": "quote.url",
+   "was": "https://geniza.princeton.edu/en/documents/?q=%22sacred+books%22+ransom+Crusaders+Ascalon+1100",
+   "shouldBe": "https://geniza.princeton.edu/en/documents/1560/",
+   "reason": "The document page is stable and has the quote and the translator's name. The present link is a search query.",
+   "url": "https://geniza.princeton.edu/en/documents/1560/"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "cairo-geniza",
+   "field": "dispute.positions[1].heldBy",
+   "was": "Authors of the article on late Genizah fragments, International Journal of Middle East Studies",
+   "shouldBe": "Nick Posegay (2022)",
+   "reason": "The article has one named author.",
+   "url": "https://www.cambridge.org/core/product/AB2AC2CEED6BF24BBC32C8FB7972BCA8/core-reader"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "nabonidus-chronicle",
+   "field": "dispute.positions[2].heldBy",
+   "was": "Author of 'The Religious Reform of Nabonidus: A Sceptical View' (Max Planck Research Library)",
+   "shouldBe": "Kabalan Moukarzel, 'The Religious Reform of Nabonidus: A Sceptical View' (Max Planck Research Library)",
+   "reason": "The page metadata names the author.",
+   "url": "https://www.mprl-series.mpg.de/proceedings/7/10"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "sennacherib-prism",
+   "field": "quote.translator",
+   "was": "Not named on the page",
+   "shouldBe": "From J. B. Pritchard (ed.), Ancient Near Eastern Texts, 3rd ed. (1969), p. 288; the individual translator is not named on the pages opened",
+   "reason": "The Biblical Archaeology Society prints the same sentence and gives this source.",
+   "url": "https://library.biblicalarchaeology.org/?p=10200"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "karatepe-bilingual",
+   "field": "journey[4].url",
+   "was": "https://www.dailysabah.com/arts/bilingual-inscriptions-of-osmaniye-in-unesco-memory-of-world-register/news",
+   "shouldBe": "https://www.unesco.org/en/memory-world/register2025",
+   "reason": "The year 2025 is right, but the cited Daily Sabah article is dated 14 April 2022 and so contradicts the entry. UNESCO's own page of 2025 inscriptions lists 'Karatepe-Aslantaş Inscriptions. Submitter: Türkiye'. A Daily Sabah article of 8 May 2025 reports the same.",
+   "url": "https://www.unesco.org/en/memory-world/register2025"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "dresden-codex",
+   "field": "endYear",
+   "was": "1200",
+   "shouldBe": "1500",
+   "reason": "The range is too narrow. The Hamburg manuscript centre page, which the record itself cites, gives 'Date: 14th or 15th centuries'. Wikipedia reports Thompson's 1200-1250 and Satterthwaite's 'no later than 1345'.",
+   "url": "https://www.csmc.uni-hamburg.de/publications/aom/023-en.html"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "dresden-codex",
+   "field": "dateLabel",
+   "was": "Often dated to the 11th or 12th century (uncertain)",
+   "shouldBe": "Disputed: 11th-12th century is often given, 13th century or 14th-15th century by others",
+   "reason": "The record cites Nikolai Grube's Hamburg article for material and scribes but leaves out its different date (14th or 15th centuries). The dating dispute should be shown.",
+   "url": "https://www.csmc.uni-hamburg.de/publications/aom/023-en.html"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "canopus-decree",
+   "field": "journey[3].lat",
+   "was": "30.65",
+   "shouldBe": "30.86",
+   "reason": "Imet is Tell Nebesha, also called Faraun. Its published position is 30.86 N, 31.91 E, about 29 km from the point given.",
+   "url": "https://en.wikipedia.org/wiki/Tell_Nebesha"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "canopus-decree",
+   "field": "journey[3].lon",
+   "was": "31.73",
+   "shouldBe": "31.9106",
+   "reason": "Same error as the latitude: the published position of Imet (Tell Nebesha / Faraun) is 30.86 N, 31.9106 E.",
+   "url": "https://en.wikipedia.org/wiki/Tell_Nebesha"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "dunhuang-star-chart",
+   "field": "dispute.positions[2].claim",
+   "was": "After 649 and before Ruizong's accession in 710.",
+   "shouldBe": "About 705-710 (after Empress Wu's reign and before Ruizong's accession in 710).",
+   "reason": "The cited study says Ma narrowed the gap further and concluded that S.3326 was written about 705-710. The record gives only the first, wider step of his argument. The authors also call the argument inconsistent.",
+   "url": "https://arxiv.org/pdf/0906.3034"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "bayeux-tapestry",
+   "field": "material",
+   "was": "Wool embroidery on linen, about 68-70 m long and 50 cm high",
+   "shouldBe": "Wool embroidery on linen, about 68.3 m long and 70 cm high, of which about 50 cm is embroidered",
+   "reason": "The Bayeux Museum gives 68.3 metres by about 70 cm, with 50 cm devoted to the embroidery itself. 50 cm is not the height of the object.",
+   "url": "https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/discover-the-bayeux-tapestry/tapestry-or-embroidery/"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "anglo-saxon-chronicle",
+   "field": "quote.locator",
+   "was": "Entry for 1066, in a translation that combines several manuscripts",
+   "shouldBe": "Entry for 1066 from another manuscript (the version giving 24 April), not from MS A; Ingram's translation combines manuscripts",
+   "reason": "MS A, the manuscript this record describes, has only a short note for 1066: 'her atiwede cometa .xiiii. kalendas MAI' (18 April). The quoted passage gives 'the eighth before the calends of May' (24 April) and does not stand in the Parker Chronicle.",
+   "url": "https://asc.jebbo.co.uk/a/a-L.html"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "derveni-papyrus",
+   "field": "surprise",
+   "was": "Two other papyri from 4th-century BC graves, at Callatis in Romania and Daphni near Athens, fell apart after discovery. This one lasted because it had been burned.",
+   "shouldBe": "A papyrus from a 4th-century BC grave at Callatis in Romania fell apart on contact with air. This one lasted because the funeral fire had charred it.",
+   "reason": "The Daphni find should not be described this way. A published imaging study dates it about 430-420 BC, says it was found in 1981, calls it the oldest papyrus carrying Greek text and recovered more letters from it. Search-result entries (page not opened) list its fragments in the Piraeus Museum. Tzifopoulos does say 4th century and 'disintegrated immediately into dust', but that conflicts with the imaging study.",
+   "url": "https://corneliabl.blogspot.com/2013/01/documentation-and-image-processing.html"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "elephantine-papyri",
+   "field": "endYear",
+   "was": "-390",
+   "shouldBe": "-399",
+   "reason": "Iranica's '390 B.C.E. ... Nefertiti' is a misprint for the first year of Nepherites, founder of the 29th Dynasty, whose reign began in 399 BC. The usual range for the Aramaic archive is 495-399 BC.",
+   "url": "https://en.wikipedia.org/wiki/Elephantine_papyri_and_ostraca"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "elephantine-papyri",
+   "field": "dateLabel",
+   "was": "495 to about 390 BC (Aramaic documents of the Judaean garrison)",
+   "shouldBe": "495 to about 399 BC (Aramaic documents of the Judaean garrison)",
+   "reason": "Same misprint in Iranica. Nepherites I reigned 399-393 BC, so his first year is 399/398, not 390.",
+   "url": "https://en.wikipedia.org/wiki/Nepherites_I"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "ea-nasir-complaint",
+   "field": "startYear",
+   "was": "-1800",
+   "shouldBe": "-1820",
+   "reason": "Rim-Sin I reigned about 1822-1763 BC (middle chronology), so his years 11 and 19, when Ea-nasir is reported active, fall about 1812 and 1804 BC. The record's own textDateNote therefore lies outside its range.",
+   "url": "https://en.wikipedia.org/wiki/Rim-Sin_I"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "vindolanda-tablets",
+   "field": "summary",
+   "was": "Letters, lists and reports thrown away at a Roman frontier fort before Hadrian's Wall was built.",
+   "shouldBe": "Letters, lists and reports thrown away at a Roman frontier fort, mostly before Hadrian's Wall was built.",
+   "reason": "The record's own range runs to AD 130, and Tab. Vindol. 184 is dated about AD 120-130. Work on the Wall began about AD 122 (general knowledge, not checked on this page), so not every tablet is earlier.",
+   "url": "https://romaninscriptionsofbritain.org/inscriptions/TabVindol184"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "muziris-papyrus",
+   "field": "surprise",
+   "was": "The valued cargo came to about 1,154 silver talents, almost as much as it cost to build the aqueduct at Alexandria Troas.",
+   "shouldBe": "The valued cargo came to about 1,150 silver talents, almost as much as it cost to build the aqueduct at Alexandria Troas.",
+   "reason": "1,154 is the older reading used by Casson. De Romanis reports Morelli's newer reading of the total as 1,151 talents and 5,852 drachmas. A rounded figure fits both.",
+   "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/IndOc-Gulf/MuzirisPapyrus-Romanis2012.pdf"
+  }
+ ],
+ [
+  "corrected",
+  {
+   "sourceId": "diamond-sutra",
+   "field": "dispute.positions[1].heldBy",
+   "was": "Article on Wang Yuanlu, Journal of the Royal Asiatic Society, 2025",
+   "shouldBe": "Mélodie Doumy, British Library, in the Journal of the Royal Asiatic Society, 2025",
+   "reason": "The page names the author and her employer. Readers should know that this position comes from staff of the library that holds the scroll. Only the abstract is open; it speaks of Wang's 'motivations' and 'agency' and says he was 'instrumental in shaping' the collection.",
+   "url": "https://www.cambridge.org/core/product/61CEF46198F8C1321B9C1BE27A4139FE/core-reader"
+  }
+ ]
+]

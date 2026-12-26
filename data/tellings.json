@@ -1,0 +1,140 @@
+[
+ {
+  "id": "jerusalem-701",
+  "label": "Jerusalem, 701 BC",
+  "versions": [
+   {
+    "name": "Sennacherib’s prism",
+    "source": "sennacherib-prism",
+    "text": "Hezekiah is shut up in Jerusalem “like a bird in a cage”. He submits and sends 30 talents of gold and 800 talents of silver to Nineveh.",
+    "url": "https://sourcebooks.web.fordham.edu/ancient/701sennach.asp"
+   },
+   {
+    "name": "2 Kings 18–19",
+    "source": "leningrad-codex",
+    "text": "Hezekiah pays 30 talents of gold and 300 of silver. Then 185,000 Assyrians die in one night and Sennacherib goes home.",
+    "url": "https://sourcebooks.web.fordham.edu/ancient/701sennach.asp"
+   },
+   {
+    "name": "Herodotus 2.141",
+    "source": null,
+    "text": "In an Egyptian story, field mice eat the bowstrings and shield handles of Sennacherib’s army by night at Pelusium.",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt"
+   }
+  ],
+  "common": "Sennacherib came, took fortified towns, and received 30 talents of gold. The prism never says that Jerusalem fell.",
+  "apart": "The silver, and the end. Scholars also argue whether there was one campaign or two."
+ },
+ {
+  "id": "mesha-revolt",
+  "label": "Mesha’s revolt, 9th century BC",
+  "versions": [
+   {
+    "name": "Mesha’s own stone",
+    "source": "mesha-stele",
+    "text": "The god Kemosh was angry with his land, so Israel oppressed Moab. Now Kemosh has given Mesha victory over Israel.",
+    "url": "https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/"
+   },
+   {
+    "name": "2 Kings 3",
+    "source": "leningrad-codex",
+    "text": "Israel devastates Moab, and withdraws only after Moab’s king sacrifices his son.",
+    "url": "https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/"
+   }
+  ],
+  "common": "Omri’s dynasty ruled over Moab, and Mesha broke away.",
+  "apart": "Who won, and when: the stone speaks of Omri’s son, the Bible of his grandson Jehoram."
+ },
+ {
+  "id": "fall-of-babylon",
+  "label": "Fall of Babylon, 539 BC",
+  "versions": [
+   {
+    "name": "The Cyrus Cylinder",
+    "source": "cyrus-cylinder",
+    "text": "The god Marduk lets Cyrus enter Babylon “without fighting or battle”.",
+    "url": "https://www.livius.org/sources/content/cyrus-cylinder/cyrus-cylinder-translation/"
+   },
+   {
+    "name": "The Nabonidus Chronicle",
+    "source": "nabonidus-chronicle",
+    "text": "Cyrus fights at Opis, plunders and slaughters. Then his army enters Babylon without battle.",
+    "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-7-nabonidus-chronicle?level=3"
+   },
+   {
+    "name": "Herodotus 1.191",
+    "source": null,
+    "text": "The Persians divert the Euphrates and walk in along the riverbed while the city holds a festival.",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt"
+   }
+  ],
+  "common": "Both Babylonian texts say the city itself fell without a battle, and both say the gods Nabonidus had gathered went home.",
+  "apart": "The cylinder leaves out the slaughter at Opis. Herodotus tells of a trick that neither Babylonian text mentions."
+ },
+ {
+  "id": "kadesh",
+  "label": "Kadesh, 13th century BC",
+  "versions": [
+   {
+    "name": "Egyptian texts",
+    "source": "treaty-of-kadesh",
+    "text": "Ramesses II wins the battle, and the Hittite king sends envoys to beg for peace.",
+    "url": "https://zenodo.org/record/1449858/files/article.pdf"
+   },
+   {
+    "name": "Hittite texts",
+    "source": "treaty-of-kadesh",
+    "text": "Muwatalli defeats the king of Egypt and subjugates Amurru.",
+    "url": "https://www.euroclio.eu/wp-content/uploads/2020/01/Innovative-History-EN-Chapter-10.-Critical-reading-of-historical-sources.pdf"
+   }
+  ],
+  "common": "Some years later the two powers made a treaty. The copies are crossed: the tablet from the Hittite capital holds Egypt’s version, and the wall at Karnak holds the Hittite version in translation.",
+  "apart": "Who won, and who asked for peace. Trevor Bryce calls the battle a stalemate that favoured Muwatalli in the longer term."
+ },
+ {
+  "id": "death-of-two-kings",
+  "label": "The death of two kings, 9th century BC",
+  "versions": [
+   {
+    "name": "The Tel Dan Stele",
+    "source": "tel-dan-stele",
+    "text": "An Aramean king claims that he killed Jehoram of Israel and Ahaziah of Judah. The names are partly restored.",
+    "url": "https://thejewishmuseum.org/wp-content/uploads/2025/07/JM_Collection_Tel_Dan_Section_Text_FINAL-2.pdf"
+   },
+   {
+    "name": "2 Kings 9",
+    "source": "leningrad-codex",
+    "text": "Jehu, an Israelite officer, kills both kings.",
+    "url": "https://thejewishmuseum.org/wp-content/uploads/2025/07/JM_Collection_Tel_Dan_Section_Text_FINAL-2.pdf"
+   }
+  ],
+  "common": "If the names are restored correctly, both kings met a violent end at an enemy’s hand.",
+  "apart": "Who killed them."
+ },
+ {
+  "id": "comet-1066",
+  "label": "The comet of 1066",
+  "versions": [
+   {
+    "name": "Bayeux Tapestry",
+    "source": "bayeux-tapestry",
+    "text": "The comet stands beside Harold’s coronation, which took place on 6 January.",
+    "url": "https://arxiv.org/pdf/2511.14809"
+   },
+   {
+    "name": "Anglo-Saxon Chronicle",
+    "source": "anglo-saxon-chronicle",
+    "text": "One manuscript gives 18 April, another 24 April. “Some men said that it was the comet-star.”",
+    "url": "https://www.gutenberg.org/cache/epub/657/pg657.txt"
+   },
+   {
+    "name": "Modern study",
+    "source": null,
+    "text": "The comet was not seen in England before 24 April, more than three months after the coronation.",
+    "url": "https://arxiv.org/pdf/2511.14809"
+   }
+  ],
+  "common": "A startling comet was seen in the year of the Norman conquest. It is Halley’s, which Babylonian observers had also recorded on earlier visits.",
+  "apart": "The date. The study suggests the designer moved the comet next to Harold for political reasons."
+ }
+]

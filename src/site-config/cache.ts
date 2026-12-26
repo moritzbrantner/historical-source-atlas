@@ -1,1 +1,0 @@
-export { shouldUseDatabaseReadFallback } from './shared';

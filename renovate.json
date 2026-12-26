@@ -1,17 +1,13 @@
 {
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["github>moritzbrantner/coding-agent-conventions"],
+  "platformAutomerge": true,
   "packageRules": [
     {
-      "description": "Remotion refuses to run with mixed versions; move remotion and @remotion/* together.",
-      "matchPackageNames": ["remotion", "@remotion/**"],
-      "groupName": "remotion"
-    },
-    {
-      "description": "@moritzbrantner/maps is a semver range resolved from the public npm registry (not a git pin), so re-enable the npm lookups the shared preset turns off for the @moritzbrantner scope; Dependabot covered it before the switch to Renovate.",
-      "matchDatasources": ["npm"],
-      "matchPackageNames": ["@moritzbrantner/maps"],
-      "enabled": true
+      "description": "ui is pinned to its dist branch; digest updates would move it to a source commit.",
+      "matchDepNames": ["@moritzbrantner/ui"],
+      "matchUpdateTypes": ["digest"],
+      "enabled": false
     }
-  ],
-  "platformAutomerge": true
+  ]
 }
