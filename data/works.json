@@ -735,8 +735,8 @@
   "composedBasis": "Common estimates from Paul's first letters to 2 Peter; some scholars put all books before 70, others some books later than 110",
   "earliestWitness": {
    "name": "Rylands Papyrus P52",
-   "startYear": 100,
-   "endYear": 200,
+   "startYear": 125,
+   "endYear": 225,
    "extent": "Credit-card-sized scrap with parts of John 18"
   },
   "earliestNearCompleteWitness": {
@@ -749,7 +749,7 @@
   "countAsOf": 2023,
   "howSurvived": "Copied in very large numbers for church use; early pieces come mostly from Egypt.",
   "singleManuscript": "no",
-  "note": "The dating of P52 rests on handwriting alone: proposals include 100-150 and 125-175, and Brent Nongbri argues that later dates cannot be ruled out. Most manuscripts are medieval: Bart Ehrman puts 94 percent after the ninth century. Dan Wallace stresses the wealth of evidence for recovering the text; Ehrman replies that numbers do not close the gap before the first copies; Jacob Peterson warns against leaning on exact totals. Both sides treat the counts as evidence about how the wording was passed on; they are not a test of whether the events told took place.",
+  "note": "Most manuscripts are medieval: Bart Ehrman puts 94 percent after the ninth century. Dan Wallace stresses the wealth of evidence for recovering the text; Ehrman replies that numbers do not close the gap before the first copies; Jacob Peterson warns against leaning on exact totals. Both sides treat the counts as evidence about how the wording was passed on; they are not a test of whether the events told took place.",
   "urls": [
    "https://evangelicaltextualcriticism.blogspot.com/2023/10/how-many-greek-nt-manuscripts-are-there.html",
    "https://evangelicaltextualcriticism.blogspot.com/2023/11/peterson-recounting-of-my-accounting-of.html",
@@ -759,7 +759,7 @@
    "https://en.wikipedia.org/wiki/Dating_the_Bible",
    "https://www.biblicalarchaeology.org/daily/dating-the-oldest-new-testament-christian-manuscripts/"
   ],
-  "caution": null
+  "caution": "The dating of P52 rests on handwriting alone: proposals include 100-150 and 125-175, and Brent Nongbri argues that later dates cannot be ruled out."
  },
  {
   "id": "quran",

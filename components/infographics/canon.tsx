@@ -1,10 +1,12 @@
 "use client";
 
+import { type KeyboardEvent, useRef } from "react";
+
 import { WithQuery, oneOf, setQuery } from "../../lib/query";
 import { type CanonView, canonBooks, canonViews, listName } from "../../lib/canon";
 import type { Canon, CanonStatus } from "../../lib/records";
 import { t } from "../../lib/text";
-import { Choice, External, Legend } from "../parts";
+import { Choice, External, Legend, reveal } from "../parts";
 
 type Props = { canon: Canon };
 
@@ -18,6 +20,24 @@ const marks: Record<CanonStatus | "unclear", { className: string; sign: string }
 };
 const statuses = Object.keys(marks) as (keyof typeof marks)[];
 
+const directions: Record<string, readonly [row: number, column: number]> = {
+  ArrowUp: [-1, 0],
+  ArrowDown: [1, 0],
+  ArrowLeft: [0, -1],
+  ArrowRight: [0, 1],
+};
+function moveInTable(event: KeyboardEvent<HTMLButtonElement>) {
+  const by = directions[event.key];
+  if (!by) return;
+  event.preventDefault();
+  const cell = event.currentTarget.closest("td")!;
+  const row = cell.closest("tr")!;
+  const body = row.closest("tbody")!;
+  body.rows[row.sectionRowIndex + by[0]]?.cells[cell.cellIndex + by[1]]
+    ?.querySelector("button")
+    ?.focus();
+}
+
 export function CanonLists(props: Props) {
   return <WithQuery>{(query) => <Lists {...props} query={query} />}</WithQuery>;
 }
@@ -27,6 +47,7 @@ function Lists({ canon, query }: Props & { query: URLSearchParams }) {
   const books = canonBooks(canon, view);
   const chosen = canon.lists.find(({ list }) => list === query.get("list"));
   const book = chosen && books.find((name) => name === query.get("book"));
+  const note = useRef<HTMLDivElement>(null);
   const status = book ? chosen.status[book] : undefined;
 
   return (
@@ -40,7 +61,7 @@ function Lists({ canon, query }: Props & { query: URLSearchParams }) {
       <Legend
         items={statuses.map((name) => [marks[name].className, t.canon.legend[name]] as const)}
       />
-      <div className="note" aria-live="polite">
+      <div ref={note} className="note" aria-live="polite">
         {chosen ? (
           <>
             <h2>{chosen.list}</h2>
@@ -87,21 +108,30 @@ function Lists({ canon, query }: Props & { query: URLSearchParams }) {
             </tr>
           </thead>
           <tbody>
-            {books.map((name) => (
+            {books.map((name, row) => (
               <tr key={name}>
                 <th scope="row">{name}</th>
-                {canon.lists.map(({ list, status }) => {
+                {canon.lists.map(({ list, status }, column) => {
                   const value = status[name] ?? "unclear";
                   const text = t.canon.cell(name, list, t.canon.legend[value]);
                   return (
                     <td key={list}>
                       <button
                         type="button"
-                        tabIndex={-1}
+                        // One keyboard stop for the whole chart; the arrow keys move inside it.
+                        tabIndex={
+                          (book ? name === book && list === chosen.list : row + column === 0)
+                            ? 0
+                            : -1
+                        }
+                        onKeyDown={moveInTable}
                         className={marks[value].className}
                         aria-label={text}
                         data-tip={text}
-                        onClick={() => setQuery({ list, book: name })}
+                        onClick={() => {
+                          setQuery({ list, book: name });
+                          reveal(note.current);
+                        }}
                       >
                         {marks[value].sign}
                       </button>

@@ -101,6 +101,50 @@ test("playing moves the year until it is paused", async ({ page }) => {
   await expect(page.getByRole("button", { name: "Play" })).toBeVisible();
 });
 
+test("playing again from the end starts over", async ({ page }) => {
+  await page.goto("infographics/papyri/?year=800");
+  await page.getByRole("button", { name: "Play" }).click();
+  await expect(page).toHaveURL(/year=150/);
+  await expect(page.getByRole("button", { name: "Pause" })).toBeVisible();
+});
+
+test("letters can be put into the middle of a search", async ({ page }) => {
+  await page.goto("sources/");
+  const search = page.getByRole("searchbox", { name: "Search" });
+  await search.fill("bablon");
+  await expect(page).toHaveURL(/q=bablon/);
+  for (let i = 0; i < 3; i++) await search.press("ArrowLeft");
+  await search.pressSequentially("yx", { delay: 80 });
+  await expect(search).toHaveValue("babyxlon");
+  await page.getByRole("banner").getByRole("link", { name: "Sources", exact: true }).click();
+  await expect(search).toHaveValue("");
+});
+
+for (const path of ["./?view=map", "sources/?view=map"]) {
+  test(`every dot on the map ${path} can be picked`, async ({ page }) => {
+    await page.goto(path);
+    await expect(page.locator(".map .mark")).toHaveCount(65);
+    const wrong = await page.locator(".map .mark").evaluateAll((marks) =>
+      marks.flatMap((mark) => {
+        mark.scrollIntoView({ block: "center", behavior: "instant" });
+        const box = mark.querySelector("circle")!.getBoundingClientRect();
+        const hit = document.elementFromPoint(box.x + box.width / 2, box.y + box.height / 2);
+        return hit?.closest(".mark") === mark ? [] : [mark.getAttribute("data-source")];
+      }),
+    );
+    expect(wrong).toEqual([]);
+  });
+}
+
+test("the answer to a choice far down the chart comes into view", async ({ page }) => {
+  await page.goto("infographics/desert-scrolls/");
+  await page.locator(".scrolls button").last().click();
+  await expect(page.locator(".note h2")).toBeInViewport();
+  await page.goto("infographics/papyri/");
+  await page.locator(".strips button").last().click();
+  await expect(page.locator(".note h2")).toBeInViewport();
+});
+
 test("a work in the gap chart explains its copies", async ({ page }) => {
   await page.goto("infographics/first-copies/");
   await page.getByRole("button", { name: /^Herodotus, Histories/ }).click();
@@ -149,6 +193,16 @@ test("a square in the canon chart says why", async ({ page }) => {
   await expect(page.getByText("May be read privately")).toBeVisible();
 });
 
+test("the canon chart can be walked with the arrow keys", async ({ page }) => {
+  await page.goto("infographics/canon/");
+  await page.locator(".matrix td button[tabindex='0']").focus();
+  await page.keyboard.press("ArrowDown");
+  await page.keyboard.press("ArrowRight");
+  await page.keyboard.press("Enter");
+  await expect(page.locator(".note h2")).toBeVisible();
+  await expect(page).toHaveURL(/list=.*book=|book=.*list=/);
+});
+
 test("the theme is remembered", async ({ page }) => {
   await page.emulateMedia({ colorScheme: "dark" });
   await page.goto("./");
@@ -169,8 +223,10 @@ test("a broken query shows the default", async ({ page }) => {
 test("addresses of the first version still lead somewhere", async ({ page }) => {
   await page.goto("en/atlas/sources/rosetta-stone/");
   await expect(page).toHaveURL(/\/historical-source-atlas\/sources\/rosetta-stone\/$/);
-  await page.goto("de/atlas/");
-  await expect(page).toHaveURL(/\/historical-source-atlas\/$/);
+  for (const path of ["de/atlas/", "fr/", "es/atlas/"]) {
+    await page.goto(path);
+    await expect(page).toHaveURL(/\/historical-source-atlas\/$/);
+  }
 });
 
 test("an unknown address says so", async ({ page }) => {

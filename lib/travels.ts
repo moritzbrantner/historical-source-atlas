@@ -13,7 +13,10 @@ export type Stop = {
 /** Degrees within which two points are the same place on these maps. */
 const sameSpot = 0.5;
 
-/** The find place among the later stops, in order of time. Without a year it comes first. */
+/**
+ * The find place among the later stops, in order of time. An undated find comes first,
+ * unless a stop at the same place already covers it.
+ */
 export function travels({
   found,
   foundYear,
@@ -29,9 +32,10 @@ export function travels({
   };
   const told = journey.some(
     (stop) =>
-      stop.year === foundYear && Math.hypot(stop.lat - found.lat, stop.lon - found.lon) < sameSpot,
+      (foundYear === null || stop.year === foundYear) &&
+      Math.hypot(stop.lat - found.lat, stop.lon - found.lon) < sameSpot,
   );
-  if (told && foundYear !== null) return journey;
+  if (told) return journey;
   const later =
     foundYear === null ? 0 : journey.findIndex(({ year }) => year === null || year >= foundYear);
   return journey.toSpliced(later < 0 ? journey.length : later, 0, find as (typeof journey)[number]);

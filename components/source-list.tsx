@@ -7,7 +7,7 @@ import {
 } from "@moritzbrantner/ui/components/stable/native-select";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useId } from "react";
+import { useEffect, useId, useState } from "react";
 
 import { WithQuery, oneOf, setQuery } from "../lib/query";
 import type { SourceCard } from "../lib/atlas";
@@ -36,6 +36,11 @@ function List({ sources, query }: Props & { query: URLSearchParams }) {
   const kind = oneOf(["all", ...kinds], query.get("kind"), "all");
   const view = oneOf(["timeline", "map"], query.get("view"), "timeline");
   const text = query.get("q") ?? "";
+  // The address follows a moment after the typing; the field itself must not wait for it.
+  const [typed, setTyped] = useState(text);
+  useEffect(() => {
+    setTyped(new URLSearchParams(window.location.search).get("q") ?? "");
+  }, [text]);
   const words = text.toLowerCase().split(/\s+/).filter(Boolean);
   const found = sources.filter(
     (source) =>
@@ -51,9 +56,12 @@ function List({ sources, query }: Props & { query: URLSearchParams }) {
           <Input
             id={search}
             type="search"
-            value={text}
+            value={typed}
             placeholder={t.sources.searchPlaceholder}
-            onChange={(event) => setQuery({ q: event.target.value }, "replace")}
+            onChange={(event) => {
+              setTyped(event.target.value);
+              setQuery({ q: event.target.value }, "replace");
+            }}
           />
         </div>
         <label className="control">

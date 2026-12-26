@@ -18,5 +18,6 @@ test("the find is told once", () => {
   expect(years(1900, stop(1000, 1), stop(1950, 9))).toEqual([1000, 1900, 1950]);
   expect(years(1900, stop(1900, 1), stop(1950, 9))).toEqual([1900, 1950]);
   expect(years(1900, stop(1900, 9))).toEqual([1900, 1900]);
+  expect(years(null, stop(500, 1), stop(1900, 9))).toEqual([500, 1900]);
   expect(years(null, stop(1900, 9))).toEqual([null, 1900]);
 });

@@ -24,6 +24,7 @@ export const en = {
     body: "The address may be old or mistyped.",
     moved: "This page has moved.",
     home: "Go to the web of links",
+    newAddress: "Go to its new address",
   },
   web: {
     title: (sources: number, links: number) =>
@@ -39,7 +40,8 @@ export const en = {
     legend: ["they disagree", "shared event, person, text or history", "similar in kind"],
     arcLabel: "Arc diagram of the sources in order of age, with their links",
     mapLabel: "Map of the places where the sources were found, with their links",
-    offMap: "The Dresden Codex, from Mexico, lies off this map.",
+    offMap:
+      "The Dresden Codex, from Mexico, lies off this map. Dots that would cover each other stand a little apart.",
     threadHint: "Select a source name for its dates, disputes and travels.",
     openSource: "Open its page",
     noLinks: "No link here passed the filter.",
@@ -52,8 +54,9 @@ export const en = {
       "same-event": "Same event",
       "same-person": "Same person",
       "same-text": "Same text",
-      transmission: "One passed on to the other",
+      transmission: "Part of one tradition",
       "deciphered-with": "Used to read the other",
+      "same-method": "Read by the same method",
       "same-findspot": "Same find place",
       corroborates: "They support each other",
       "same-genre": "Same kind of text",
@@ -142,7 +145,7 @@ export const en = {
       },
       "desert-scrolls": {
         title: "Psalms was copied most, Esther is missing",
-        lead: "One square is one manuscript of a biblical book from the Judaean Desert. There are 223 manuscripts; four hold two books and appear twice. Select a square to see which scroll it is.",
+        lead: "One square is one manuscript of a biblical book from the Judaean Desert. There are 223 manuscripts; five hold two books and appear twice. Select a square to see which scroll it is.",
         teaser: "Every biblical scroll from the Judaean Desert, book by book.",
       },
       variants: {

@@ -500,7 +500,7 @@
   "to": "behistun-inscription",
   "type": "same-genre",
   "topic": "Parallel texts as keys to lost scripts",
-  "explanation": "Both monuments repeat one text in several versions and both served as keys. At Behistun all three versions are cuneiform, so scholars had to begin with the simplest one, Old Persian.",
+  "explanation": "Both monuments give nearly the same text in several versions and both served as keys. At Behistun all three versions are cuneiform, so scholars had to begin with the simplest one, Old Persian.",
   "strength": "documented",
   "url": "https://www.csmc.uni-hamburg.de/publications/mesopotamia/2015-05-08.html",
   "evidence": "Compares the cuneiform decipherers' trilingual texts with Champollion's Rosetta Stone, notes that all three versions are cuneiform and that Rawlinson copied the Behistun text."
@@ -638,10 +638,10 @@
   "evidence": "States that Cretan hieroglyphs and Linear A are undeciphered, that Linear B, an offshoot of Linear A, has been deciphered, and that the disc's script remains unread."
  },
  {
-  "id": "indus-seals--ashoka-edicts--transmission",
+  "id": "indus-seals--ashoka-edicts--same-person",
   "from": "indus-seals",
   "to": "ashoka-edicts",
-  "type": "transmission",
+  "type": "same-person",
   "topic": "Alexander Cunningham's search for the oldest Indian writing",
   "explanation": "Cunningham printed the first Indus seal again in 1877 in his volume of Ashoka's inscriptions and now took its signs for archaic Indian letters of the Buddha's time. That reading was wrong.",
   "strength": "documented",
@@ -1012,10 +1012,10 @@
   "evidence": "The page cites law 107 of the Code of Hammurabi: a merchant who cheated his agent must pay six times the sum."
  },
  {
-  "id": "herculaneum-papyri--archimedes-palimpsest--deciphered-with",
+  "id": "herculaneum-papyri--archimedes-palimpsest--same-method",
   "from": "herculaneum-papyri",
   "to": "archimedes-palimpsest",
-  "type": "deciphered-with",
+  "type": "same-method",
   "topic": "Reading hidden ink with synchrotron X-rays",
   "explanation": "Synchrotron X-rays recovered both, in different ways. At Stanford X-ray fluorescence brought out erased and overpainted ink; at Grenoble the carbonised layers were mapped in 3D so that software could find the ink.",
   "strength": "thematic",
@@ -1221,10 +1221,10 @@
   "evidence": "Tzifopoulos says carbonisation 'as it seems, protected and saved the PDerveni'. In the 1964 discussion he prints, Kurt von Fritz says 'there are a great many carbonized papyrus rolls which may contain most interesting material' and asks about unrolling them. Herculaneum is not named in the passage read."
  },
  {
-  "id": "bath-curse-tablets--bloomberg-tablets--deciphered-with",
+  "id": "bath-curse-tablets--bloomberg-tablets--same-person",
   "from": "bath-curse-tablets",
   "to": "bloomberg-tablets",
-  "type": "deciphered-with",
+  "type": "same-person",
   "topic": "Roger Tomlin, reader of Roman handwriting",
   "explanation": "The same scholar read both groups. Roger Tomlin published the Bath curse tablets in 1988 and the Bloomberg writing tablets of London in 2016.",
   "strength": "documented",

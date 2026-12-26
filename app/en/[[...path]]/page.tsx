@@ -16,7 +16,7 @@ export default async function Page({ params }: { params: Promise<{ path?: string
     <>
       <meta httpEquiv="refresh" content={`0; url=${nextConfig.basePath}${to}`} />
       <PageIntro title={t.notFound.moved}>
-        <Link href={to}>{t.notFound.home}</Link>
+        <Link href={to}>{t.notFound.newAddress}</Link>
       </PageIntro>
     </>
   );

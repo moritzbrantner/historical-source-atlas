@@ -49,6 +49,7 @@ export type LinkType =
   | "same-text"
   | "transmission"
   | "deciphered-with"
+  | "same-method"
   | "same-findspot"
   | "corroborates"
   | "same-genre"

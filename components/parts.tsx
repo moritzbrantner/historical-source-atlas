@@ -1,7 +1,7 @@
 "use client";
 
 import { Button } from "@moritzbrantner/ui/components/stable/button";
-import { type ReactNode, useEffect, useRef, useState } from "react";
+import { type KeyboardEvent, type ReactNode, useEffect, useRef, useState } from "react";
 
 import { host } from "../lib/site";
 
@@ -92,6 +92,24 @@ export function useWidth<T extends Element>() {
     return () => observer.disconnect();
   }, []);
   return [ref, width] as const;
+}
+
+/** Brings the answer to a choice into view if the chart has pushed it off the screen. */
+export function reveal(answer: HTMLElement | null) {
+  if (!answer) return;
+  const { top, bottom } = answer.getBoundingClientRect();
+  if (bottom < 80 || top > innerHeight - 80) answer.scrollIntoView();
+}
+
+/** The left and right arrow keys move along a row of marks that is one keyboard stop. */
+export function moveAlong({ currentTarget, key }: KeyboardEvent<HTMLButtonElement>) {
+  const next =
+    key === "ArrowRight"
+      ? currentTarget.nextElementSibling
+      : key === "ArrowLeft"
+        ? currentTarget.previousElementSibling
+        : null;
+  if (next instanceof HTMLButtonElement) next.focus();
 }
 
 /**

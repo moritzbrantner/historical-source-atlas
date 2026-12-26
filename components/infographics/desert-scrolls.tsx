@@ -1,11 +1,11 @@
 "use client";
 
-import { Fragment } from "react";
+import { Fragment, useRef } from "react";
 
 import { WithQuery, setQuery } from "../../lib/query";
 import type { ScrollBook } from "../../lib/records";
 import { t } from "../../lib/text";
-import { External, Legend } from "../parts";
+import { External, Legend, moveAlong, reveal } from "../parts";
 
 type Props = {
   books: readonly ScrollBook[];
@@ -20,6 +20,7 @@ export function DesertScrolls(props: Props) {
 }
 
 function Scrolls({ books, outside, query }: Props & { query: URLSearchParams }) {
+  const note = useRef<HTMLDivElement>(null);
   const name = query.get("scroll");
   const chosen = books.flatMap(({ scrolls }) => scrolls).find((scroll) => scroll.name === name);
   const popular = outside.filter(({ book }) => book === "1 Enoch" || book === "Jubilees");
@@ -32,7 +33,7 @@ function Scrolls({ books, outside, query }: Props & { query: URLSearchParams }) 
           ["square c1", t.scrolls.legend[2]!],
         ]}
       />
-      <div className="note" aria-live="polite">
+      <div ref={note} className="note" aria-live="polite">
         {chosen && (
           <>
             <h2>{chosen.name}</h2>
@@ -72,17 +73,11 @@ function Scrolls({ books, outside, query }: Props & { query: URLSearchParams }) 
                       aria-pressed={scroll.name === chosen?.name}
                       aria-label={text}
                       data-tip={text}
-                      onKeyDown={(event) => {
-                        const { currentTarget: button, key } = event;
-                        const next =
-                          key === "ArrowRight"
-                            ? button.nextElementSibling
-                            : key === "ArrowLeft"
-                              ? button.previousElementSibling
-                              : null;
-                        if (next instanceof HTMLButtonElement) next.focus();
+                      onKeyDown={moveAlong}
+                      onClick={() => {
+                        setQuery({ scroll: scroll.name });
+                        reveal(note.current);
                       }}
-                      onClick={() => setQuery({ scroll: scroll.name })}
                     />
                   );
                 })}

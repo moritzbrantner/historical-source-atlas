@@ -3,9 +3,8 @@ import type { LinkRecord, LinkType } from "./records";
 /** Colour group of a link: disagreement, something shared, or likeness only. */
 export function linkGroup(type: LinkType): 1 | 2 | 3 {
   if (type === "contradicts") return 1;
-  return type === "same-genre" || type === "same-way-of-survival" || type === "same-journey"
-    ? 3
-    : 2;
+  const alike: LinkType[] = ["same-genre", "same-way-of-survival", "same-journey", "same-method"];
+  return alike.includes(type) ? 3 : 2;
 }
 export const linkColour = (link: Pick<LinkRecord, "type">) => `var(--c${linkGroup(link.type)})`;
 

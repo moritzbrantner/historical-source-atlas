@@ -172,6 +172,13 @@
      "url": "http://dssenglishbible.com/scroll4Q1.htm"
     },
     {
+     "name": "4Q11 PaleoGenesis-Exodusl",
+     "place": "Qumran Cave 4",
+     "dateText": "100-25 B.C.",
+     "language": "Hebrew",
+     "url": "http://dssenglishbible.com/scroll4Q11.htm"
+    },
+    {
      "name": "4Q14 Exodusc",
      "place": "Qumran Cave 4",
      "dateText": "50-25 B.C.",
@@ -764,7 +771,7 @@
     {
      "name": "1Q6 Judges",
      "place": "Qumran Cave 1",
-     "dateText": "Before 68 B.C.",
+     "dateText": "Before 68 A.D.",
      "language": "Hebrew",
      "url": "http://dssenglishbible.com/scroll1Q6.htm"
     }
@@ -811,7 +818,7 @@
     {
      "name": "4Q52 Samuelb",
      "place": "Qumran Cave 4",
-     "dateText": "250 B.C.[1]",
+     "dateText": "250 B.C.",
      "language": "Hebrew",
      "url": "http://dssenglishbible.com/scroll4Q52.htm"
     },
@@ -1430,7 +1437,7 @@
     {
      "name": "1Q Isaiaha",
      "place": "Qumran Cave 1",
-     "dateText": "About 125 B.C.[1]",
+     "dateText": "About 125 B.C.",
      "language": "Hebrew",
      "url": "http://dssenglishbible.com/scroll1QIsaa.htm"
     },

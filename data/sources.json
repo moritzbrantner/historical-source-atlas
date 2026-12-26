@@ -1874,7 +1874,7 @@
   "material": "Clay tablet, 17.1 x 9.2 cm",
   "survivedBy": "Assyrian scribes recopied an old Babylonian text, and the clay copy lay buried in the ruins of Nineveh.",
   "summary": "The tablet lists when Venus appeared and disappeared as evening and morning star under King Ammisaduqa. Because Venus repeats its pattern, the list became a key and contested tool for dating Babylon's early kings.",
-  "surprise": "The dates usually given for Hammurabi are tied to whichever Venus cycle scholars accept: the candidate dates for Ammisaduqa start in 1706, 1646 or 1586 BC.",
+  "surprise": "The dates usually given for Hammurabi are tied to whichever Venus cycle scholars accept: the candidate dates for Ammisaduqa start in 1702, 1646 or 1582 BC.",
   "journey": [
    {
     "year": 1850,
@@ -1921,7 +1921,7 @@
     "title": "The Venus Tablets",
     "publisher": "Biblical Archaeology Society",
     "url": "https://library.biblicalarchaeology.org/sidebar/the-venus-tablets/",
-    "supports": "Found by Layard in 1850; three candidate chronologies 60 years apart"
+    "supports": "Found by Layard in 1850; three candidate chronologies"
    },
    {
     "title": "Integrated Tree-Ring-Radiocarbon High-Resolution Timeframe to Resolve Earlier Second Millennium BCE Mesopotamian Chronology",
@@ -1934,6 +1934,12 @@
     "publisher": "R. H. van Gent, Utrecht University",
     "url": "https://webspace.science.uu.nl/~gent0113/babylon/babybibl_chronology.htm",
     "supports": "Kugler 1912 and the later literature"
+   },
+   {
+    "title": "Venus tablet of Ammisaduqa",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Venus_tablet_of_Ammisaduqa",
+    "supports": "Candidate first years 1702, 1646 and 1582 BC, among others"
    }
   ]
  },
@@ -1952,7 +1958,7 @@
    "lat": 36.359,
    "lon": 43.152,
    "certainty": "certain",
-   "note": "The mound is certain; the exact spot within it is not recorded in the pages opened."
+   "note": "The mound is certain; the works cited here do not record the exact spot within it."
   },
   "foundYear": null,
   "foundHow": "Dug up during the British excavations at Nineveh around 1850, by Layard according to the British Museum record or by Rassam according to other accounts.",
@@ -2129,7 +2135,7 @@
   "quote": {
    "text": "Himself I made a prisoner in Jerusalem, his royal residence, like a bird in a cage.",
    "locator": "Third campaign",
-   "translator": "From J. B. Pritchard (ed.), Ancient Near Eastern Texts, 3rd ed. (1969), p. 288; the individual translator is not named on the pages opened",
+   "translator": "From J. B. Pritchard (ed.), Ancient Near Eastern Texts, 3rd ed. (1969), p. 288; the page cited does not name the individual translator",
    "url": "https://sourcebooks.web.fordham.edu/ancient/701sennach.asp"
   },
   "dispute": {
@@ -2695,7 +2701,7 @@
   ],
   "material": "Limestone cliff",
   "survivedBy": "The ledge below the text was cut away after carving, so nobody could reach it to damage it.",
-  "summary": "Darius I tells in three languages how he killed the usurper Gaumata and crushed a series of revolts. Greek authors tell a similar story, and some modern scholars suspect that Darius invented the impostor.",
+  "summary": "Darius I tells in three languages how he killed the usurper Gaumata and crushed a series of revolts. The versions differ in places: the Babylonian one adds numbers of dead and captured, and the last column is in Old Persian only. Greek authors tell a similar story, and some modern scholars suspect that Darius invented the impostor.",
   "surprise": "Darius foresaw disbelief: he left deeds out, he says, so that later readers would not think the account exaggerated and take it for lies.",
   "journey": [
    {
@@ -4482,7 +4488,7 @@
     },
     {
      "claim": "Set up in 1830, after transport from London in 1829",
-     "heldBy": "Wikipedia, citing literature not opened here",
+     "heldBy": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Philae_obelisk"
     }
    ]
@@ -4985,10 +4991,10 @@
    "lat": 26.8,
    "lon": 30.8,
    "certainty": "uncertain",
-   "note": "The point only marks Egypt. No page I opened gives a find place. The text concerns goods moving from a Red Sea port through Koptos to Alexandria."
+   "note": "The point only marks Egypt. The works cited here give no find place. The text concerns goods moving from a Red Sea port through Koptos to Alexandria."
   },
   "foundYear": null,
-  "foundHow": "Not established from the pages opened; first published by H. Harrauer and P. J. Sijpesteijn in 1985.",
+  "foundHow": "The works cited here do not record how it was found.",
   "held": [
    {
     "label": "Austrian National Library, Papyrus Collection, Vienna",
@@ -5004,7 +5010,7 @@
    "Greek"
   ],
   "material": "Papyrus, written on both sides",
-  "survivedBy": "Not documented on the pages opened; papyrus generally survives in Egypt's dry ground.",
+  "survivedBy": "The works cited here do not say; papyrus generally survives in Egypt's dry ground.",
   "summary": "One side holds part of an agreement about a loan for a voyage to Muziris in south-west India and the transport of the cargo to Alexandria. The other side values part of the cargo of the ship Hermapollon for customs, including Gangetic nard and ivory.",
   "surprise": "The valued cargo came to about 1,150 silver talents, almost as much as it cost to build the aqueduct at Alexandria Troas.",
   "journey": [
@@ -6738,7 +6744,7 @@
   "startYear": 901,
   "endYear": 1000,
   "dateLabel": "10th-century copy of a 1st-century CE text",
-  "dateBasis": "The 10th-century Byzantine date of the codex is as stated in scholarship; the basis was not given on the pages opened.",
+  "dateBasis": "The 10th-century Byzantine date of the codex is the one given in the works cited here, which do not state its basis.",
   "textDateNote": "The text is about 900 years older than this copy. It is usually dated to the mid-1st century CE; Casson proposed 40-70 CE.",
   "found": {
    "label": "Constantinople (first recorded location, not an excavation)",

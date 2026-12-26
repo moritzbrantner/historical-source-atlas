@@ -465,9 +465,13 @@ button.c3 {
   fill: #ffffff;
 }
 .mark rect,
-.mark .target,
-.mark.on .target {
+.mark .target {
   fill: transparent;
+}
+/* Only the areas take the pointer: a dot or a name can reach into the area of a neighbour. */
+.map .mark circle,
+.map .mark text {
+  pointer-events: none;
 }
 .journey {
   min-height: 220px;
@@ -530,6 +534,9 @@ button.c3 {
 }
 .steps b {
   color: var(--c1);
+}
+.steps button[aria-pressed="true"] b {
+  color: var(--foreground);
 }
 
 /* Lists and source pages */
@@ -823,6 +830,11 @@ button.gap-row {
   align-items: center;
   padding-block: 3px;
   border-top: 1px solid var(--border);
+}
+.witness-note {
+  display: block;
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
 }
 .witness.off {
   opacity: 0.28;

@@ -4,6 +4,7 @@ import { geoNaturalEarth1, geoPath } from "d3-geo";
 import { useMemo } from "react";
 
 import type { SourceCard } from "../lib/atlas";
+import { type Point, areaAround, spread } from "../lib/dots";
 import type { LinkRecord } from "../lib/records";
 import { t } from "../lib/text";
 import { linkColour, shortLabel } from "../lib/web";
@@ -32,7 +33,7 @@ export function LinkMap({
   onPick: (id: string) => void;
 }) {
   const height = Math.max(300, Math.min(600, width * 0.52));
-  const { at, coast } = useMemo(() => {
+  const { at, areas, coast } = useMemo(() => {
     const projection = geoNaturalEarth1().fitExtent(
       [
         [26, 26],
@@ -45,19 +46,19 @@ export function LinkMap({
           .map(({ found }) => [found.lon, found.lat]),
       },
     );
+    const dots = spread(
+      sources.map(({ found }) => projection([found.lon, found.lat])!),
+      9,
+    );
     return {
       coast: geoPath(projection)(land) ?? "",
-      at: new Map(
-        sources.map(({ id, found }) => [
-          id,
-          projection([found.lon, found.lat]) as [number, number],
-        ]),
-      ),
+      at: new Map(sources.map(({ id }, i) => [id, dots[i]!])),
+      areas: new Map(sources.map(({ id }, i) => [id, areaAround(dots[i]!, dots, 14)])),
     };
   }, [sources, width, height]);
 
   const taken: [number, number, number, number][] = [];
-  function placeLabel(name: string, [x, y]: [number, number]) {
+  function placeLabel(name: string, [x, y]: Point) {
     const length = name.length * 7.2;
     const left = x + length + 14 > width ? x - length - 10 : x + 10;
     for (const shift of [5, 20, -10, 35, -25]) {
@@ -83,52 +84,52 @@ export function LinkMap({
   }
 
   return (
-    <svg
-      className="web-chart map"
-      viewBox={`0 0 ${width} ${height}`}
-      style={{ height }}
-      role="group"
-      aria-label={label}
-    >
-      <path className="land" d={coast} />
-      {links.map((link) => {
-        const [a, b] = [at.get(link.from)!, at.get(link.to)!];
-        const bend = Math.hypot(a[0] - b[0], a[1] - b[1]) * 0.28;
-        return (
-          <path
-            key={link.id}
-            className="arc-on"
-            data-link={link.id}
-            d={`M${a}Q${(a[0] + b[0]) / 2} ${(a[1] + b[1]) / 2 - bend} ${b}`}
-            stroke={linkColour(link)}
-            data-tip={link.topic}
-          />
-        );
-      })}
-      {/* Lit sources come last, so nothing covers them. */}
-      {sources
-        .filter(({ id }) => id !== offMap)
-        .toSorted((a, b) => Number(lit.has(a.id)) - Number(lit.has(b.id)))
-        .map((source) => {
-          const [x, y] = at.get(source.id)!;
-          const on = lit.has(source.id);
+    <>
+      <svg
+        className="web-chart map"
+        viewBox={`0 0 ${width} ${height}`}
+        style={{ height }}
+        role="group"
+        aria-label={label}
+      >
+        <path className="land" d={coast} />
+        {links.map((link) => {
+          const [a, b] = [at.get(link.from)!, at.get(link.to)!];
+          const bend = Math.hypot(a[0] - b[0], a[1] - b[1]) * 0.28;
           return (
-            <SourceMark
-              key={source.id}
-              source={source}
-              on={on}
-              tip={t.web.foundAt(source.label, source.found.label)}
-              onPick={onPick}
-            >
-              <circle className="target" cx={x} cy={y} r={13} />
-              <circle cx={x} cy={y} r={on ? 6 : 3} />
-              {on && placeLabel(shortLabel(source.label), [x, y])}
-            </SourceMark>
+            <path
+              key={link.id}
+              className="arc-on"
+              data-link={link.id}
+              d={`M${a}Q${(a[0] + b[0]) / 2} ${(a[1] + b[1]) / 2 - bend} ${b}`}
+              stroke={linkColour(link)}
+              data-tip={link.topic}
+            />
           );
         })}
-      <text x={12} y={height - 12}>
-        {t.web.offMap}
-      </text>
-    </svg>
+        {/* Lit sources come last, so nothing covers them. */}
+        {sources
+          .filter(({ id }) => id !== offMap)
+          .toSorted((a, b) => Number(lit.has(a.id)) - Number(lit.has(b.id)))
+          .map((source) => {
+            const [x, y] = at.get(source.id)!;
+            const on = lit.has(source.id);
+            return (
+              <SourceMark
+                key={source.id}
+                source={source}
+                on={on}
+                tip={t.web.foundAt(source.label, source.found.label)}
+                onPick={onPick}
+              >
+                <polygon className="target" points={areas.get(source.id)!.join(" ")} />
+                <circle cx={x} cy={y} r={on ? 6 : 3} />
+                {on && placeLabel(shortLabel(source.label), [x, y])}
+              </SourceMark>
+            );
+          })}
+      </svg>
+      <p className="quiet">{t.web.offMap}</p>
+    </>
   );
 }

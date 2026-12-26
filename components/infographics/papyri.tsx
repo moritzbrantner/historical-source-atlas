@@ -6,7 +6,7 @@ import {
   NativeSelectOption,
 } from "@moritzbrantner/ui/components/stable/native-select";
 import { Slider } from "@moritzbrantner/ui/components/stable/slider";
-import { type CSSProperties, memo, useEffect, useMemo, useState } from "react";
+import { type CSSProperties, memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import {
   type Dating,
@@ -20,7 +20,7 @@ import {
 import { WithQuery, oneOf, setQuery } from "../../lib/query";
 import type { Papyri, Papyrus } from "../../lib/records";
 import { t } from "../../lib/text";
-import { External, Figures } from "../parts";
+import { External, Figures, moveAlong, reveal } from "../parts";
 
 type Props = { data: Papyri };
 
@@ -44,13 +44,22 @@ function Coverage({ data, query }: Props & { query: URLSearchParams }) {
   const seen = useMemo(() => coverage(data, year, school), [data, year, school]);
   const [playing, setPlaying] = useState(false);
 
+  const note = useRef<HTMLDivElement>(null);
+  const pick = useCallback((next: string) => {
+    setQuery({ show: next });
+    reveal(note.current);
+  }, []);
+
   const setYear = (next: number) =>
     setQuery({ year: next === start ? undefined : `${next}` }, "replace");
 
   useEffect(() => {
-    if (!playing) return;
-    if (year >= last) return setPlaying(false);
-    const timer = setTimeout(() => setYear(year + step), 420);
+    // At the end, the address still has to follow a click on Play back to the first year.
+    if (!playing || year >= last) return;
+    const timer = setTimeout(() => {
+      setYear(year + step);
+      if (year + step >= last) setPlaying(false);
+    }, 420);
     return () => clearTimeout(timer);
   }, [playing, year]);
 
@@ -114,12 +123,20 @@ function Coverage({ data, query }: Props & { query: URLSearchParams }) {
           [`${seen.papyri}`, t.papyri.papyri(data.papyri.length)],
         ]}
       />
-      <Details data={data} year={year} school={school} show={show} />
+      {/* While the years run, the list changes several times a second. */}
+      <div ref={note} aria-live={playing ? "off" : "polite"}>
+        <Details data={data} year={year} school={school} show={show} />
+      </div>
       <div className="split">
         <div>
           {data.books.map((book, i) => (
             <div key={book.name} className="book">
-              <button type="button" onClick={() => setQuery({ show: book.name })}>
+              <button
+                type="button"
+                aria-pressed={show === book.name}
+                onKeyDown={moveAlong}
+                onClick={() => pick(book.name)}
+              >
                 {book.name}
               </button>
               {book.verses.map((total, chapter) => (
@@ -129,12 +146,13 @@ function Coverage({ data, query }: Props & { query: URLSearchParams }) {
                   seen={seen.cells[i]![chapter]!}
                   total={total}
                   year={year}
+                  onPick={pick}
                 />
               ))}
             </div>
           ))}
         </div>
-        <Strips data={data} year={year} school={school} />
+        <Strips data={data} year={year} school={school} onPick={pick} />
       </div>
     </section>
   );
@@ -145,28 +163,41 @@ const Cell = memo(function Cell({
   seen,
   total,
   year,
+  onPick,
 }: {
   name: string;
   seen: number;
   total: number;
   year: number;
+  onPick: (name: string) => void;
 }) {
   const text = t.papyri.cell(name, seen, total, year);
   return (
     <button
       type="button"
       className="cell"
-      // The books are the keyboard stops; 260 more would bury the rest of the page.
+      // The books are the keyboard stops; the arrow keys lead on to their chapters.
       tabIndex={-1}
       aria-label={text}
       data-tip={text}
       style={{ "--v": seen ? 18 + (82 * seen) / total : 0 } as CSSProperties}
-      onClick={() => setQuery({ show: name })}
+      onKeyDown={moveAlong}
+      onClick={() => onPick(name)}
     />
   );
 });
 
-function Strips({ data, year, school }: { data: Papyri; year: number; school: DatingSchool }) {
+function Strips({
+  data,
+  year,
+  school,
+  onPick,
+}: {
+  data: Papyri;
+  year: number;
+  school: DatingSchool;
+  onPick: (id: string) => void;
+}) {
   const rows = useMemo(
     () =>
       data.papyri
@@ -196,7 +227,7 @@ function Strips({ data, year, school }: { data: Papyri; year: number; school: Da
               className={date.end <= year ? "strip on" : "strip"}
               aria-label={text}
               data-tip={text}
-              onClick={() => setQuery({ show: papyrus.id })}
+              onClick={() => onPick(papyrus.id)}
             >
               <i
                 style={{

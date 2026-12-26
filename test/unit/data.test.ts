@@ -157,6 +157,8 @@ describe("papyri", () => {
     expect(has("P75", "John", 8, 1)).toBe(false);
     expect(has("P75", "Luke", 22, 42)).toBe(true);
     expect(has("P75", "Luke", 22, 43)).toBe(false);
+    expect(has("P69", "Luke", 22, 42)).toBe(true);
+    expect(has("P69", "Luke", 22, 43)).toBe(false);
   });
 });
 
@@ -169,7 +171,7 @@ test("the centuries add up", () => {
 test("the page about the scrolls states the right numbers", () => {
   const names = scrolls.books.flatMap(({ scrolls }) => scrolls.map(({ name }) => name));
   expect(new Set(names).size).toBe(223);
-  expect(names.length - new Set(names).size).toBe(4);
+  expect(names.length - new Set(names).size).toBe(5);
   const most = scrolls.books.toSorted((a, b) => b.scrolls.length - a.scrolls.length)[0]!;
   expect(most.book).toBe("Psalms");
   expect(
@@ -197,6 +199,11 @@ test("thirteen canon lists give each book a known status", () => {
       expect(status === null || status! in t.canon.legend).toBe(true);
     }
   }
+});
+
+test("no working note of the research is shown to visitors", () => {
+  const all = JSON.stringify([sources, links, tellings, works, papyri, scrolls, variants, canon]);
+  expect(all.match(/.{40}(?:pages? (?:I )?opened|not opened|\[\d+\]").{20}/)).toBeNull();
 });
 
 test("every address in the data is a web address", () => {

@@ -167,9 +167,10 @@ function WitnessRow({
         ? { right: `calc(${100 - from}% + 8px)` }
         : { left: `calc(max(${to}%, ${from}% + 10px) + 8px)` };
   return (
-    <li className={off ? "witness off" : "witness"} data-tip={witness.note}>
+    <li className={off ? "witness off" : "witness"}>
       <span>
         {witness.name} <small className="inline-date">{witness.dateText}</small>
+        {witness.note && <small className="witness-note">{witness.note}</small>}
       </span>
       <span className="track" aria-hidden="true">
         {from !== null && (
