@@ -137,10 +137,8 @@ test("typing a name does not stop at a shorter one", async ({ page }) => {
 test("the diagram keeps the keyboard focus nearby", async ({ page }) => {
   await page.goto("connections/");
   const diagram = page.getByRole("group", { name: "What is joined to Tutankhamun" });
-  await diagram.getByRole("button", { name: /^Howard Carter/ }).press("Enter");
-  await expect(
-    page.getByRole("heading", { name: "What is joined to Howard Carter" }),
-  ).toBeFocused();
+  await diagram.getByRole("button", { name: /^Akhenaten/ }).press("Enter");
+  await expect(page.getByRole("heading", { name: "What is joined to Akhenaten" })).toBeFocused();
 });
 
 test("a dot for several entries lists them", async ({ page }) => {

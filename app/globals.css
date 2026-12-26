@@ -486,7 +486,7 @@ button.c3 {
   fill: transparent;
   stroke: none;
 }
-.records-map .mark text {
+.records-map .mark text:not(.name) {
   fill: var(--background);
   stroke: none;
   font-size: 13px;

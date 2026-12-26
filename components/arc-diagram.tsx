@@ -36,7 +36,7 @@ export function ArcDiagram({ width, sources, links, active, lit, onPick }: Props
   const places = apart(
     named.map(({ id }) => position(id)),
     wide ? 18 : 20,
-    wide ? [24, width - 8] : [12, height - 12],
+    wide ? [32, width - 8] : [12, height - 12],
   );
   const labelAt = new Map(named.map(({ id }, i) => [id, places[i]!]));
 

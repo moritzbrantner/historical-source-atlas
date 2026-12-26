@@ -6,8 +6,9 @@ import Link from "next/link";
 import { useMemo } from "react";
 
 import type { Card } from "../lib/atlas";
-import { cluster } from "../lib/dots";
+import { cluster, placeNames } from "../lib/dots";
 import { t } from "../lib/text";
+import { shortLabel } from "../lib/web";
 import { land } from "./world";
 
 type Props = {
@@ -26,6 +27,16 @@ type Props = {
 const inView = ({ found }: Card) => found.lon > -30;
 /** More names than this are easier to find on the map than in a list. */
 const mostNames = 40;
+
+/** The place most entries of a dot share, without its finer details. */
+function placeOf(members: readonly Card[]) {
+  const counts = new Map<string, number>();
+  for (const { found } of members) {
+    const place = found.label.split(/[,(;]/)[0]!.trim();
+    counts.set(place, (counts.get(place) ?? 0) + 1);
+  }
+  return [...counts].toSorted(([, a], [, b]) => b - a)[0]![0];
+}
 
 function layout(records: readonly Card[], width: number, height: number, margin: number) {
   const lons = records.map(({ found }) => found.lon);
@@ -94,6 +105,23 @@ export function RecordMap({ width, records, label, href, tip, path, onOpen }: Pr
     };
   }, [near, records, path, width, height]);
 
+  // On the whole map the names of single entries among large groups would mislead.
+  const names = placeNames(
+    (zoomed || dots.length <= 12 ? dots : []).map(({ at, members, radius }) => ({
+      at,
+      radius,
+      name: shortLabel(members.length === 1 ? members[0]!.label : placeOf(members)),
+    })),
+    width,
+    height,
+  );
+  const nameOf = (i: number, members: readonly Card[]) =>
+    names[i] && (
+      <text className="name" {...names[i]}>
+        {shortLabel(members.length === 1 ? members[0]!.label : placeOf(members))}
+      </text>
+    );
+
   return (
     <>
       <svg
@@ -104,7 +132,7 @@ export function RecordMap({ width, records, label, href, tip, path, onOpen }: Pr
         aria-label={label}
       >
         <path className="land" d={coast} />
-        {dots.map(({ at: [x, y], members, radius }) => {
+        {dots.map(({ at: [x, y], members, radius }, i) => {
           const one = members[0]!;
           if (members.length === 1) {
             return (
@@ -117,6 +145,7 @@ export function RecordMap({ width, records, label, href, tip, path, onOpen }: Pr
               >
                 <circle className="target" cx={x} cy={y} r={radius + 3} />
                 <circle cx={x} cy={y} r={radius} />
+                {nameOf(i, members)}
               </Link>
             );
           }
@@ -141,6 +170,7 @@ export function RecordMap({ width, records, label, href, tip, path, onOpen }: Pr
               <text x={x} y={y + 4.5} textAnchor="middle">
                 {members.length}
               </text>
+              {nameOf(i, members)}
             </g>
           );
         })}
