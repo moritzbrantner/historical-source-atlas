@@ -57,7 +57,15 @@ export function LinkMap({
     };
   }, [sources, width, height]);
 
-  const taken: [number, number, number, number][] = [];
+  // With many sources lit, large dots would merge into one patch.
+  const size = lit.size > 20 ? 4 : 6;
+  // A name may cover neither another name nor a lit dot.
+  const taken = sources
+    .filter(({ id }) => lit.has(id))
+    .map(({ id }): [number, number, number, number] => {
+      const [x, y] = at.get(id)!;
+      return [x - size, y - size, x + size, y + size];
+    });
   function placeLabel(name: string, [x, y]: Point) {
     const length = name.length * 7.2;
     const left = x + length + 14 > width ? x - length - 10 : x + 10;
@@ -68,10 +76,12 @@ export function LinkMap({
         left + length,
         y + shift + 3,
       ];
-      const free = taken.every(
-        (other) =>
-          box[0] >= other[2] || box[2] <= other[0] || box[1] >= other[3] || box[3] <= other[1],
-      );
+      const free =
+        left >= 0 &&
+        taken.every(
+          (other) =>
+            box[0] >= other[2] || box[2] <= other[0] || box[1] >= other[3] || box[3] <= other[1],
+        );
       if (!free) continue;
       taken.push(box);
       return (
@@ -123,7 +133,7 @@ export function LinkMap({
                 onPick={onPick}
               >
                 <polygon className="target" points={areas.get(source.id)!.join(" ")} />
-                <circle cx={x} cy={y} r={on ? 6 : 3} />
+                <circle cx={x} cy={y} r={on ? size : 3} />
                 {on && placeLabel(shortLabel(source.label), [x, y])}
               </SourceMark>
             );
