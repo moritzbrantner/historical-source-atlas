@@ -5,8 +5,10 @@ import { links, sources } from "../../lib/records";
 import { projectMapPlaceClaims, projectTimelineClaims } from "../../domain";
 
 test("every source is dated and placed once", () => {
-  expect(projectTimelineClaims(atlas.model)).toHaveLength(sources.length);
-  expect(projectMapPlaceClaims(atlas.model)).toHaveLength(sources.length);
+  const claims = (kind: string, all: readonly { assertion: { id: string } }[]) =>
+    all.filter(({ assertion }) => assertion.id.startsWith(kind));
+  expect(claims("made:", projectTimelineClaims(atlas.model))).toHaveLength(sources.length);
+  expect(claims("found:", projectMapPlaceClaims(atlas.model))).toHaveLength(sources.length);
   const cards = sourceCards();
   expect(cards).toHaveLength(sources.length);
   expect(cards.map(({ startYear }) => startYear)).toEqual(

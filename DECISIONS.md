@@ -81,3 +81,24 @@ Contents, dates and holders come from the register, read through its public inte
 ### Consequences
 
 - The register states no licence for this data that we could find. The site credits it and uses 138 of about 5,700 entries.
+
+## DEC-0009: Subjects and relations beside sources and links
+
+- **Date:** 2026-12-26
+- **Status:** accepted by the owner
+
+### Context
+
+The atlas only had pages for sources. The owner wants the persons, peoples, places, buildings and events around them as well, joined to the sources and to each other.
+
+### Decision
+
+- `data/subjects.json` holds the five kinds, `data/relations.json` what joins them. Links between two sources stay in `data/links.json`.
+- The types of relation are a fixed list with the kinds each may join, so a mistake such as a building that "ruled" a person fails the tests.
+- Every relation has its own evidence, page and strength. Religious and later traditions are kept, and marked as traditions.
+- In the evidence model of DEC-0004, subjects are historical entities and relations are assertions.
+
+### Consequences
+
+- Every subject has a page with everything joined to it, and a chain can be found between any two records.
+- Subjects are added region by region. What is missing says nothing about its importance.

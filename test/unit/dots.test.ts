@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
 
-import { type Point, areaAround, spread } from "../../lib/dots";
+import { type Point, apart, areaAround, spread } from "../../lib/dots";
 
 test("dots on one spot come apart, lone dots stay", () => {
   const dots = spread(
@@ -29,4 +29,13 @@ test("an area ends halfway to the neighbour", () => {
   expect(Math.max(...left!.map(([x]) => x))).toBeCloseTo(4);
   expect(Math.min(...right!.map(([x]) => x))).toBeCloseTo(4);
   expect(Math.min(...left!.map(([x]) => x))).toBeCloseTo(-14);
+});
+
+test("names on a line come apart, keep their order and stay within the ends", () => {
+  const places = apart([0, 1, 2, 90, 100], 10, [0, 100]);
+  for (const [i, place] of places.entries()) {
+    expect(place).toBeGreaterThanOrEqual(-0.5);
+    expect(place).toBeLessThanOrEqual(100.5);
+    if (i) expect(place - places[i - 1]!).toBeGreaterThan(9);
+  }
 });

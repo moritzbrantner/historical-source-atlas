@@ -1,0 +1,2625 @@
+[
+ {
+  "region": "egypt",
+  "id": "victory-stele-of-piye.surprise",
+  "was": "Most of the defeated rulers were not let into his palace, because they were uncircumcised and ate fish.",
+  "now": "Of the rulers who came to submit at the end, only Namlot was let into the palace. The others were kept out as uncircumcised and eaters of fish.",
+  "why": "The text speaks of one final group of rulers, with one admitted; \"most of the defeated rulers\" was too loose.",
+  "url": "http://www.attalus.org/egypt/piye.html"
+ },
+ {
+  "region": "egypt",
+  "id": "victory-stele-of-piye.summary",
+  "was": " It shows him as more pious than the Egyptians he beat.",
+  "now": " It presents him as a pious king acting for the god Amun.",
+  "why": "The comparison with the Egyptians is an interpretation that the cited pages do not make.",
+  "url": "http://www.attalus.org/egypt/piye.html"
+ },
+ {
+  "region": "egypt",
+  "id": "medinet-habu-inscriptions.survivedBy",
+  "was": "a stone temple that a Coptic town later filled and protected",
+  "now": "the walls of a stone temple that stayed standing while a Coptic town filled its grounds",
+  "why": "The page does not say that the town protected the temple.",
+  "url": "https://en.wikipedia.org/wiki/Medinet_Habu"
+ },
+ {
+  "region": "egypt",
+  "id": "medinet-habu-inscriptions.dispute[0].heldBy",
+  "was": "Gaston Maspero, Eduard Meyer and others, as reported",
+  "now": "Gaston Maspero, Eduard Meyer and the older consensus, as reported",
+  "why": "The page says the migration theory was for long the generally accepted one.",
+  "url": "https://en.wikipedia.org/wiki/Sea_Peoples"
+ },
+ {
+  "region": "egypt",
+  "id": "khufu.dispute",
+  "was": "only the three ancient figures (Turin list, Herodotus, Manetho)",
+  "now": "More than 23 years: dates in workmen's inscriptions reach the 28th or 29th year, but the exact length cannot be fixed.",
+  "why": "The modern view, which the page prefers, was missing; the page calls the 50 and 63 years exaggerated or misread.",
+  "url": "https://en.wikipedia.org/wiki/Khufu"
+ },
+ {
+  "region": "egypt",
+  "id": "hatshepsut.dateLabel",
+  "was": "c. 1505-1458 BC, ruled from about 1479",
+  "now": "born 1505-1495 BC, ruled c. 1479-1458 BC",
+  "why": "The page gives a ten-year range for the birth.",
+  "url": "https://en.wikipedia.org/wiki/Hatshepsut"
+ },
+ {
+  "region": "egypt",
+  "id": "hatshepsut.citations.supports",
+  "was": "Temple, Punt reliefs and claim of divine birth",
+  "now": "Temple, Punt reliefs and cults",
+  "why": "The page says nothing of a divine birth.",
+  "url": "https://egymonuments.gov.eg/monuments/hatshepsut-temple/"
+ },
+ {
+  "region": "egypt",
+  "id": "taharqa.point",
+  "was": "{\"lat\": 16.9333, \"lon\": 33.7264, \"label\": \"Kush, Sudan\", \"certainty\": \"probable\"}",
+  "now": "{\"lat\": 18.5367, \"lon\": 31.8283, \"label\": \"Napata region, Sudan (buried at Nuri)\", \"certainty\": \"probable\"}",
+  "why": "The marker stood at Meroe, but UCL gives his burial at Nuri, in the Napatan region.",
+  "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/taharqo.html"
+ },
+ {
+  "region": "egypt",
+  "id": "taharqa.summary",
+  "was": "built from the Delta to the Fourth Cataract",
+  "now": "built from Tanis in the Delta to Kawa and Sanam in Nubia",
+  "why": "No cited page names the Fourth Cataract; UCL lists Tanis, Kawa and Sanam.",
+  "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/taharqo.html"
+ },
+ {
+  "region": "egypt",
+  "id": "ptolemy-i.dateLabel",
+  "was": "c. 369/368-282 BC",
+  "now": "c. 369/367-282 BC",
+  "why": "Livius gives 367, Wikipedia 369/68.",
+  "url": "https://www.livius.org/articles/person/ptolemy-i-soter/"
+ },
+ {
+  "region": "egypt",
+  "id": "ptolemy-i.citations.supports",
+  "was": "Career and the body of Alexander",
+  "now": "Birth, family and career",
+  "why": "The page does not mention the body of Alexander.",
+  "url": "https://www.livius.org/articles/person/ptolemy-i-soter/"
+ },
+ {
+  "region": "egypt",
+  "id": "ptolemy-ii.summary",
+  "was": "An Indian king, Ashoka, names him in an edict cut in rock in Pakistan.",
+  "now": "The rock edicts of the Indian king Ashoka name a King Ptolemy, who is usually taken to be him.",
+  "why": "The edicts give only the name Ptolemy; the identification is modern (the relation already said so).",
+  "url": "https://en.wikipedia.org/wiki/Edicts_of_Ashoka"
+ },
+ {
+  "region": "egypt",
+  "id": "ptolemy-ii.surprise",
+  "was": "A Greek legend has him send for seventy-two Jewish elders to translate the Law of Moses for his library.",
+  "now": "The Letter of Aristeas credits him with having the Hebrew scriptures put into Greek, an account that historians find unlikely to be true.",
+  "why": "The cited page names the Letter of Aristeas and judges the story unlikely; it does not call it a Greek legend or give the number of elders.",
+  "url": "https://en.wikipedia.org/wiki/Ptolemy_II_Philadelphus"
+ },
+ {
+  "region": "egypt",
+  "id": "ptolemy-ii.citations.supports",
+  "was": "Life and policy",
+  "now": "Dates, crowning in 282 BC, Nubian expedition of 275 BC",
+  "why": "More exact description of the page.",
+  "url": "https://www.livius.org/articles/person/ptolemy-ii-philadelphus/"
+ },
+ {
+  "region": "egypt",
+  "id": "lighthouse-of-alexandria.citations",
+  "was": "{\"title\": \"Ptolemy II Philadelphus\", \"publisher\": \"Livius\", \"url\": \"https://www.livius.org/articles/person/ptolemy-ii-philadelphus/\", \"supports\": \"Completion under Ptolemy II\"}",
+  "now": "removed",
+  "why": "The page does not mention the lighthouse.",
+  "url": "https://www.livius.org/articles/person/ptolemy-ii-philadelphus/"
+ },
+ {
+  "region": "egypt",
+  "id": "cleopatra-vii.summary",
+  "was": "Almost everything written about her comes from the side that won.",
+  "now": "Roman histories and poems, which shaped her later fame, are mostly critical of her.",
+  "why": "The page says Roman writing was generally critical, not that almost all evidence is from the winners.",
+  "url": "https://en.wikipedia.org/wiki/Cleopatra"
+ },
+ {
+  "region": "egypt",
+  "id": "cleopatra-vii.surprise",
+  "was": "She was the first ruler of her Macedonian dynasty known to have learned Egyptian, almost 300 years after it took power.",
+  "now": "She is the only ruler of her Macedonian dynasty known to have learned Egyptian, though it had held the country for more than 200 years.",
+  "why": "The page says \"only\"; from about 305 BC to her accession in 51 BC is some 250 years, not almost 300.",
+  "url": "https://en.wikipedia.org/wiki/Cleopatra"
+ },
+ {
+  "region": "egypt",
+  "id": "cleopatra-vii.dispute[1].claim",
+  "was": "She used poison, taken by a sharp implement or an ointment.",
+  "now": "She took or applied poison in another way, by a sharp implement or an ointment.",
+  "why": "The asp is poison as well; the two positions overlapped.",
+  "url": "https://en.wikipedia.org/wiki/Cleopatra"
+ },
+ {
+  "region": "egypt",
+  "id": "jean-francois-champollion.dispute[1]",
+  "was": "{\"claim\": \"Champollion reached the system on his own; Young had read only a few signs and not the principle.\", \"heldBy\": \"Champollion and his supporters, as reported\", \"url\": \"https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion\"}",
+  "now": "{\"claim\": \"The decipherment was his own: Young had found the value of a few signs but had not worked out the grammar.\", \"heldBy\": \"Champollion and most later Egyptologists, as reported\", \"url\": \"https://en.wikipedia.org/wiki/Thomas_Young_(scientist)\"}",
+  "why": "Reworded to what the page states: six correct sign values, grammar not deduced.",
+  "url": "https://en.wikipedia.org/wiki/Thomas_Young_(scientist)"
+ },
+ {
+  "region": "egypt",
+  "id": "jean-francois-champollion.surprise",
+  "was": "He is said to have cried 'I've got it!' to his brother and then collapsed for five days.",
+  "now": "He is said to have cried 'I've got it!' to his brother, fainted and come round only five days later.",
+  "why": "Clearer; Smithsonian calls the five days popular lore.",
+  "url": "https://www.smithsonianmag.com/history/rosetta-stone-hieroglyphs-champollion-decipherment-egypt-180980834/"
+ },
+ {
+  "region": "egypt",
+  "id": "thomas-young.citations",
+  "was": "no cited page showed the reading of the name Ptolemy",
+  "now": "{\"title\": \"Two Hundred Years Ago, the Rosetta Stone Unlocked the Secrets of Ancient Egypt\", \"publisher\": \"Smithsonian Magazine\", \"url\": \"https://www.smithsonianmag.com/history/rosetta-stone-hieroglyphs-champollion-decipherment-egypt-180980834/\", \"supports\": \"Young's reading of the cartouche of Ptolemy\"}",
+  "why": "Source added for the claim.",
+  "url": "https://www.smithsonianmag.com/history/rosetta-stone-hieroglyphs-champollion-decipherment-egypt-180980834/"
+ },
+ {
+  "region": "egypt",
+  "id": "sea-peoples.surprise",
+  "was": "No ancient text calls them the 'Sea Peoples'; the name goes back to French Egyptologists of the 19th century.",
+  "now": "The collective name is modern. Emmanuel de Rougé coined it in 1855 from Egyptian captions that call two of the groups 'of the sea'.",
+  "why": "Too strong: the Egyptian captions label the Sherden and Teresh as \"of the sea\". Only the collective name is modern.",
+  "url": "https://en.wikipedia.org/wiki/Sea_Peoples"
+ },
+ {
+  "region": "egypt",
+  "id": "thebes-egypt.summary",
+  "was": "An Assyrian army sacked it in 663 BC.",
+  "now": "An Assyrian army took it in 663 BC and claims to have plundered it, but digs have found no trace of destruction.",
+  "why": "A royal boast stood as fact. The page says archaeology shows no sign of destruction or plunder.",
+  "url": "https://en.wikipedia.org/wiki/Sack_of_Thebes"
+ },
+ {
+  "region": "egypt",
+  "id": "thebes-egypt.citations",
+  "was": "missing",
+  "now": "{\"title\": \"Sack of Thebes\", \"publisher\": \"Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Sack_of_Thebes\", \"supports\": \"Assyrian claims and the archaeological evidence against them\"}",
+  "why": "Supports the corrected sentence.",
+  "url": "https://en.wikipedia.org/wiki/Sack_of_Thebes"
+ },
+ {
+  "region": "egypt",
+  "id": "oxyrhynchus.citations.supports",
+  "was": "Mention as Per-Medjed on the stele",
+  "now": "Mention of the town on the stele",
+  "why": "The translation shows the name Oxyrhynchus, not Per-Medjed.",
+  "url": "http://www.attalus.org/egypt/piye.html"
+ },
+ {
+  "region": "egypt",
+  "id": "elephantine.surprise",
+  "was": "and it was burned down in 410 BC after the priests of the neighbouring god Khnum had bribed the Persian commander.",
+  "now": "burned down in 410 BC by a Persian commander who is said to have been bribed by the priests of the neighbouring god Khnum.",
+  "why": "The bribe is an accusation, so it is reported as one.",
+  "url": "https://en.wikipedia.org/wiki/Elephantine"
+ },
+ {
+  "region": "egypt",
+  "id": "giza.surprise",
+  "was": "The Prussian expedition of 1842 recorded more than 130 tombs of nobles in the area around the pyramids.",
+  "now": "While Flinders Petrie measured the pyramids he lived in an ancient tomb on the plateau.",
+  "why": "The 130 tombs belong to Giza, Abusir, Saqqara and Dahshur together, not to Giza alone.",
+  "url": "https://en.wikipedia.org/wiki/Karl_Richard_Lepsius"
+ },
+ {
+  "region": "egypt",
+  "id": "giza.citations.supports",
+  "was": "Tombs recorded in 1842 and 1843",
+  "now": "Expedition of 1842 and 1843",
+  "why": "Follows the change above.",
+  "url": "https://en.wikipedia.org/wiki/Karl_Richard_Lepsius"
+ },
+ {
+  "region": "egypt",
+  "id": "giza.citations",
+  "was": "missing",
+  "now": "{\"title\": \"Flinders Petrie\", \"publisher\": \"Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Flinders_Petrie\", \"supports\": \"Survey of Giza and the tomb he lived in\"}",
+  "why": "Supports the new surprise.",
+  "url": "https://en.wikipedia.org/wiki/Flinders_Petrie"
+ },
+ {
+  "region": "egypt",
+  "id": "philae-temple.dispute[1]",
+  "was": "{\"claim\": \"The importance of that event has been questioned; the cult had already faded.\", \"heldBy\": \"Recent scholars, as reported\", \"url\": \"https://en.wikipedia.org/wiki/Philae\"}",
+  "now": "{\"claim\": \"Its weight is doubtful: organised worship at Philae had already ended in the fifth century, and some old beliefs lived on after 537.\", \"heldBy\": \"Jitse Dijkstra, as reported\", \"url\": \"https://en.wikipedia.org/wiki/Philae\"}",
+  "why": "The page names the scholar and his argument.",
+  "url": "https://en.wikipedia.org/wiki/Philae"
+ },
+ {
+  "region": "egypt",
+  "id": "medinet-habu.dateBasis",
+  "was": "a smaller temple there goes back to Hatshepsut and Thutmose III",
+  "now": "a smaller, older temple there was rebuilt by Hatshepsut and Thutmose III",
+  "why": "The page says both rulers found an older temple there and restored it.",
+  "url": "https://en.wikipedia.org/wiki/Medinet_Habu"
+ },
+ {
+  "region": "egypt",
+  "id": "medinet-habu.surprise",
+  "was": "Scribes are shown counting the dead by heaps of cut-off hands.",
+  "now": "One relief shows the cut-off hands of dead enemies being counted.",
+  "why": "None of the cited pages supported the claim; now worded after a page that does.",
+  "url": "https://library.biblicalarchaeology.org/department/hands-off-the-severed-hands-of-the-hyksos-capital/severed-hands-at-medinet-habu_p4xg5n/"
+ },
+ {
+  "region": "egypt",
+  "id": "medinet-habu.citations",
+  "was": "missing",
+  "now": "{\"title\": \"Severed hands at Medinet Habu\", \"publisher\": \"Biblical Archaeology Society Library\", \"url\": \"https://library.biblicalarchaeology.org/department/hands-off-the-severed-hands-of-the-hyksos-capital/severed-hands-at-medinet-habu_p4xg5n/\", \"supports\": \"Relief with the counting of severed hands\"}",
+  "why": "Source for the surprise.",
+  "url": "https://library.biblicalarchaeology.org/department/hands-off-the-severed-hands-of-the-hyksos-capital/severed-hands-at-medinet-habu_p4xg5n/"
+ },
+ {
+  "region": "egypt",
+  "id": "hatshepsut-temple.summary",
+  "was": "The name Deir el-Bahari comes from a later Coptic monastery on the site.",
+  "now": "A Coptic monastery stood in its ruins between the 6th and 8th centuries AD.",
+  "why": "The cited pages give the monastery but not the origin of the name.",
+  "url": "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+ },
+ {
+  "region": "egypt",
+  "id": "hatshepsut-temple.surprise",
+  "was": "One relief shows two obelisks travelling by ship from the quarry to Karnak.",
+  "now": "One relief shows two obelisks on their way from the quarries in the south to Karnak.",
+  "why": "The cited pages show the transport but not the ship.",
+  "url": "https://en.wikipedia.org/wiki/Mortuary_temple_of_Hatshepsut"
+ },
+ {
+  "region": "egypt",
+  "id": "amarna-period.startYear",
+  "was": "-1353",
+  "now": "-1348",
+  "why": "The cited page gives c. 1348-1320 BC.",
+  "url": "https://en.wikipedia.org/wiki/Amarna_Period"
+ },
+ {
+  "region": "egypt",
+  "id": "amarna-period.dateLabel",
+  "was": "c. 1353-1320 BC",
+  "now": "c. 1348-1320 BC",
+  "why": "The cited page gives c. 1348-1320 BC, not 1353.",
+  "url": "https://en.wikipedia.org/wiki/Amarna_Period"
+ },
+ {
+  "region": "egypt",
+  "id": "amarna-period.dateBasis",
+  "was": "From the accession of Akhenaten to the end of his successors; the limits are drawn in different ways.",
+  "now": "From the time the royal court moved to Amarna to the end of the kings who followed Akhenaten; the limits are drawn in different ways.",
+  "why": "Matches the corrected dates.",
+  "url": "https://en.wikipedia.org/wiki/Amarna_Period"
+ },
+ {
+  "region": "egypt",
+  "id": "ramesses-iii.dateBasis",
+  "was": "Regnal dates; his birth year is not known.",
+  "now": "Regnal dates; the reign is also given as 1187-1156 or 1185-1154 BC. His birth year is not known.",
+  "why": "Three different spans stand on the cited pages.",
+  "url": "https://en.wikipedia.org/wiki/Ramesses_III"
+ },
+ {
+  "region": "egypt",
+  "id": "piye.summary",
+  "was": "received the submission of the rulers of the Delta",
+  "now": "received the submission of most rulers of the Delta",
+  "why": "Tefnakht of Sais refused to come in person.",
+  "url": "https://en.wikipedia.org/wiki/Piye"
+ },
+ {
+  "region": "egypt",
+  "id": "victory-stele-of-piye--made-by--kushites",
+  "was": "{\"explanation\": \"It is the longest report of a Kushite king in his own voice.\"}",
+  "now": "{\"explanation\": \"A Kushite king set it up in the temple of Amun at Napata to report his campaign in Egypt.\"}",
+  "why": "The superlative had no support.",
+  "url": "http://www.attalus.org/egypt/piye.html"
+ },
+ {
+  "region": "egypt",
+  "id": "victory-stele-of-piye--names--oxyrhynchus",
+  "was": "{\"explanation\": \"The town appears under its Egyptian name Per-Medjed among the places in the war.\", \"evidence\": \"Oxyrhynchus is named in the account of the campaign.\"}",
+  "now": "{\"explanation\": \"The town is one of the strongholds that joined Tefnakht and were stormed by Piye's troops.\", \"evidence\": \"The translation names Oxyrhynchus among Tefnakht's towns and tells how the troops took it.\"}",
+  "why": "The translation cited does not show the name Per-Medjed.",
+  "url": "http://www.attalus.org/egypt/piye.html"
+ },
+ {
+  "region": "egypt",
+  "id": "victory-stele-of-piye--names--karnak-temple",
+  "was": "{\"explanation\": \"He gave the grain and treasure of beaten cities to the offerings of Amun at Karnak.\"}",
+  "now": "{\"explanation\": \"The king gave the granaries of beaten cities to the offerings of Amun at Karnak.\"}",
+  "why": "The treasure went to the royal treasury; only the granaries went to Amun.",
+  "url": "http://www.attalus.org/egypt/piye.html"
+ },
+ {
+  "region": "egypt",
+  "id": "piye--conquered--egyptians",
+  "was": "{\"explanation\": \"The rulers of Middle Egypt and the Delta gave him their submission; he left them in office.\", \"evidence\": \"The stele tells how the rulers of Egypt submitted.\", \"url\": \"http://www.attalus.org/egypt/piye.html\"}",
+  "now": "{\"explanation\": \"Rulers of Middle Egypt and the Delta submitted to him. He then went home, and the kings of the Delta remained largely free of his control.\", \"evidence\": \"After the campaign he returned to Nubia, and the local kings of Lower Egypt could act without his oversight.\", \"url\": \"https://en.wikipedia.org/wiki/Piye\"}",
+  "why": "The stele does not say that he left the rulers in office; Wikipedia adds that his hold on the Delta stayed loose.",
+  "url": "https://en.wikipedia.org/wiki/Piye"
+ },
+ {
+  "region": "egypt",
+  "id": "piye--conquered--memphis-egypt",
+  "was": "{\"explanation\": \"He seized the boats in the harbour and climbed the walls from the river side.\"}",
+  "now": "{\"explanation\": \"He seized the boats in the harbour, and his troops went over the walls from the river side.\"}",
+  "why": "The stele has his army storm the walls on his order.",
+  "url": "http://www.attalus.org/egypt/piye.html"
+ },
+ {
+  "region": "egypt",
+  "id": "strike-papyrus--names--medinet-habu",
+  "was": "{\"strength\": \"documented\", \"explanation\": \"Their march also led to the temple of the reigning king at Medinet Habu.\"}",
+  "now": "{\"strength\": \"scholarly-inference\", \"explanation\": \"Accounts of the strike say that the workers also went to the temple of the reigning king at Medinet Habu.\"}",
+  "why": "The page describes the march, not the wording of the papyrus; the museum page and the translation seen do not name this temple.",
+  "url": "https://en.wikipedia.org/wiki/Deir_el-Medina_strikes"
+ },
+ {
+  "region": "egypt",
+  "id": "muziris-papyrus--names--alexandria",
+  "was": "{\"url\": \"https://dlib.nyu.edu/awdl/isaw/isaw-papers/8/\", \"evidence\": \"The agreement covers transport of the goods to Alexandria.\"}",
+  "now": "{\"url\": \"https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/IndOc-Gulf/MuzirisPapyrus-Casson1990.pdf\", \"evidence\": \"Casson's edition: the agreement covers the way across the desert to Koptos and down the Nile to Alexandria, where customs were due.\"}",
+  "why": "The cited article mentions Alexandria only in its bibliography.",
+  "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/IndOc-Gulf/MuzirisPapyrus-Casson1990.pdf"
+ },
+ {
+  "region": "egypt",
+  "id": "almagest--made-in--alexandria",
+  "was": "{\"explanation\": \"Claudius Ptolemy observed and wrote here; the oldest copies were made in Constantinople.\"}",
+  "now": "{\"explanation\": \"Claudius Ptolemy made the observations for this book here.\"}",
+  "why": "The cited page says nothing about Constantinople.",
+  "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ptolemy/"
+ },
+ {
+  "region": "egypt",
+  "id": "akhenaten--met--suppiluliuma-i",
+  "was": "{\"strength\": \"documented\", \"explanation\": \"The two kings knew each other through envoys and letters while Hittite power grew in Syria.\", \"evidence\": \"Akhenaten was concerned about the Hittite Empire under Suppiluliuma I; the letters include Hatti.\", \"url\": \"https://en.wikipedia.org/wiki/Akhenaten\"}",
+  "now": "{\"strength\": \"scholarly-inference\", \"explanation\": \"The Amarna archive holds letters from this Hittite king to the Egyptian court. That Akhenaten himself exchanged letters with him is an inference.\", \"evidence\": \"Four letters from Hatti are listed, from King Suppiluliuma I and Prince Zita (EA 41 to 44).\", \"url\": \"https://en.wikipedia.org/wiki/Amarna_letters\"}",
+  "why": "The cited page only says that Akhenaten was worried about Hittite power. The archive has letters from Suppiluliuma, but not a named addressee on this page.",
+  "url": "https://en.wikipedia.org/wiki/Amarna_letters"
+ },
+ {
+  "region": "egypt",
+  "id": "akhenaten--took-part-in--amarna-period",
+  "was": "{\"startYear\": -1353, \"explanation\": \"The age is named after the city he founded.\"}",
+  "now": "{\"startYear\": -1348, \"explanation\": \"He set off the changes that define this age and moved the court to Amarna.\"}",
+  "why": "Dates follow the corrected record; the name comes from the modern site name.",
+  "url": "https://en.wikipedia.org/wiki/Amarna_Period"
+ },
+ {
+  "region": "egypt",
+  "id": "nefertiti--lived-in--amarna",
+  "was": "{\"url\": \"https://www.smb.museum/en/museums-institutions/aegyptisches-museum-und-papyrussammlung/collection-research/bust-of-nefertiti/the-bust/\", \"evidence\": \"The bust was found at Tell el-Amarna in 1912.\"}",
+  "now": "{\"url\": \"https://en.wikipedia.org/wiki/Nefertiti_Bust\", \"evidence\": \"The bust was found in the sculptor Thutmose's workshop at Tell el-Amarna.\"}",
+  "why": "The workshop is not on the page cited before.",
+  "url": "https://en.wikipedia.org/wiki/Nefertiti_Bust"
+ },
+ {
+  "region": "egypt",
+  "id": "howard-carter--explored--tomb-of-tutankhamun",
+  "was": "{\"url\": \"https://www.lindahall.org/about/news/scientist-of-the-day/howard-carter/\", \"evidence\": \"He discovered the tomb and cleared about 5,000 objects by 1932.\"}",
+  "now": "{\"url\": \"https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun\", \"evidence\": \"The tomb was found on 4 November 1922, and the last shipment left for Cairo in February 1932.\"}",
+  "why": "The date of the first step is not on the page cited before.",
+  "url": "https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun"
+ },
+ {
+  "region": "egypt",
+  "id": "thutmose-iii--lived-in--valley-of-the-kings",
+  "was": "{\"explanation\": \"He is buried here in a tomb high in a cleft of the cliff.\"}",
+  "now": "{\"explanation\": \"He was buried here in a tomb high in a cleft of the cliff.\"}",
+  "why": "His body was moved to the royal cache, so \"is buried\" is wrong.",
+  "url": "https://thebanmappingproject.com/tombs/kv-34-thutmes-iii"
+ },
+ {
+  "region": "egypt",
+  "id": "hatshepsut--lived-in--valley-of-the-kings",
+  "was": "{\"strength\": \"documented\", \"explanation\": \"She was given a king's burial here, in tomb KV20.\"}",
+  "now": "{\"strength\": \"scholarly-inference\", \"explanation\": \"A king's sarcophagus made for her stood here in tomb KV20, so she was probably buried in it.\"}",
+  "why": "The page proves the sarcophagus, not the burial.",
+  "url": "https://thebanmappingproject.com/tombs/kv-20-thutmes-i-and-hatshepsut"
+ },
+ {
+  "region": "egypt",
+  "id": "hatshepsut--built--medinet-habu",
+  "was": "{\"explanation\": \"The small temple in the enclosure goes back to her and Thutmose III.\", \"evidence\": \"The small temple was begun under Hatshepsut and Thutmose III.\"}",
+  "now": "{\"explanation\": \"She began to rebuild an older small temple here; Thutmose III finished the work.\", \"evidence\": \"Hatshepsut started restoring the small temple and Thutmose III completed it.\"}",
+  "why": "She restored an older temple.",
+  "url": "https://en.wikipedia.org/wiki/Medinet_Habu"
+ },
+ {
+  "region": "egypt",
+  "id": "thutmose-iii--built--elephantine",
+  "was": "{\"explanation\": \"He had a temple on the island, pulled down for building stone in 1822.\"}",
+  "now": "{\"explanation\": \"He had a temple on the island. It stood until 1822, when it was torn down under Muhammad Ali.\"}",
+  "why": "The page links the demolition of 1822 to a military campaign and does not mention building stone.",
+  "url": "https://en.wikipedia.org/wiki/Elephantine"
+ },
+ {
+  "region": "egypt",
+  "id": "assyrians--destroyed--thebes-egypt",
+  "was": "{\"strength\": \"documented\", \"explanation\": \"They plundered the city in 663 BC and carried off its treasure.\", \"evidence\": \"The sack of Thebes took place in 663 BC.\"}",
+  "now": "{\"strength\": \"scholarly-inference\", \"explanation\": \"Assyrian texts claim that the army plundered the city in 663 BC and carried off its treasure. Excavations have found no trace of destruction.\", \"evidence\": \"The sack of 663 BC is told in Assyrian texts; the archaeological record at Thebes shows continuity.\"}",
+  "why": "The same page says archaeology shows no sign of destruction or plunder; the sack rests on Assyrian texts.",
+  "url": "https://en.wikipedia.org/wiki/Sack_of_Thebes"
+ },
+ {
+  "region": "egypt",
+  "id": "ashurbanipal--conquered--thebes-egypt",
+  "was": "{\"explanation\": \"He boasts of taking silver, gold and two tall obelisks.\"}",
+  "now": "{\"explanation\": \"His army took the city in 663 BC. He boasts of carrying off silver, gold and two tall obelisks.\"}",
+  "why": "Boast kept as a boast.",
+  "url": "https://en.wikipedia.org/wiki/Thebes,_Egypt"
+ },
+ {
+  "region": "egypt",
+  "id": "trajan--built--philae-temple",
+  "was": "{\"strength\": \"documented\", \"explanation\": \"The roofless kiosk by the landing place carries his name.\", \"evidence\": \"The Kiosk of Trajan stands on the island.\", \"url\": \"https://en.wikipedia.org/wiki/Philae\"}",
+  "now": "{\"strength\": \"scholarly-inference\", \"explanation\": \"The unfinished kiosk by the landing place is credited to him because its reliefs show him as pharaoh. Most of the building may be older.\", \"evidence\": \"The monument is attributed to Trajan from some interior reliefs, but the larger part dates to an earlier time.\", \"url\": \"https://en.wikipedia.org/wiki/Trajan%27s_Kiosk\"}",
+  "why": "Most of the kiosk is older, possibly from the reign of Augustus; Trajan appears on some inner reliefs.",
+  "url": "https://en.wikipedia.org/wiki/Trajan%27s_Kiosk"
+ },
+ {
+  "region": "egypt",
+  "id": "diocletian--built--philae-temple",
+  "was": "{\"startYear\": 298, \"endYear\": 298, \"explanation\": \"He added a triple arch and gave up the land to the south.\"}",
+  "now": "{\"startYear\": null, \"endYear\": null, \"explanation\": \"A triple arch on the island was built under him. In AD 298 he also gave up the Roman land south of the First Cataract.\"}",
+  "why": "AD 298 is the date of the withdrawal, not of the arch.",
+  "url": "https://en.wikipedia.org/wiki/Philae"
+ },
+ {
+  "region": "egypt",
+  "id": "taharqa--built--philae-temple",
+  "was": "{\"explanation\": \"A few blocks show that he built the first shrine on the island.\", \"evidence\": \"The first religious building on Philae was probably a shrine of Taharqa.\"}",
+  "now": "{\"explanation\": \"A few reused blocks suggest that he built the first shrine here, though they may have been brought from another place.\", \"evidence\": \"The first religious building was likely a shrine of Taharqa, known only from reused blocks whose origin is doubted.\"}",
+  "why": "The blocks may have been brought from elsewhere.",
+  "url": "https://en.wikipedia.org/wiki/Philae"
+ },
+ {
+  "region": "egypt",
+  "id": "ptolemy-ii--built--philae-temple",
+  "was": "{\"explanation\": \"The heart of the temple of Isis dates from his reign, with a list of Nubian districts he claimed.\"}",
+  "now": "{\"explanation\": \"Part of the buildings date from his reign, among them a long list of the Nubian districts he claimed.\"}",
+  "why": "The page gives the oldest temple to Nectanebo I and does not call the work of Ptolemy II its heart.",
+  "url": "https://en.wikipedia.org/wiki/Ptolemy_II_Philadelphus"
+ },
+ {
+  "region": "egypt",
+  "id": "ptolemy-iii--built--karnak-temple",
+  "was": "{\"url\": \"https://en.wikipedia.org/wiki/Karnak\", \"explanation\": \"The great gate to the south of the temple of Khonsu dates from his time.\", \"evidence\": \"One of the three huge Ptolemaic gateways is his.\"}",
+  "now": "{\"url\": \"https://en.wikipedia.org/wiki/Ptolemy_III_Euergetes\", \"explanation\": \"The great gate at the temple of Khonsu is his.\", \"evidence\": \"The Gateway of Ptolemy III at the temple of Khonsu is listed among his building works.\"}",
+  "why": "The page cited before does not mention the Khonsu gate.",
+  "url": "https://en.wikipedia.org/wiki/Ptolemy_III_Euergetes"
+ },
+ {
+  "region": "egypt",
+  "id": "manetho--met--ptolemy-ii",
+  "was": "{\"strength\": \"tradition\", \"explanation\": \"Later writers say he wrote his history for this king.\"}",
+  "now": "{\"strength\": \"scholarly-inference\", \"explanation\": \"Ptolemy II is thought to have asked him for his history of Egypt, though it may have been written under Ptolemy I.\"}",
+  "why": "The page reports a scholarly assumption, not later writers.",
+  "url": "https://en.wikipedia.org/wiki/Ptolemy_II_Philadelphus"
+ },
+ {
+  "region": "egypt",
+  "id": "ptolemy-i--ruled--egyptians",
+  "was": "{\"url\": \"https://www.livius.org/articles/person/ptolemy-i-soter/\", \"evidence\": \"Satrap and then king of Egypt.\"}",
+  "now": "{\"url\": \"https://en.wikipedia.org/wiki/Ptolemy_I_Soter\", \"evidence\": \"He took Egypt after 323 BC and was king from 305/304 to 282 BC.\"}",
+  "why": "The Livius page gives neither date.",
+  "url": "https://en.wikipedia.org/wiki/Ptolemy_I_Soter"
+ },
+ {
+  "region": "egypt",
+  "id": "cleopatra-vii--lived-in--alexandria",
+  "was": "{\"url\": \"https://www.livius.org/articles/person/cleopatra-vii/\", \"evidence\": \"She ruled from Alexandria and died there in 30 BC.\"}",
+  "now": "{\"url\": \"https://en.wikipedia.org/wiki/Cleopatra\", \"evidence\": \"Born in Alexandria; she received Herod there and died there after Octavian entered the city.\"}",
+  "why": "The Livius page does not state where she died.",
+  "url": "https://en.wikipedia.org/wiki/Cleopatra"
+ },
+ {
+  "region": "egypt",
+  "id": "rosetta-stone--made-for--ptolemy-v",
+  "was": "{\"url\": \"https://www.smithsonianmag.com/history/rosetta-stone-hieroglyphs-champollion-decipherment-egypt-180980834/\", \"evidence\": \"Issued on the anniversary of his coronation in 196 BC.\"}",
+  "now": "{\"url\": \"https://en.wikipedia.org/wiki/Ptolemy_V_Epiphanes\", \"evidence\": \"The synod of priests passed the decree the day after the coronation of 26 March 196 BC.\"}",
+  "why": "The two cited pages disagree (anniversary or day after); the biography gives the dates.",
+  "url": "https://en.wikipedia.org/wiki/Ptolemy_V_Epiphanes"
+ },
+ {
+  "region": "egypt",
+  "id": "pliny-the-elder--wrote-about--lighthouse-of-alexandria",
+  "was": "{\"explanation\": \"He names Sostratus as its architect.\"}",
+  "now": "{\"explanation\": \"He names Sostratus as its architect, which scholars dispute.\"}",
+  "why": "The page adds that this is disputed.",
+  "url": "https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria"
+ },
+ {
+  "region": "egypt",
+  "id": "karl-richard-lepsius--explored--giza",
+  "was": "{\"explanation\": \"His team recorded pyramids and more than 130 tombs in the area.\", \"evidence\": \"The expedition studied the area and recorded over 130 tombs of nobles.\"}",
+  "now": "{\"explanation\": \"His team recorded pyramids and more than 130 tombs here and at Abusir, Saqqara and Dahshur.\", \"evidence\": \"The expedition studied Giza, Abusir, Saqqara and Dahshur and recorded over 130 tombs of nobles.\"}",
+  "why": "The 130 tombs cover four sites.",
+  "url": "https://en.wikipedia.org/wiki/Karl_Richard_Lepsius"
+ },
+ {
+  "region": "egypt",
+  "id": "karl-richard-lepsius--explored--memphis-egypt",
+  "was": "{\"explanation\": \"He mapped ruins of the temple area.\"}",
+  "now": "{\"explanation\": \"He found blocks and columns of Thutmose IV near the temple of Ptah.\"}",
+  "why": "No mapping is mentioned.",
+  "url": "https://en.wikipedia.org/wiki/Memphis,_Egypt"
+ },
+ {
+  "region": "egypt",
+  "id": "flinders-petrie--explored--great-pyramid",
+  "was": "{\"explanation\": \"His exact survey disproved the number mysticism about the building.\"}",
+  "now": "{\"explanation\": \"His exact survey disproved the theories of Piazzi Smyth about the building.\"}",
+  "why": "Closer to the page.",
+  "url": "https://en.wikipedia.org/wiki/Flinders_Petrie"
+ },
+ {
+  "region": "egypt",
+  "id": "cambyses-ii--conquered--egyptians",
+  "was": "{\"url\": \"https://en.wikipedia.org/wiki/Thebes,_Egypt\", \"evidence\": \"Cambyses invaded in 525 BC and made the kingdom a satrapy.\"}",
+  "now": "{\"url\": \"https://en.wikipedia.org/wiki/Battle_of_Pelusium\", \"evidence\": \"Cambyses won at Pelusium in 525 BC, took Memphis and captured Psamtik III.\"}",
+  "why": "The page cited before does not mention Psamtik III.",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Pelusium"
+ },
+ {
+  "region": "egypt",
+  "id": "ramesses-iii--built--karnak-temple",
+  "was": "{\"explanation\": \"He appears in the reliefs of the temple of Khonsu there.\", \"evidence\": \"A relief in the temple of Khonsu at Karnak shows Ramesses III.\"}",
+  "now": "{\"explanation\": \"He began the new temple of Khonsu inside the precinct.\", \"evidence\": \"Ramesses III began to rebuild the temple of Khonsu on the foundations of an older one.\"}",
+  "why": "A relief was given as proof of building.",
+  "url": "https://en.wikipedia.org/wiki/Ramesses_III"
+ },
+ {
+  "region": "egypt",
+  "id": "sea-peoples--influenced--philistines",
+  "was": "{\"explanation\": \"The Philistines are widely thought to descend in part from the Peleset; DNA from Ashkelon shows newcomers from the west.\"}",
+  "now": "{\"explanation\": \"The Philistines are widely linked with the Peleset. DNA from Ashkelon shows newcomers with European-related ancestry at the time they appear.\"}",
+  "why": "The DNA paper speaks of European-related ancestry and leaves the wider link open.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6609216"
+ },
+ {
+  "region": "egypt",
+  "id": "medinet-habu--lies-in--thebes-egypt",
+  "was": "{\"explanation\": \"It lies at the southern end of the row of royal temples on the west bank.\"}",
+  "now": "{\"explanation\": \"It lies on the west bank of the Nile, across from modern Luxor.\"}",
+  "why": "The position in the row of temples is not on the page.",
+  "url": "https://en.wikipedia.org/wiki/Medinet_Habu"
+ },
+ {
+  "region": "egypt",
+  "id": "ramesseum--lies-in--thebes-egypt",
+  "was": "{\"explanation\": \"It stands on the edge of the fields on the west bank.\"}",
+  "now": "{\"explanation\": \"It stands in the burial area on the west bank.\"}",
+  "why": "Closer to the page.",
+  "url": "https://en.wikipedia.org/wiki/Ramesseum"
+ },
+ {
+  "region": "egypt",
+  "id": "medinet-habu-inscriptions--depicts--sea-peoples",
+  "was": "{\"explanation\": \"Men with tall headdresses fight from ships while families follow in ox carts.\"}",
+  "now": "{\"explanation\": \"One relief shows them fighting from ships. In another, warriors in feathered helmets are followed by women and children in ox carts.\"}",
+  "why": "Two different reliefs had been merged.",
+  "url": "https://en.wikipedia.org/wiki/Medinet_Habu"
+ },
+ {
+  "region": "egypt",
+  "id": "tutankhamun--ruled--egyptians",
+  "was": "{\"explanation\": \"He came to the throne as a boy of about nine.\"}",
+  "now": "{\"explanation\": \"He came to the throne as a boy and reigned for about nine years.\"}",
+  "why": "The age at accession is not on the cited page in this form.",
+  "url": "https://en.wikipedia.org/wiki/Tutankhamun"
+ },
+ {
+  "region": "egypt",
+  "id": "turin-king-list--strike-papyrus--same-journey",
+  "was": "{\"explanation\": \"Consul Bernardino Drovetti bought both papyri at Thebes, and both came to the new museum in Turin in 1824. Both may come from Deir el-Medina.\"}",
+  "now": "{\"explanation\": \"Both papyri belonged to the collection of consul Bernardino Drovetti and came to the new museum in Turin in 1824. Both may come from Deir el-Medina.\"}",
+  "why": "The museum record names Drovetti and 1824 but gives no place of purchase for the strike papyrus.",
+  "url": "https://collezionepapiri.museoegizio.it/en-GB/document/131/"
+ },
+ {
+  "region": "egypt",
+  "id": "medinet-habu-inscriptions--treaty-of-kadesh--corroborates",
+  "was": "{\"strength\": \"documented\"}",
+  "now": "{\"strength\": \"thematic\"}",
+  "why": "The two texts are about different events; the comparison is thematic.",
+  "url": "https://en.wikipedia.org/wiki/Medinet_Habu"
+ },
+ {
+  "region": "egypt",
+  "id": "medinet-habu-inscriptions--ugarit-archives--corroborates",
+  "was": "{\"explanation\": \"Egypt tells of the enemy as beaten. The last letters of Ugarit speak of the same years from the losing side, with enemy ships and burning towns.\"}",
+  "now": "{\"explanation\": \"Egypt tells of the enemy as beaten. The last letters of Ugarit, from about the same time, speak from the losing side, with enemy ships and burning towns.\"}",
+  "why": "\"The same years\" was too firm.",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_the_Delta"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "sumerian-king-list",
+  "was": "textDateNote: This is one copy. A version written under King Shulgi of Ur, in the 21st century BC, is the oldest known.",
+  "now": "textDateNote: This is one copy. A version written under King Shulgi of Ur, in the 21st century BC, is the oldest known. Scholars place the first form of the list in the time of the kings of Akkad or of the Third Dynasty of Ur.",
+  "why": "The page puts the first composition earlier than the oldest copy.",
+  "url": "https://en.wikipedia.org/wiki/Sumerian_King_List"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "sumerian-king-list",
+  "was": "dispute.positions.1: {\"claim\": \"In part: some of its kings, above all from Sargon onward, are confirmed by other records\", \"heldBy\": \"Scholars summarised in the encyclopedia article\", \"url\": \"https://en.wikipedia.org/wiki/Sumerian_King_List\"}",
+  "now": "dispute.positions.1: {\"claim\": \"As a useful historical source, in spite of its problems\", \"heldBy\": \"Many scholars during much of the 20th century\", \"url\": \"https://en.wikipedia.org/wiki/Sumerian_King_List\"}",
+  "why": "The article says that the older trust in the list has given way to much caution; the old wording made the milder view sound current.",
+  "url": "https://en.wikipedia.org/wiki/Sumerian_King_List"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "standard-of-ur",
+  "was": "surprise: The excavators lifted the loose inlay in patches only a few centimetres across, held together with wax.",
+  "now": "surprise: The excavators lifted the loose inlay in small sections of about three square centimetres at a time, held together with wax.",
+  "why": "The page gives the area of each section, not a width of a few centimetres.",
+  "url": "https://en.wikipedia.org/wiki/Standard_of_Ur"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "laws-of-ur-nammu",
+  "was": "summary: This is the oldest known collection of laws. For many injuries it sets a payment in silver, where the later laws of Hammurabi often demand the same injury in return.",
+  "now": "summary: This is the oldest law code known to survive. For many injuries it sets a payment in silver, where the later laws of Hammurabi often demand the same injury in return.",
+  "why": "An earlier code, that of Urukagina, is known from mentions; only the survival is a record.",
+  "url": "https://en.wikipedia.org/wiki/Code_of_Ur-Nammu"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "laws-of-ur-nammu",
+  "was": "surprise: The curator F. R. Kraus had once joined the two pieces and then moved abroad; a letter from him put Kramer on the track.",
+  "now": "surprise: The curator F. R. Kraus had once joined the two pieces; years later, as a professor in Leiden, he wrote a letter that put Kramer on the track.",
+  "why": "Kramer names Leiden; \"moved abroad\" was vague.",
+  "url": "https://en.wikipedia.org/wiki/Code_of_Ur-Nammu"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "laws-of-ur-nammu",
+  "was": "dispute.positions.1.url: https://en.wikipedia.org/wiki/Ur-Nammu",
+  "now": "dispute.positions.1.url: https://en.wikipedia.org/wiki/Code_of_Ur-Nammu",
+  "why": "The page cited before does not name Shulgi as the author; this one does.",
+  "url": "https://en.wikipedia.org/wiki/Code_of_Ur-Nammu"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "laws-of-ur-nammu",
+  "was": "citations.2.supports: Question of authorship",
+  "now": "citations.2.supports: Reign, building work and titles of the king",
+  "why": "The page does not discuss who wrote the laws.",
+  "url": "https://en.wikipedia.org/wiki/Ur-Nammu"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "laws-of-ur-nammu",
+  "was": "textDateNote: The laws themselves were composed about 2100 BC, under Ur-Nammu or his son Shulgi.",
+  "now": "textDateNote: The laws themselves were composed about 2100 BC, under Ur-Nammu or his son Shulgi. A clay cylinder of unknown origin, now in the Schøyen Collection, is dated to that same dynasty.",
+  "why": "An older copy was left out.",
+  "url": "https://en.wikipedia.org/wiki/Code_of_Ur-Nammu"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "laws-of-ur-nammu",
+  "was": "held: (missing)",
+  "now": "held: {\"label\": \"Iraq Museum, Baghdad\", \"lat\": 33.328, \"lon\": 44.385, \"shelfmark\": \"IM 85688+85689\"}",
+  "why": "The copy from Ur, which supplies many of the laws, is kept there.",
+  "url": "https://en.wikipedia.org/wiki/Code_of_Ur-Nammu"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "kultepe-archive",
+  "was": "foundHow: Tablets were on sale by 1880. Bedřich Hrozný traced them to the merchants' quarter in 1925, and Turkish teams have dug there since 1948.",
+  "now": "foundHow: Tablets were on sale by 1880. Bedřich Hrozný dug at Kültepe in 1925 and found over a thousand of them, and Turkish teams have dug there since 1948.",
+  "why": "No cited page says that he traced them to the quarter.",
+  "url": "https://en.wikipedia.org/wiki/K%C3%BCltepe"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "kultepe-archive",
+  "was": "journey.0.what: Hrozný dug in the merchants' quarter and found over a thousand tablets.",
+  "now": "journey.0.what: Hrozný dug at the site and found over a thousand tablets.",
+  "why": "The page does not name the merchants' quarter for this dig.",
+  "url": "https://en.wikipedia.org/wiki/K%C3%BCltepe"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "mari-archive",
+  "was": "survivedBy: The palace was wrecked and abandoned, and its fallen walls sealed the rooms.",
+  "now": "survivedBy: Hammurabi's men looted the palace but passed over the documents before the city was burned.",
+  "why": "Fallen walls that sealed the rooms are not on the cited pages.",
+  "url": "https://library.biblicalarchaeology.org/sidebar/mighty-mari"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "hattusa-archive",
+  "was": "foundHow: Hugo Winckler and Theodore Makridi found the archive in 1906.",
+  "now": "foundHow: Pieces were known from the 1890s, and Hugo Winckler found 35 more in 1905. The main archive came to light from 1906 in his dig with Theodore Makridi.",
+  "why": "Pieces were known before the great find of 1906.",
+  "url": "https://en.wikipedia.org/wiki/Hattusa"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "black-obelisk",
+  "was": "dispute.positions.1.claim: Perhaps another king, since Jehu was not of Omri's family",
+  "now": "dispute.positions.1.claim: Perhaps another king, such as Jehoram of Israel, since Jehu was not of Omri's family",
+  "why": "The page names the king proposed instead.",
+  "url": "https://en.wikipedia.org/wiki/Black_Obelisk_of_Shalmaneser_III"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "babylonian-world-map",
+  "was": "startYear: -700",
+  "now": "startYear: -600",
+  "why": "The page gives the 6th century BC, following the British Museum; 700 BC has no support.",
+  "url": "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "babylonian-world-map",
+  "was": "endYear: -500",
+  "now": "endYear: -501",
+  "why": "Same: 6th century BC.",
+  "url": "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "babylonian-world-map",
+  "was": "dateLabel: about 700 to 500 BC",
+  "now": "dateLabel: 6th century BC",
+  "why": "Same: 6th century BC.",
+  "url": "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "babylonian-world-map",
+  "was": "dateBasis: The tablet is Late Babylonian.",
+  "now": "dateBasis: Date given by the British Museum.",
+  "why": "States whose date it is.",
+  "url": "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "babylonian-world-map",
+  "was": "summary: A circle of salt water surrounds a flat world with Babylon near the top and the Euphrates running through it. Beyond the water lie strange regions, described in the text.",
+  "now": "summary: A circle of salt water surrounds a flat world with Babylon north of the centre and the Euphrates running through it. Beyond the water lie strange regions, described in the text.",
+  "why": "The page puts Babylon north of the centre, not near the top.",
+  "url": "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "babylonian-world-map",
+  "was": "dispute.positions.0.heldBy: The museum shipment it came with",
+  "now": "dispute.positions.0.heldBy: The British Museum's register, which lists it with Hormuzd Rassam's finds from Sippar",
+  "why": "A shipment cannot hold a view.",
+  "url": "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "persepolis-fortification-archive",
+  "was": "survivedBy: The rooms had been bricked up, and the upper floor seems to have collapsed over the tablets.",
+  "now": "survivedBy: The rooms had been bricked up, and the upper floor may have collapsed over the tablets.",
+  "why": "The page says \"may have\".",
+  "url": "https://en.wikipedia.org/wiki/Persepolis_Administrative_Archives"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "hattusili-iii",
+  "was": "dateBasis: An alternative reckoning gives about 1275 to 1245 BC.",
+  "now": "dateBasis: These years follow the short chronology; the middle chronology gives about 1275 to 1245 BC.",
+  "why": "Names the two systems.",
+  "url": "https://en.wikipedia.org/wiki/%E1%B8%AAattu%C5%A1ili_III"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "sennacherib",
+  "was": "dispute.positions.0.url: https://en.wikipedia.org/wiki/Sennacherib",
+  "now": "dispute.positions.0.url: https://en.wikipedia.org/wiki/Nineveh",
+  "why": "The page cited before does not name Dalley; this one does.",
+  "url": "https://en.wikipedia.org/wiki/Nineveh"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "sennacherib",
+  "was": "surprise: He was murdered in 681 BC, and a son of his was behind the plot.",
+  "now": "surprise: He was murdered in 681 or early 680 BC in a plot led by a son whom he had passed over as heir.",
+  "why": "The cited pages differ on the date, and the motive was missing.",
+  "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/the_assassination_of_sennacherib/"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "ashurbanipal",
+  "was": "summary: Ashurbanipal ruled Assyria at its widest extent and fought in Egypt, Babylonia and Elam. He collected a great library of clay tablets at Nineveh and was proud that he could read them.",
+  "now": "summary: Ashurbanipal ruled Assyria near the height of its power and fought in Egypt, Babylonia and Elam. He collected a great library of clay tablets at Nineveh and was proud that he could read them.",
+  "why": "The page speaks of the zenith of the empire, not of its largest area.",
+  "url": "https://www.ebsco.com/research-starters/history/ashurbanipal"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "ashurbanipal",
+  "was": "surprise: The fire that ended Nineveh baked many of his clay tablets and helped them last.",
+  "now": "surprise: The fire that ended Nineveh may have baked many of his clay tablets and so helped them last.",
+  "why": "The page says that the fire may have helped.",
+  "url": "https://www.nationalgeographic.com/history/article/ancient-assyria-library-nineveh"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "nebuchadnezzar-ii",
+  "was": "surprise: Building work at Sippar had him searching for the old foundations of the sun god's temple.",
+  "now": "surprise: At Sippar he looked for the old foundation deposit of the sun god's temple and failed to find it, or so the later king Nabonidus claimed.",
+  "why": "The story comes only from his successor Nabonidus, which the old text hid.",
+  "url": "https://en.wikipedia.org/wiki/Cylinders_of_Nabonidus"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "nebuchadnezzar-ii",
+  "was": "citations: (missing)",
+  "now": "citations: {\"title\": \"Cylinders of Nabonidus\", \"publisher\": \"Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Cylinders_of_Nabonidus\", \"supports\": \"His search at Sippar, as told by Nabonidus\"}",
+  "why": "Page that carries the surprise.",
+  "url": "https://en.wikipedia.org/wiki/Cylinders_of_Nabonidus"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "nabonidus",
+  "was": "citations.1.supports: Repair of the temple of Shamash and the deposit of Naram-Sin",
+  "now": "citations.1.supports: Repair of the temple of Shamash",
+  "why": "The page does not mention the deposit of Naram-Sin.",
+  "url": "https://www.livius.org/articles/place/sippar/"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "nabonidus",
+  "was": "citations: (missing)",
+  "now": "citations: {\"title\": \"Cylinders of Nabonidus\", \"publisher\": \"Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Cylinders_of_Nabonidus\", \"supports\": \"The deposit of Naram-Sin and the 3,200 years\"}",
+  "why": "Page that carries the surprise.",
+  "url": "https://en.wikipedia.org/wiki/Cylinders_of_Nabonidus"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "darius-i",
+  "was": "surprise: Under his palace at Persepolis he buried gold and silver tablets that measured his empire from the Scythians to Kush and from Sind to Lydia.",
+  "now": "surprise: Under his audience hall at Persepolis he buried gold and silver tablets that measured his empire from the Scythians to Kush and from Sind to Lydia.",
+  "why": "The tablets lay under the Apadana, which was not a residence.",
+  "url": "https://www.livius.org/sources/content/achaemenid-royal-inscriptions/dph/"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "xerxes-i",
+  "was": "citations.0.supports: Reign, years at Babylon, revolts and murder",
+  "now": "citations.0.supports: Reign, revolts and murder",
+  "why": "The page does not report years at Babylon.",
+  "url": "https://www.livius.org/articles/person/xerxes-i/"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "xerxes-i",
+  "was": "citations.2.supports: Building work, Athens and the Babylon debate",
+  "now": "citations.2.supports: Years at Babylon, building work, Athens and the Babylon debate",
+  "why": "This is the page that reports them.",
+  "url": "https://en.wikipedia.org/wiki/Xerxes_I"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "leonard-woolley",
+  "was": "summary: Woolley led the joint British and American dig at Ur from 1922 to 1934. He uncovered the royal graves, with their gold, harps and dozens of attendants buried beside the dead.",
+  "now": "summary: Woolley led the joint British and American dig at Ur from 1922 to 1934. He uncovered the royal graves, with their gold, lyres and dozens of attendants buried beside the dead.",
+  "why": "The pages speak of lyres.",
+  "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/mesopotamia-ur-royal-tombs"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "leonard-woolley",
+  "was": "surprise: One of his first digs was at Corbridge, a Roman site near Hadrian's Wall.",
+  "now": "surprise: He began his work as an excavator in 1906 at Corbridge, a Roman site near Hadrian's Wall.",
+  "why": "The page calls it the start of his career and gives the year.",
+  "url": "https://en.wikipedia.org/wiki/Leonard_Woolley"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "shalmaneser-iii",
+  "was": "summary: Shalmaneser III led Assyrian armies west almost every year. His records name Ahab of Israel among his enemies at Qarqar and Jehu of Israel among those who paid him tribute.",
+  "now": "summary: Shalmaneser III went to war almost every year, and many of his campaigns led west into Syria. His records name Ahab of Israel among his enemies at Qarqar and Jehu of Israel among those who paid him tribute.",
+  "why": "The yearly campaigns did not all go west.",
+  "url": "https://en.wikipedia.org/wiki/Shalmaneser_III"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "behistun",
+  "was": "surprise: The carving is about 100 metres up the cliff from the ancient road.",
+  "now": "surprise: The carving sits about 60 metres above the plain, on a limestone cliff.",
+  "why": "UNESCO gives about 60 m and Iranica about 66 m; only Wikipedia has 100 m.",
+  "url": "https://whc.unesco.org/en/list/1222"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "behistun",
+  "was": "citations.0.supports: The site and its monuments on an ancient trade route",
+  "now": "citations.0.supports: The site, the height of the carving and the ancient trade route",
+  "why": "Matches the new surprise.",
+  "url": "https://whc.unesco.org/en/list/1222"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "behistun",
+  "was": "citations.2.supports: Position on the cliff",
+  "now": "citations.2.supports: Copying of the text by Rawlinson",
+  "why": "Its figure for the height is no longer used.",
+  "url": "https://en.wikipedia.org/wiki/Behistun_Inscription"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "persepolis",
+  "was": "surprise: Its end may have saved its records: part of a wall seems to have fallen onto thousands of clay tablets and sealed them in.",
+  "now": "surprise: Its end may have saved its records: part of a wall may have fallen onto thousands of clay tablets and sealed them in.",
+  "why": "The page says \"may have\".",
+  "url": "https://en.wikipedia.org/wiki/Persepolis_Administrative_Archives"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "ziggurat-of-ur",
+  "was": "endYear: -540",
+  "now": "endYear: null",
+  "why": "The tower still stands in part; 540 BC was a repair, not its end.",
+  "url": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "ziggurat-of-ur",
+  "was": "summary: Ur-Nammu began this stepped tower for the moon god Nanna, and his son Shulgi finished it. About 1,500 years later Nabonidus rebuilt its top.",
+  "now": "summary: Ur-Nammu began this stepped tower for the moon god Nanna, and his son Shulgi finished it. About 1,500 years later Nabonidus found little left of it and rebuilt it in seven stages.",
+  "why": "The page describes a rebuilding, not a new top.",
+  "url": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "ishtar-gate",
+  "was": "endYear: -539",
+  "now": "endYear: null",
+  "why": "No page says that the gate was destroyed in 539 BC.",
+  "url": "https://en.wikipedia.org/wiki/Ishtar_Gate"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "ishtar-gate",
+  "was": "summary: Nebuchadnezzar II built this gate of blue glazed bricks at the north side of Babylon. Rows of bulls and dragons decorated it, and lions walked along the street behind it.",
+  "now": "summary: Nebuchadnezzar II built this gate of blue glazed bricks at the north side of Babylon. Rows of bulls and dragons decorated it, and lions lined the street that led through it.",
+  "why": "The Processional Way ran through the gate.",
+  "url": "https://en.wikipedia.org/wiki/Ishtar_Gate"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "ishtar-gate",
+  "was": "surprise: The version in Berlin was assembled from hundreds of thousands of brick fragments.",
+  "now": "surprise: For the version in Berlin, hundreds of crates of glazed brick fragments were cleaned of salt and pieced together.",
+  "why": "The figure of hundreds of thousands of fragments is on none of the pages.",
+  "url": "https://en.wikipedia.org/wiki/Ishtar_Gate"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "library-of-ashurbanipal",
+  "was": "summary: Ashurbanipal gathered texts on omens, medicine, prayers, stories and the sky in his palaces at Nineveh. More than 30,000 tablets and pieces survive, among them the best copies of the Epic of Gilgamesh.",
+  "now": "summary: Ashurbanipal gathered texts on omens, medicine, prayers, stories and the sky in his palaces at Nineveh. More than 30,000 tablets and pieces survive, among them a famous copy of the Epic of Gilgamesh.",
+  "why": "The page does not rank the copies.",
+  "url": "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "library-of-ashurbanipal",
+  "was": "surprise: Many of its texts were on wax-covered boards, and all of those are lost.",
+  "now": "surprise: The more than 30,000 pieces may come from only about 2,000 clay tablets, with some 300 writing boards beside them.",
+  "why": "The page says only that some texts may have been on wax boards, not many.",
+  "url": "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "library-of-ashurbanipal",
+  "was": "citations.2.supports: Number of tablets and lost boards",
+  "now": "citations.2.supports: Number of tablets, pieces and writing boards",
+  "why": "Matches the new surprise.",
+  "url": "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "tomb-of-cyrus",
+  "was": "endYear: -530",
+  "now": "endYear: null",
+  "why": "The tomb still stands.",
+  "url": "https://en.wikipedia.org/wiki/Tomb_of_Cyrus_the_Great"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "tomb-of-cyrus",
+  "was": "dateLabel: about 540 to 530 BC",
+  "now": "dateLabel: built about 540 to 530 BC",
+  "why": "Says that these are building dates.",
+  "url": "https://en.wikipedia.org/wiki/Tomb_of_Cyrus_the_Great"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "apadana-of-persepolis",
+  "was": "startYear: -515",
+  "now": "startYear: -518",
+  "why": "The year 515 BC belongs to the Apadana of Susa.",
+  "url": "https://www.livius.org/articles/place/persepolis/"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "apadana-of-persepolis",
+  "was": "endYear: -480",
+  "now": "endYear: -330",
+  "why": "480 BC was not its end; the army of Alexander destroyed it.",
+  "url": "https://en.wikipedia.org/wiki/Apadana"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "apadana-of-persepolis",
+  "was": "dateLabel: about 515 to 480 BC",
+  "now": "dateLabel: begun after 518 BC, burned 330 BC",
+  "why": "Follows the corrected years.",
+  "url": "https://www.livius.org/articles/place/persepolis/"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "apadana-of-persepolis",
+  "was": "surprise: Gold and silver tablets naming the four corners of the empire were buried in boxes at its corners.",
+  "now": "surprise: Gold and silver tablets that state how far the empire reached were buried in boxes in its foundations.",
+  "why": "The pages report deposit boxes in the foundations, not one at every corner.",
+  "url": "https://www.livius.org/sources/content/achaemenid-royal-inscriptions/dph/"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "cambyses-conquest-of-egypt",
+  "was": "surprise: The rulers of Libya and Cyrene submitted without waiting for a battle.",
+  "now": "surprise: The Libyans and the Greek cities of Cyrene and Barca submitted of their own accord.",
+  "why": "The page names peoples and cities, not rulers.",
+  "url": "https://www.iranicaonline.org/articles/cambyses-ii"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "sargon-of-akkad family-of enheduanna",
+  "was": "{\"explanation\": \"Enheduanna was his daughter, and he placed her at Ur as high priestess.\"}",
+  "now": "{\"explanation\": \"Enheduanna was his daughter. He probably placed her at Ur, where she was high priestess.\"}",
+  "why": "That he appointed her is likely, not recorded.",
+  "url": "https://en.wikipedia.org/wiki/Enheduanna"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "hammurabi conquered uruk",
+  "was": "{\"explanation\": \"He captured Uruk early in his reign.\"}",
+  "now": "{\"explanation\": \"He took Uruk for a short time in his seventh year; it soon belonged to Larsa again.\"}",
+  "why": "The old text hid that the capture did not last.",
+  "url": "https://en.wikipedia.org/wiki/Hammurabi"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "nebuchadnezzar-ii took-part-in fall-of-jerusalem-587-bc",
+  "was": "{\"explanation\": \"The city was destroyed on his orders.\", \"evidence\": \"The page reports the siege and destruction of Jerusalem by his army in 587 BC.\"}",
+  "now": "{\"explanation\": \"His army besieged and destroyed the city, according to the Bible.\", \"evidence\": \"The page reports the siege and destruction, and says that no known cuneiform text covers the end of 587 BC.\"}",
+  "why": "The event is told only by the Bible.",
+  "url": "https://en.wikipedia.org/wiki/Nebuchadnezzar_II"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "nebuchadnezzar-ii conquered jerusalem",
+  "was": "{\"explanation\": \"He took the city in 597 BC and again in 587 BC.\"}",
+  "now": "{\"explanation\": \"A Babylonian chronicle records that he took the city in 597 BC. The Bible reports a second capture in 587 BC.\"}",
+  "why": "The chronicle covers only the first capture.",
+  "url": "https://en.wikipedia.org/wiki/Nebuchadnezzar_Chronicle"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "nebuchadnezzar-ii destroyed first-temple",
+  "was": "{\"explanation\": \"His army burned the temple of Jerusalem.\", \"strength\": \"documented\", \"evidence\": \"The page describes the destruction of the city and its temple.\"}",
+  "now": "{\"explanation\": \"The Bible says that his men burned the temple of Jerusalem.\", \"strength\": \"scholarly-inference\", \"evidence\": \"The page accepts the destruction but says that no known cuneiform text mentions it.\"}",
+  "why": "Known from the Bible alone, so not documented by the page cited.",
+  "url": "https://en.wikipedia.org/wiki/Nebuchadnezzar_II"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "nebuchadnezzar-ii conquered tyre",
+  "was": "{\"explanation\": \"After a long siege the city accepted his rule.\", \"evidence\": \"The page reports a siege of thirteen years and an agreement at the end.\"}",
+  "now": "{\"explanation\": \"After a long siege the city accepted his rule. The thirteen years often given for it come from Josephus.\", \"evidence\": \"The page reports the siege, its debated length and an agreement at the end.\"}",
+  "why": "The length rests on one late writer.",
+  "url": "https://en.wikipedia.org/wiki/Nebuchadnezzar_II"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "nabonidus built sippar",
+  "was": "{\"evidence\": \"The article describes the repair and the discovery of a deposit of Naram-Sin.\", \"url\": \"https://www.livius.org/articles/place/sippar/\"}",
+  "now": "{\"evidence\": \"The page describes the rebuilding and the find of a deposit of Naram-Sin.\", \"url\": \"https://en.wikipedia.org/wiki/Cylinders_of_Nabonidus\"}",
+  "why": "The Livius page does not mention the deposit.",
+  "url": "https://en.wikipedia.org/wiki/Cylinders_of_Nabonidus"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "nabonidus conquered medina",
+  "was": "{\"evidence\": \"The article lists Yatribu among the oases he reached in Arabia.\", \"url\": \"https://www.livius.org/articles/person/nabonidus/\"}",
+  "now": "{\"evidence\": \"The page reports Babylonian texts that take him as far south as Medina.\", \"url\": \"https://en.wikipedia.org/wiki/Nabonidus\"}",
+  "why": "The Livius page does not mention Yatribu.",
+  "url": "https://en.wikipedia.org/wiki/Nabonidus"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "cyrus-the-great built second-temple",
+  "was": "{\"explanation\": \"The Bible says that he allowed the exiles to go home and rebuild the temple.\"}",
+  "now": "{\"explanation\": \"The Bible says that he let the exiles go home and ordered the temple rebuilt. It was finished only after his death.\"}",
+  "why": "Without this he looks like the one who completed it.",
+  "url": "https://en.wikipedia.org/wiki/Cyrus_the_Great"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "cambyses-ii ruled babylon",
+  "was": "{\"endYear\": -537, \"explanation\": \"His father made him king of Babylon after the conquest, for a short time.\"}",
+  "now": "{\"endYear\": -538, \"explanation\": \"His father made him king of Babylon after the conquest, for about nine months. He held the title again as king of the empire from 530 BC.\"}",
+  "why": "The article limits this to part of 538 BC.",
+  "url": "https://www.iranicaonline.org/articles/cambyses-ii"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "darius-i built apadana-of-persepolis",
+  "was": "{\"startYear\": -515}",
+  "now": "{\"startYear\": -518}",
+  "why": "The year 515 BC belongs to the Apadana of Susa.",
+  "url": "https://www.livius.org/articles/place/persepolis/"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "xerxes-i lived-in babylon",
+  "was": "{\"evidence\": \"The article says that he resided in Babylon from about 498 BC.\", \"url\": \"https://www.livius.org/articles/person/xerxes-i/\"}",
+  "now": "{\"evidence\": \"The page says that he lived in the royal palace of Babylon from 498 BC.\", \"url\": \"https://en.wikipedia.org/wiki/Xerxes_I\"}",
+  "why": "The Livius page does not say this.",
+  "url": "https://en.wikipedia.org/wiki/Xerxes_I"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "austen-henry-layard taught hormuzd-rassam",
+  "was": "{\"type\": \"taught\", \"explanation\": \"He hired Rassam as an assistant and arranged for him to study at Oxford.\"}",
+  "now": "{\"type\": \"influenced\", \"explanation\": \"He hired Rassam as a clerk and helper and arranged for him to study at Oxford.\"}",
+  "why": "He employed him; the page does not call him his teacher.",
+  "url": "https://www.lindahall.org/about/news/scientist-of-the-day/hormuzd-rassam/"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "aurel-stein explored pasargadae",
+  "was": "{\"explanation\": \"He made a plan of the site in 1934.\", \"startYear\": 1934}",
+  "now": "{\"explanation\": \"He made a map of the site in 1933 or 1934.\", \"startYear\": 1933}",
+  "why": "Iranica gives 1933, Wikipedia 1934.",
+  "url": "https://www.iranicaonline.org/articles/pasargadae"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "sumerian-king-list names elamites",
+  "was": "{\"explanation\": \"The dynasty of Awan stands for a power in the Elamite lands.\", \"strength\": \"scholarly-inference\", \"evidence\": \"The page counts Awan among the states that merged into Elam.\", \"url\": \"https://en.wikipedia.org/wiki/Elam\"}",
+  "now": "{\"explanation\": \"It says that King Enmebaragesi of Kish made the land of Elam submit.\", \"strength\": \"documented\", \"evidence\": \"The page quotes the line about Elam beside the name of Enmebaragesi.\", \"url\": \"https://en.wikipedia.org/wiki/Sumerian_King_List\"}",
+  "why": "The list names Elam itself, so no detour over Awan is needed.",
+  "url": "https://en.wikipedia.org/wiki/Sumerian_King_List"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "black-obelisk depicts shalmaneser-iii",
+  "was": "{\"evidence\": \"The page describes the king in the top two rows.\"}",
+  "now": "{\"evidence\": \"The page describes Jehu bowing before Shalmaneser III.\"}",
+  "why": "The two rows are not on the page.",
+  "url": "https://en.wikipedia.org/wiki/Black_Obelisk_of_Shalmaneser_III"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "babylonian-world-map names sargon-of-akkad",
+  "was": "{\"explanation\": \"The text on the back names him among heroes of old.\"}",
+  "now": "{\"explanation\": \"The text above the map names him among heroes of old.\"}",
+  "why": "The lines stand on the front, above the map.",
+  "url": "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "persepolis-fortification-archive names darius-i",
+  "was": "{\"explanation\": \"The records are dated by the years of his reign.\", \"evidence\": \"The page says that the tablets run from his 13th to his 28th year.\", \"url\": \"https://en.wikipedia.org/wiki/Persepolis_Administrative_Archives\"}",
+  "now": "{\"explanation\": \"The records date from his reign, and some pass on his personal orders.\", \"evidence\": \"The article mentions texts with personal decrees of Darius I.\", \"url\": \"https://www.iranicaonline.org/articles/persepolis-elamite-tablets\"}",
+  "why": "A date by regnal year alone does not show that he is named.",
+  "url": "https://www.iranicaonline.org/articles/persepolis-elamite-tablets"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "babylonian-world-map names elamites",
+  "was": "{\"from\": \"babylonian-world-map\", \"type\": \"names\", \"to\": \"elamites\", \"explanation\": \"It marks Susa, the chief city of Elam.\", \"strength\": \"scholarly-inference\", \"startYear\": null, \"endYear\": null, \"evidence\": \"The page calls the marked city of Susa the capital of Elam.\", \"url\": \"https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World\"}",
+  "now": "deleted",
+  "why": "The map marks the city of Susa; it does not name the people.",
+  "url": "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "sumerian-king-list--babylonian-world-map--same-person",
+  "was": "evidence: The text on the back of the map names Sargon beside Utnapishtim, the survivor of the flood.",
+  "now": "evidence: The text above the map names Sargon beside Utnapishtim, the survivor of the flood.",
+  "why": "The lines stand on the front.",
+  "url": "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "babylonian-world-map--gilgamesh-flood-tablet--same-person",
+  "was": "explanation: The man who tells the flood story in the epic is also named on the back of the map.",
+  "now": "explanation: The man who tells the flood story in the epic is also named in the text above the map.",
+  "why": "The lines stand on the front.",
+  "url": "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World"
+ },
+ {
+  "region": "mesopotamia",
+  "id": "persepolis-fortification-archive--pylos-linear-b-tablets--same-way-of-survival",
+  "was": "explanation: Both are everyday clay records of a palace. Its sudden end kept them in the ground.",
+  "now": "explanation: Both are everyday clay records of a palace. A sudden end of the building may have helped to preserve them.",
+  "why": "The page says \"may have\".",
+  "url": "https://en.wikipedia.org/wiki/Persepolis_Administrative_Archives"
+ },
+ {
+  "region": "levant",
+  "id": "black-obelisk--tells-of--battle-of-qarqar",
+  "was": "explanation: The report of his sixth year tells of Hadadezer and twelve allied kings.; strength: documented; evidence: Sixth-year entry on Hadadezer of Aram and Irhuleni of Hamath.",
+  "now": "explanation: The entry for his sixth year reports the defeat of Hadadezer, Irhuleni and their allies, without naming the place.; strength: scholarly-inference; evidence: Sixth-year entry; the allies are called the kings of Hatti and the seacoast.",
+  "why": "The entry for the sixth year does not give the number twelve and does not name Qarqar.",
+  "url": "http://www.kchanson.com/ANCDOCS/meso/obelisk.html"
+ },
+ {
+  "region": "levant",
+  "id": "black-obelisk--names--omri",
+  "was": "explanation: Jehu is called \"son of Omri\", although he had killed the family of Omri.",
+  "now": "explanation: Jehu is called \"son of Omri\", although the Bible says that he wiped out the family of Omri.",
+  "why": "The killing of the family is a biblical report and was stated as a plain fact.",
+  "url": "https://en.wikipedia.org/wiki/Jehu"
+ },
+ {
+  "region": "levant",
+  "id": "black-obelisk--depicts--jehu",
+  "was": "url: https://en.wikipedia.org/wiki/Black_Obelisk_of_Shalmaneser_III; explanation: A man kneels before the Assyrian king, either Jehu himself or his envoy.",
+  "now": "url: https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/kurkh-monolith-black-obelisk/; explanation: A man bows to the ground before the Assyrian king. He may be Jehu, or a stock figure for any ruler who submits.",
+  "why": "The cited page does not mention an envoy; the other cited page doubts that the figure is a portrait.",
+  "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/kurkh-monolith-black-obelisk/"
+ },
+ {
+  "region": "levant",
+  "id": "sennacherib-prism--names--philistines",
+  "was": "explanation: It deals at length with the kings of Ashkelon, Ekron, Ashdod and Gaza, the Philistine towns.; strength: documented",
+  "now": "explanation: It does not use the word Philistine, but it reports on the kings of their towns Ashkelon, Ekron, Ashdod and Gaza.; strength: scholarly-inference",
+  "why": "The text names the kings of the towns, not the Philistines as a people.",
+  "url": "http://www.kchanson.com/ANCDOCS/meso/sennprism2.html"
+ },
+ {
+  "region": "levant",
+  "id": "kurkh-monolith--names--byblos",
+  "was": "url: https://www.livius.org/articles/battle/qarqar-853-bce; explanation: Byblos is said to have sent 500 men.; strength: documented; evidence: List of the allied kings.",
+  "now": "url: https://en.wikipedia.org/wiki/Kurkh_Monoliths; explanation: Some scholars read Byblos in the list of allies, with 500 men. Others read the land of Que in Cilicia.; strength: scholarly-inference; evidence: The text has Gu-a-a.",
+  "why": "The name on the stone is damaged or unusual and is read in two ways.",
+  "url": "https://en.wikipedia.org/wiki/Kurkh_Monoliths"
+ },
+ {
+  "region": "levant",
+  "id": "jehoiachin-ration-tablets--made-for--nebuchadnezzar-ii",
+  "was": "url: https://armstronginstitute.org/117",
+  "now": "url: https://cojs.org/babylonian_ration_list-_king_jehoiakhin_in_exile-_592-1_bce/",
+  "why": "The cited page does not carry the dates; the ration list page does.",
+  "url": "https://cojs.org/babylonian_ration_list-_king_jehoiakhin_in_exile-_592-1_bce/"
+ },
+ {
+  "region": "levant",
+  "id": "phoenicians--influenced--athenians",
+  "was": "explanation: The Greeks took over the Phoenician alphabet, and Athens wrote in one of its Greek forms.; strength: documented",
+  "now": "explanation: The Greek alphabet grew out of the Phoenician one, and the Athenians used a form of it.; strength: scholarly-inference",
+  "why": "The page speaks of the Greek alphabet in general. The step to Athens is our own conclusion.",
+  "url": "https://en.wikipedia.org/wiki/Phoenicia"
+ },
+ {
+  "region": "levant",
+  "id": "nebuchadnezzar-ii--conquered--moabites",
+  "was": "explanation: Josephus says that he subdued Moab in the 23rd year of his reign.; strength: tradition; evidence: Josephus, reported by modern summaries.",
+  "now": "explanation: Josephus says that he subdued Moab in the 23rd year of his reign. Destruction found at Khirbet Mudayna fits this.; strength: scholarly-inference; evidence: Josephus and traces of destruction at one Moabite site.",
+  "why": "The page also gives archaeological support, so it is more than a tradition.",
+  "url": "https://en.wikipedia.org/wiki/Moab"
+ },
+ {
+  "region": "levant",
+  "id": "mesha-stele--made-by--moabites",
+  "was": "explanation: It is the longest text in the language of the Moabites.",
+  "now": "explanation: King Mesha of Moab had it carved. It is the main evidence for the Moabite language.",
+  "why": "The page calls it the longest Iron Age inscription of the region, not the longest Moabite text.",
+  "url": "https://en.wikipedia.org/wiki/Mesha_Stele"
+ },
+ {
+  "region": "levant",
+  "id": "charles-clermont-ganneau--lived-in--jerusalem",
+  "was": "startYear: 1870; endYear: 1874",
+  "now": "startYear: null; endYear: null",
+  "why": "The page gives no years for his time at the consulate.",
+  "url": "https://en.wikipedia.org/wiki/Charles_Simon_Clermont-Ganneau"
+ },
+ {
+  "region": "levant",
+  "id": "charles-clermont-ganneau--explored--jerusalem",
+  "was": "startYear: 1870",
+  "now": "startYear: 1871",
+  "why": "His dated work there runs from the find of 1871 to the survey of 1873-1874.",
+  "url": "https://en.wikipedia.org/wiki/Charles_Simon_Clermont-Ganneau"
+ },
+ {
+  "region": "levant",
+  "id": "alexander-the-great--conquered--samaria",
+  "was": "explanation: The Samaritans rose against his governor, and he punished the city and settled Macedonians there.; strength: documented; evidence: Curtius Rufus, writing much later, tells the story.",
+  "now": "explanation: A Roman writer says that the Samaritans killed his governor and that he punished them. Macedonians were then settled in the city.; strength: scholarly-inference; evidence: Curtius Rufus, writing centuries later.",
+  "why": "The story rests on one Roman author centuries later and was told as a fact.",
+  "url": "https://en.wikipedia.org/wiki/Samaria_(ancient_city)"
+ },
+ {
+  "region": "levant",
+  "id": "titus--destroyed--second-temple",
+  "was": "url: https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE); explanation: The temple burned when his army stormed it. Josephus says that he wanted to save it.",
+  "now": "url: https://www.livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-4/; explanation: The temple burned when his army stormed it. Josephus says he wanted to save it; Sulpicius Severus says he ordered its destruction.",
+  "why": "Only the version friendly to Titus was given; the Livius page reports both.",
+  "url": "https://www.livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-4/"
+ },
+ {
+  "region": "levant",
+  "id": "destruction-of-second-temple--happened-at--jerusalem",
+  "was": "url: https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)",
+  "now": "url: https://www.livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-4/",
+  "why": "The length of the siege is given on the Livius page.",
+  "url": "https://www.livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-4/"
+ },
+ {
+  "region": "levant",
+  "id": "phoenicians--built--carthage",
+  "was": "url: https://en.wikipedia.org/wiki/Carthage; endYear: -750; evidence: Phoenician colony in what is now Tunisia.",
+  "now": "url: https://en.wikipedia.org/wiki/Phoenicia; endYear: -814; evidence: The date 814 BC comes from the Greek historian Timaeus and is generally accepted.",
+  "why": "The cited page does not carry the years; the date comes from an ancient historian.",
+  "url": "https://en.wikipedia.org/wiki/Phoenicia"
+ },
+ {
+  "region": "levant",
+  "id": "phoenicians--took-part-in--cambyses-conquest-of-egypt",
+  "was": "explanation: The Persian king needed their ships for his attack on Egypt.; strength: documented; evidence: Phoenician navy in Persian service.",
+  "now": "explanation: Persia needed a navy to attack Egypt, and Sidon and Byblos were the main ports for it.; strength: scholarly-inference; evidence: Role of the Phoenician ports under Persia.",
+  "why": "The page says that Persia needed a navy with these ports as bases. It does not report the ships in action.",
+  "url": "https://www.livius.org/articles/place/byblos/"
+ },
+ {
+  "region": "levant",
+  "id": "ketef-hinnom-scrolls--found-in--jerusalem",
+  "was": "endYear: 1980",
+  "now": "endYear: 1979",
+  "why": "The find is dated to 1979 only.",
+  "url": "https://en.wikipedia.org/wiki/Ketef_Hinnom_scrolls"
+ },
+ {
+  "region": "levant",
+  "id": "flavius-josephus--wrote-about--herod-the-great",
+  "was": "explanation: Almost all we know about Herod comes from his two histories.",
+  "now": "explanation: He tells the life of Herod at length in two of his histories.",
+  "why": "\"Almost all we know\" ignores coins, inscriptions and buildings, and the page does not say it.",
+  "url": "https://www.gutenberg.org/files/2850/2850-h/2850-h.htm"
+ },
+ {
+  "region": "levant",
+  "id": "flavius-josephus--wrote-about--essenes",
+  "was": "explanation: He gives the longest ancient description of their common life.",
+  "now": "explanation: He describes their common life, their meals and their rules in detail.",
+  "why": "The page does not compare him with Philo and Pliny.",
+  "url": "https://www.gutenberg.org/files/2850/2850-h/2850-h.htm"
+ },
+ {
+  "region": "levant",
+  "id": "canaanites--influenced--phoenicians",
+  "was": "The Phoenicians were Canaanites of the coast who kept their language and gods.",
+  "now": "deleted",
+  "why": "The page treats the Phoenicians as Canaanites under another name, so an influence of one people on another is not documented.",
+  "url": "https://en.wikipedia.org/wiki/Canaan"
+ },
+ {
+  "region": "levant",
+  "id": "david",
+  "was": "dispute: {\"question\": \"What kind of ruler was David?\", \"positions\": [{\"claim\": \"A historical figure and founder of Judah, but more like a chief than a king\", \"heldBy\": \"Richard Nelson, as summarised by Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/David\"}, {\"claim\": \"A chieftain over a thinly settled Judah, with Jerusalem no larger than a small village\", \"heldBy\": \"Israel Finkelstein and Neil Asher Silberman (2007)\", \"url\": \"https://en.wikipedia.org/wiki/David\"}, {\"claim\": \"Archaeology gives little firm support; the existence of David and of a united monarchy is still debated\", \"heldBy\": \"Kent Harold Richards, Bible Odyssey\", \"url\": \"https://www.bibleodyssey.org/articles/david/\"}]}",
+  "now": "dispute: {\"question\": \"What kind of ruler was David?\", \"positions\": [{\"claim\": \"A historical figure, but more like a chief than a king\", \"heldBy\": \"Richard Nelson, as summarised by Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/David\"}, {\"claim\": \"A chieftain over a thinly settled Judah, with Jerusalem no larger than a small village\", \"heldBy\": \"Israel Finkelstein and Neil Asher Silberman (2007)\", \"url\": \"https://en.wikipedia.org/wiki/David\"}, {\"claim\": \"Archaeology gives little firm support; the existence of David and of a united monarchy is still debated\", \"heldBy\": \"Kent Harold Richards, Bible Odyssey\", \"url\": \"https://www.bibleodyssey.org/articles/david/\"}, {\"claim\": \"The archaeology of the tenth century BC is consistent with a united kingdom in the land\", \"heldBy\": \"Kenneth Kitchen (2006), as summarised by Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/David\"}]}",
+  "why": "\"Founder of Judah\" is not part of the view of Nelson, and no defender of a united kingdom was named.",
+  "url": "https://en.wikipedia.org/wiki/David"
+ },
+ {
+  "region": "levant",
+  "id": "solomon",
+  "was": "dispute: {\"question\": \"How much of the biblical Solomon is history?\", \"positions\": [{\"claim\": \"A real king of Israel built the temple in the tenth century BC, because the biblical description fits temples of that time\", \"heldBy\": \"William G. Dever, as summarised by Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Solomon's_Temple\"}, {\"claim\": \"A king Solomon probably existed, but the splendid empire of the Bible is an exaggeration by later writers\", \"heldBy\": \"The current consensus, as summarised by Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Solomon\"}]}",
+  "now": "dispute: {\"question\": \"How much of the biblical Solomon is history?\", \"positions\": [{\"claim\": \"A real king of Israel built the temple in the tenth century BC, because the biblical description fits temples of that time\", \"heldBy\": \"William G. Dever, as summarised by Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Solomon's_Temple\"}, {\"claim\": \"A king Solomon probably existed, but the splendid empire of the Bible is an exaggeration by later writers\", \"heldBy\": \"Scholars on both sides of the debate, as summarised by Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Solomon\"}]}",
+  "why": "The page speaks of agreement on both sides of a debate, not of one consensus.",
+  "url": "https://en.wikipedia.org/wiki/Solomon"
+ },
+ {
+  "region": "levant",
+  "id": "antiochus-iv",
+  "was": "dispute: {\"question\": \"Why did Antiochus ban Jewish practice?\", \"positions\": [{\"claim\": \"He mistook a quarrel among the priests for a full rebellion\", \"heldBy\": \"A common modern explanation, as summarised by Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Maccabean_Revolt\"}, {\"claim\": \"He wanted all his subjects to become one people and give up their own laws\", \"heldBy\": \"1 Maccabees 1\", \"url\": \"https://ebible.org/kjv/1MA01.htm\"}]}",
+  "now": "dispute: {\"question\": \"Why did Antiochus ban Jewish practice?\", \"positions\": [{\"claim\": \"He mistook a quarrel among the priests for a full rebellion\", \"heldBy\": \"A common modern explanation, as summarised by Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Maccabean_Revolt\"}, {\"claim\": \"He wanted all his subjects to become one people and give up their own laws\", \"heldBy\": \"1 Maccabees 1\", \"url\": \"https://ebible.org/kjv/1MA01.htm\"}, {\"claim\": \"He was putting down a real rebellion that the later Jewish histories pass over\", \"heldBy\": \"Daniel R. Schwartz, as summarised by Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Maccabean_Revolt\"}]}",
+  "why": "A third explanation on the same page was missing.",
+  "url": "https://en.wikipedia.org/wiki/Maccabean_Revolt"
+ },
+ {
+  "region": "levant",
+  "id": "shalmaneser-iii",
+  "was": "surprise: His own texts raise the enemy dead at Qarqar over the years, from 14,000 to 20,500 and then 25,000.",
+  "now": "surprise: His own texts disagree about the enemy dead at Qarqar: 14,000 in the first report, 25,000 in later annals and 20,500 on the Black Obelisk.",
+  "why": "The order was wrong: 25,000 stands in annals about ten years after the battle, 20,500 on the later obelisk.",
+  "url": "https://www.livius.org/articles/battle/qarqar-853-bce"
+ },
+ {
+  "region": "levant",
+  "id": "battle-of-qarqar",
+  "was": "summary: Battle between Shalmaneser III of Assyria and an alliance of kings led by Damascus and Hamath, with Ahab of Israel among them. Assyria claimed a victory, yet its advance stopped for years.",
+  "now": "summary: Battle between Shalmaneser III of Assyria and an alliance of kings led by Damascus and Hamath, with Ahab of Israel among them. Assyria claimed a victory, yet the king had to fight the same alliance again in the following years.",
+  "why": "He was back in the region within a few years, so the advance did not stop for years.",
+  "url": "https://www.livius.org/articles/battle/qarqar-853-bce"
+ },
+ {
+  "region": "levant",
+  "id": "battle-of-qarqar",
+  "was": "dispute: {\"question\": \"Who won?\", \"positions\": [{\"claim\": \"Shalmaneser, who blocked the Orontes with enemy corpses\", \"heldBy\": \"The Kurkh Monolith\", \"url\": \"https://www.livius.org/articles/battle/qarqar-853-bce\"}, {\"claim\": \"Nobody clearly; the king had to fight the same alliance again and again\", \"heldBy\": \"Livius.org\", \"url\": \"https://www.livius.org/articles/battle/qarqar-853-bce\"}]}",
+  "now": "dispute: {\"question\": \"Who won?\", \"positions\": [{\"claim\": \"Shalmaneser, who blocked the Orontes with enemy corpses\", \"heldBy\": \"The Kurkh Monolith\", \"url\": \"https://www.livius.org/articles/battle/qarqar-853-bce\"}, {\"claim\": \"Whoever won on the day, the allies gained the strategic victory, since the king had to come back again and again\", \"heldBy\": \"Livius.org\", \"url\": \"https://www.livius.org/articles/battle/qarqar-853-bce\"}]}",
+  "why": "Livius goes further than a draw.",
+  "url": "https://www.livius.org/articles/battle/qarqar-853-bce"
+ },
+ {
+  "region": "levant",
+  "id": "judahites",
+  "was": "dispute: {\"question\": \"How early was Judah a developed kingdom?\", \"positions\": [{\"claim\": \"There was a kingdom with fortified towns already in the tenth century BC\", \"heldBy\": \"Defenders of an early state, as summarised by Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Kingdom_of_Judah\"}, {\"claim\": \"Evidence for an extensive kingdom before the late eighth century BC is too weak\", \"heldBy\": \"Critics since the 1980s, as summarised by Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Kingdom_of_Judah\"}]}",
+  "now": "dispute: {\"question\": \"How early was Judah a developed kingdom?\", \"positions\": [{\"claim\": \"Finds such as Khirbet Qeiyafa suggest towns and political organisation by the tenth century BC, though not how far any kingdom reached\", \"heldBy\": \"Recent excavations, as summarised by Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Kingdom_of_Judah\"}, {\"claim\": \"Evidence for an extensive kingdom before the late eighth century BC is too weak\", \"heldBy\": \"Critics since the 1980s, as summarised by Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Kingdom_of_Judah\"}]}",
+  "why": "The page says that finds suggest this and that extent and allegiance are debated.",
+  "url": "https://en.wikipedia.org/wiki/Kingdom_of_Judah"
+ },
+ {
+  "region": "levant",
+  "id": "nabataeans",
+  "was": "point: {\"lat\": 30.3221, \"lon\": 35.4515, \"label\": \"Petra\", \"certainty\": \"certain\"}",
+  "now": "point: {\"lat\": 30.3289, \"lon\": 35.4419, \"label\": \"Petra\", \"certainty\": \"certain\"}",
+  "why": "The point was that of the Khazneh, not of the city.",
+  "url": "https://en.wikipedia.org/wiki/Petra"
+ },
+ {
+  "region": "levant",
+  "id": "petra",
+  "was": "dateLabel: Nabataean from about 312 BC; declined after the earthquakes of AD 363 and 551; dateBasis: Greek authors, inscriptions and excavation. The end of town life is not exactly dated.",
+  "now": "dateLabel: Nabataean town from about the 4th century BC, capital by the 2nd century BC; declined after the earthquakes of AD 363 and 551; dateBasis: Greek authors, inscriptions and excavation. The Nabataeans are first reported in 312 BC, but their rock in that story may be another place.",
+  "why": "The report of 312 BC speaks of a rock that need not be Petra.",
+  "url": "https://en.wikipedia.org/wiki/Petra"
+ },
+ {
+  "region": "levant",
+  "id": "lachish",
+  "was": "startYear: -1700; dateLabel: Canaanite town by about 1700 BC; destroyed in 701 and about 587 BC; resettled in the Persian period",
+  "now": "startYear: -3000; dateLabel: Large settlement from about 3000 BC, with breaks; destroyed in 701 and about 587 BC; resettled in the Persian period",
+  "why": "The mound was a large settlement a thousand years before 1700 BC.",
+  "url": "https://en.wikipedia.org/wiki/Tel_Lachish"
+ },
+ {
+  "region": "levant",
+  "id": "dibon",
+  "was": "point: {\"lat\": 31.5017, \"lon\": 35.7767, \"label\": \"Dibon (Dhiban)\", \"certainty\": \"certain\"}",
+  "now": "point: {\"lat\": 31.4989, \"lon\": 35.7856, \"label\": \"Dibon (Dhiban)\", \"certainty\": \"certain\"}",
+  "why": "Coordinates did not match the page on the mound and town.",
+  "url": "https://en.wikipedia.org/wiki/Dhiban"
+ },
+ {
+  "region": "levant",
+  "id": "mesha",
+  "was": "point: {\"lat\": 31.5017, \"lon\": 35.7767, \"label\": \"Dibon (Dhiban)\", \"certainty\": \"certain\"}",
+  "now": "point: {\"lat\": 31.4989, \"lon\": 35.7856, \"label\": \"Dibon (Dhiban)\", \"certainty\": \"certain\"}",
+  "why": "Coordinates did not match the page on the mound and town.",
+  "url": "https://en.wikipedia.org/wiki/Dhiban"
+ },
+ {
+  "region": "levant",
+  "id": "moabites",
+  "was": "point: {\"lat\": 31.5017, \"lon\": 35.7767, \"label\": \"Dibon (Dhiban)\", \"certainty\": \"certain\"}",
+  "now": "point: {\"lat\": 31.4989, \"lon\": 35.7856, \"label\": \"Dibon (Dhiban)\", \"certainty\": \"certain\"}",
+  "why": "Coordinates did not match the page on the mound and town.",
+  "url": "https://en.wikipedia.org/wiki/Dhiban"
+ },
+ {
+  "region": "levant",
+  "id": "siege-of-masada",
+  "was": "dateBasis: Josephus does not state the year. Coins and Roman careers support 74 for some scholars.; summary: The governor Flavius Silva surrounded the rock with camps and a wall and broke in by a ramp. Josephus says that the 960 defenders had killed one another before the Romans entered.",
+  "now": "dateBasis: Josephus does not state the year. The traditional date is spring 73; some scholars argue for 74.; summary: The governor Flavius Silva surrounded the rock with camps and a wall and broke in by a ramp. Josephus says that 960 men, women and children had died by their own hands or those of their families before the Romans entered.",
+  "why": "The 960 include women and children, and seven people survived. The basis for the year was not on the pages.",
+  "url": "https://www.gutenberg.org/files/2850/2850-h/2850-h.htm"
+ },
+ {
+  "region": "levant",
+  "id": "siege-of-masada",
+  "was": "dispute: {\"question\": \"Did the defenders of Masada kill themselves?\", \"positions\": [{\"claim\": \"Yes, all 960 of them\", \"heldBy\": \"Josephus, The Jewish War 7\", \"url\": \"https://www.gutenberg.org/files/2850/2850-h/2850-h.htm\"}, {\"claim\": \"The mass suicide is historical and fits the beliefs of the rebels\", \"heldBy\": \"Menahem Stern, as summarised by Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Siege_of_Masada\"}, {\"claim\": \"The account is shaped by Josephus and cannot be taken at face value\", \"heldBy\": \"Livius.org\", \"url\": \"https://www.livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-6/\"}]}",
+  "now": "dispute: {\"question\": \"Did the defenders of Masada kill themselves?\", \"positions\": [{\"claim\": \"Yes: 960 people died, women and children included, and only two women and five children survived\", \"heldBy\": \"Josephus, The Jewish War 7\", \"url\": \"https://www.gutenberg.org/files/2850/2850-h/2850-h.htm\"}, {\"claim\": \"The mass suicide is historical and fits the beliefs of the rebels\", \"heldBy\": \"Menahem Stern, as summarised by Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Siege_of_Masada\"}, {\"claim\": \"The account is shaped by Josephus and cannot be taken at face value\", \"heldBy\": \"Livius.org\", \"url\": \"https://www.livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-6/\"}]}",
+  "why": "Josephus counts women and children in the 960 and reports survivors.",
+  "url": "https://www.gutenberg.org/files/2850/2850-h/2850-h.htm"
+ },
+ {
+  "region": "levant",
+  "id": "jehoiachin",
+  "was": "surprise: His rations were far larger than those of other captives, which suggests that he kept a household in Babylon.",
+  "now": "surprise: His oil ration was relatively large, so scholars think that he had to provide for a household in Babylon.",
+  "why": "The page calls the rations relatively large and offers the household as an inference.",
+  "url": "https://cojs.org/babylonian_ration_list-_king_jehoiakhin_in_exile-_592-1_bce/"
+ },
+ {
+  "region": "levant",
+  "id": "jehoiachin-ration-tablets",
+  "was": "summary: Lists of oil and barley given out by the palace of Nebuchadnezzar II to captives and craftsmen from many lands. Four of them name Jehoiachin, the exiled king of Judah, and one mentions his five sons.",
+  "now": "summary: Lists of oil and barley given out by the palace of Nebuchadnezzar II to captives and craftsmen from many lands. Four of them name Jehoiachin, the exiled king of Judah, and his five sons also receive oil.",
+  "why": "The sons appear in more than one of the lists.",
+  "url": "https://www.livius.org/articles/person/jehoiachin-in-babylonia/"
+ },
+ {
+  "region": "levant",
+  "id": "lachish-letters",
+  "was": "summary: Letters in ink on broken pottery, most of them from an officer named Hoshayahu to his superior Yaush. They give a view of the last days of the kingdom of Judah before the Babylonians came.",
+  "now": "summary: Notes in ink on broken pottery. Some are lists; the best known are letters from an officer named Hoshayahu to his superior Yaush. They give a view of the last days of the kingdom of Judah before the Babylonians came.",
+  "why": "Only part of the sherds are real letters, so \"most of them from Hoshayahu\" is too much.",
+  "url": "https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/the-lachish-letters/"
+ },
+ {
+  "region": "levant",
+  "id": "lachish-reliefs",
+  "was": "surprise: The Bible, the annals of Sennacherib and these pictures all concern one campaign, but only the pictures make Lachish the centre of it.; citations: [{\"title\": \"Lachish reliefs\", \"publisher\": \"Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Lachish_reliefs\", \"supports\": \"Room, scenes, inscription, discovery\"}, {\"title\": \"Siege of Lachish\", \"publisher\": \"Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Siege_of_Lachish\", \"supports\": \"Other sources for the siege\"}, {\"title\": \"2 Kings 18\", \"publisher\": \"Mechon-Mamre, Jewish Publication Society translation of 1917\", \"url\": \"https://mechon-mamre.org/e/et/et09b18.htm\", \"supports\": \"Sennacherib at Lachish\"}]",
+  "now": "surprise: Sennacherib gave the fall of Lachish a whole room of his palace, but the account of the campaign on his prisms never names the town.; citations: [{\"title\": \"Lachish reliefs\", \"publisher\": \"Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Lachish_reliefs\", \"supports\": \"Room, scenes, inscription, discovery\"}, {\"title\": \"Siege of Lachish\", \"publisher\": \"Wikipedia\", \"url\": \"https://en.wikipedia.org/wiki/Siege_of_Lachish\", \"supports\": \"Other sources for the siege\"}, {\"title\": \"2 Kings 18\", \"publisher\": \"Mechon-Mamre, Jewish Publication Society translation of 1917\", \"url\": \"https://mechon-mamre.org/e/et/et09b18.htm\", \"supports\": \"Sennacherib at Lachish\"}, {\"title\": \"Sennacherib Prism, column 3\", \"publisher\": \"K. C. Hanson's Collection of Ancient Documents\", \"url\": \"http://www.kchanson.com/ANCDOCS/meso/sennprism3.html\", \"supports\": \"Campaign against Judah without the name Lachish\"}]",
+  "why": "The old sentence was a judgement that no page makes. The prism text can be checked.",
+  "url": "http://www.kchanson.com/ANCDOCS/meso/sennprism3.html"
+ },
+ {
+  "region": "levant",
+  "id": "jehoiachin-ration-tablets--leningrad-codex--same-person",
+  "was": "explanation: The Bible ends the book of Kings with Jehoiachin eating at the king's table in Babylon. The tablets are receipts for his oil.",
+  "now": "explanation: The book of Kings ends with Jehoiachin released and eating at the king's table in Babylon. The tablets, about thirty years older, list oil given out to him.",
+  "why": "They are ration lists, not receipts, and about thirty years older than the scene in 2 Kings.",
+  "url": "https://mechon-mamre.org/e/et/et09b25.htm"
+ },
+ {
+  "region": "levant",
+  "id": "ahiram-sarcophagus--karatepe-bilingual--same-genre",
+  "was": "explanation: Both are long Phoenician texts for a ruler, and both end with curses on those who damage the work.",
+  "now": "explanation: Both are Phoenician texts for a ruler, one short and one long, and both warn or curse those who damage the work.",
+  "why": "The Ahiram text is short, and only that page was cited for both. The Karatepe text also closes with a curse.",
+  "url": "https://en.wikipedia.org/wiki/Karatepe_bilingual"
+ },
+ {
+  "region": "levant",
+  "id": "babatha-archive--elephantine-papyri--same-genre",
+  "was": "explanation: Both hold marriage contracts and property deeds from Jewish families, about five hundred years apart, and both show what women could own.; evidence: Marriage contracts, gifts and deeds in the Babatha papers.",
+  "now": "explanation: Both hold marriage contracts and property deeds of Jewish or Judaean families, more than five hundred years apart.; evidence: Marriage contracts and deeds in the Babatha papers, and the marriage document of Ananiah and Tamet from Elephantine.",
+  "why": "The cited page covers only Babatha; the claim about what women owned was wider than the evidence.",
+  "url": "https://en.wikipedia.org/wiki/Elephantine_papyri_and_ostraca"
+ },
+ {
+  "region": "greece",
+  "id": "knossos-linear-b-tablets / foundHow",
+  "was": "Arthur Evans bought land at Knossos and began to dig in 1900. Tablets came to light at once. One had already been found by Minos Kalokairinos in 1878.",
+  "now": "Arthur Evans bought land at Knossos and began to dig in 1900. Tablets came to light at once. A first tablet had probably been found by Minos Kalokairinos in 1878.",
+  "why": "The page says \"probably\"; the record gave it as a fact.",
+  "url": "https://www.classics.cam.ac.uk/system/files/documents/process.pdf"
+ },
+ {
+  "region": "greece",
+  "id": "knossos-linear-b-tablets / journey.0.what",
+  "was": "Minos Kalokairinos digs in the palace and finds a first tablet.",
+  "now": "Minos Kalokairinos digs in the palace and probably finds a first tablet.",
+  "why": "The page says \"probably\".",
+  "url": "https://www.classics.cam.ac.uk/system/files/documents/process.pdf"
+ },
+ {
+  "region": "greece",
+  "id": "knossos-linear-b-tablets / dispute",
+  "was": {
+   "question": "When were the tablets baked?",
+   "positions": [
+    {
+     "claim": "About 1400 BC",
+     "heldBy": "Arthur Evans",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/date-of-the-linear-b-tablets-frome-knossos/0B3D066ABA00F01E23AC25DCA4F567AB"
+    },
+    {
+     "claim": "Some two hundred years later, close in time to the tablets of Pylos",
+     "heldBy": "L. R. Palmer",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/date-of-the-linear-b-tablets-frome-knossos/0B3D066ABA00F01E23AC25DCA4F567AB"
+    },
+    {
+     "claim": "About 1375-1350 BC",
+     "heldBy": "Ashmolean Museum",
+     "url": "https://sirarthurevans.ashmus.ox.ac.uk/collection/linearb/"
+    }
+   ]
+  },
+  "now": {
+   "question": "When were the tablets baked?",
+   "positions": [
+    {
+     "claim": "About 1400 BC",
+     "heldBy": "Arthur Evans, as reported by Sinclair Hood in Antiquity",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/date-of-the-linear-b-tablets-frome-knossos/0B3D066ABA00F01E23AC25DCA4F567AB"
+    },
+    {
+     "claim": "Some two hundred years later",
+     "heldBy": "L. R. Palmer, as reported by Sinclair Hood in Antiquity",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/date-of-the-linear-b-tablets-frome-knossos/0B3D066ABA00F01E23AC25DCA4F567AB"
+    },
+    {
+     "claim": "About 1375-1350 BC",
+     "heldBy": "Ashmolean Museum",
+     "url": "https://sirarthurevans.ashmus.ox.ac.uk/collection/linearb/"
+    }
+   ]
+  },
+  "why": "The abstract says nothing of the tablets of Pylos, and it is a report on Evans and Palmer by Hood, not their own text.",
+  "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/date-of-the-linear-b-tablets-frome-knossos/0B3D066ABA00F01E23AC25DCA4F567AB"
+ },
+ {
+  "region": "greece",
+  "id": "palace-of-knossos / dispute",
+  "was": {
+   "question": "When did the fire that baked the tablets destroy the palace?",
+   "positions": [
+    {
+     "claim": "About 1400 BC",
+     "heldBy": "Arthur Evans, the excavator",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/date-of-the-linear-b-tablets-frome-knossos/0B3D066ABA00F01E23AC25DCA4F567AB"
+    },
+    {
+     "claim": "Some two hundred years later",
+     "heldBy": "L. R. Palmer",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/date-of-the-linear-b-tablets-frome-knossos/0B3D066ABA00F01E23AC25DCA4F567AB"
+    },
+    {
+     "claim": "About 1375-1350 BC",
+     "heldBy": "Ashmolean Museum",
+     "url": "https://sirarthurevans.ashmus.ox.ac.uk/collection/linearb/"
+    }
+   ]
+  },
+  "now": {
+   "question": "When did the fire that baked the tablets destroy the palace?",
+   "positions": [
+    {
+     "claim": "About 1400 BC",
+     "heldBy": "Arthur Evans, as reported by Sinclair Hood in Antiquity",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/date-of-the-linear-b-tablets-frome-knossos/0B3D066ABA00F01E23AC25DCA4F567AB"
+    },
+    {
+     "claim": "Some two hundred years later",
+     "heldBy": "L. R. Palmer, as reported by Sinclair Hood in Antiquity",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/date-of-the-linear-b-tablets-frome-knossos/0B3D066ABA00F01E23AC25DCA4F567AB"
+    },
+    {
+     "claim": "About 1375-1350 BC",
+     "heldBy": "Ashmolean Museum",
+     "url": "https://sirarthurevans.ashmus.ox.ac.uk/collection/linearb/"
+    }
+   ]
+  },
+  "why": "The page is a report by Hood on the positions of Evans and Palmer.",
+  "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/date-of-the-linear-b-tablets-frome-knossos/0B3D066ABA00F01E23AC25DCA4F567AB"
+ },
+ {
+  "region": "greece",
+  "id": "cup-of-nestor / summary",
+  "was": "A plain drinking cup with three lines of Greek scratched into its side, among the oldest known verses in the alphabet. The poem jokes with the famous cup of King Nestor, which the Iliad describes too.",
+  "now": "A clay drinking cup with painted geometric patterns and three lines of Greek scratched into its side, among the oldest known verses in the alphabet. The lines name a cup of Nestor and play on it, perhaps on the one in the Iliad.",
+  "why": "The cup is painted, not plain, and the tie to the Iliad is debated on the page.",
+  "url": "https://en.wikipedia.org/wiki/Nestor%27s_Cup_(Pithekoussai)"
+ },
+ {
+  "region": "greece",
+  "id": "cup-of-nestor / dispute",
+  "was": {
+   "question": "Does the first line say that this is Nestor's cup?",
+   "positions": [
+    {
+     "claim": "It does: \"I am the cup of Nestor\", as an owner's mark or as a joke.",
+     "heldBy": "Restorations with the verb \"I am\", as in the translation of C. A. Faraone",
+     "url": "https://en.wikipedia.org/wiki/Nestor%27s_Cup_(Pithekoussai)"
+    },
+    {
+     "claim": "It sets the clay cup against the heroic one, whose place it takes.",
+     "heldBy": "Restorations with another verb, such as that of Yves Gerhard",
+     "url": "https://en.wikipedia.org/wiki/Nestor%27s_Cup_(Pithekoussai)"
+    }
+   ]
+  },
+  "now": {
+   "question": "Does the first line say that this is Nestor's cup?",
+   "positions": [
+    {
+     "claim": "It does: \"I am the cup of Nestor\", as a mark of its owner or as a joke.",
+     "heldBy": "The view that most scholars had come to by the 1990s, as reported by Wikipedia; C. A. Faraone translates it so",
+     "url": "https://en.wikipedia.org/wiki/Nestor%27s_Cup_(Pithekoussai)"
+    },
+    {
+     "claim": "It sets the clay cup against the cup of the hero, and does not claim to be Nestor's.",
+     "heldBy": "The first edition by Giorgio Buchner and C. F. Russo, and again Yves Gerhard in 2011",
+     "url": "https://en.wikipedia.org/wiki/Nestor%27s_Cup_(Pithekoussai)"
+    }
+   ]
+  },
+  "why": "The holders were vague: the page names the first editors for the contrast reading and says which view later prevailed.",
+  "url": "https://en.wikipedia.org/wiki/Nestor%27s_Cup_(Pithekoussai)"
+ },
+ {
+  "region": "greece",
+  "id": "gortyn-code / summary",
+  "was": "About 600 lines of family law in twelve columns on a wall: marriage, divorce, inheritance, adoption, assault, slaves. It is the longest Greek law text that survives from this period and shows a city that was neither Athens nor Sparta.",
+  "now": "About 600 lines of family law in twelve columns on a wall: marriage, divorce, inheritance, adoption, assault, slaves. It is the only large body of Greek law that survives from outside Athens.",
+  "why": "The page makes this claim; the comparison with Sparta and \"from this period\" are not on it.",
+  "url": "https://en.wikipedia.org/wiki/Gortyn_code"
+ },
+ {
+  "region": "greece",
+  "id": "serpent-column / journey.3.what",
+  "was": "The snake heads break off. One upper jaw is now in a museum.",
+  "now": "The snake heads break off: they fell in October 1700, or were taken off in 1702, as accounts differ. One upper jaw is now in a museum.",
+  "why": "Wikipedia and Livius disagree on date and cause; only one was given.",
+  "url": "https://www.livius.org/articles/place/constantinople-istanbul/constantinople-photos/constantinople-hippodrome/constantinople-hippodrome-serpent-column/"
+ },
+ {
+  "region": "greece",
+  "id": "athenian-tribute-lists / textDateNote",
+  "was": "",
+  "now": "The record covers the first two stones. Later lists run down to 409 BC.",
+  "why": "The dates cover only the first two stones, while the lists went on; the reader was not told.",
+  "url": "https://en.wikipedia.org/wiki/Athenian_Tribute_Lists"
+ },
+ {
+  "region": "greece",
+  "id": "constitution-of-the-athenians-papyrus / dateBasis",
+  "was": "The front carries farm accounts of AD 78-79; the text on the back is later and is dated by its handwriting.",
+  "now": "The front carries farm accounts of AD 78-79; the text on the back is later. The British Library catalogue puts it at about AD 100.",
+  "why": "The page gives the date but does not say that it rests on the handwriting.",
+  "url": "https://searcharchives.bl.uk/catalog/040-002104511"
+ },
+ {
+  "region": "greece",
+  "id": "constitution-of-the-athenians-papyrus / foundHow",
+  "was": "Bought in Egypt for the British Museum. Three rolls were acquired in April 1890 and a fourth in July 1890.",
+  "now": "Bought in Egypt for the British Museum. The catalogue says three rolls came in April 1890 and a fourth in July 1890; an older printed catalogue has the papyrus under 1889.",
+  "why": "A study of the purchase reports a conflicting year.",
+  "url": "https://brentnongbri.com/2019/01/01/the-papyrus-of-aristotles-constitution-of-the-athenians-provenance-questions/"
+ },
+ {
+  "region": "greece",
+  "id": "constitution-of-the-athenians-papyrus / dispute",
+  "was": {
+   "question": "Who wrote the work?",
+   "positions": [
+    {
+     "claim": "Aristotle himself, since Athens was the most important case and his home at the time",
+     "heldBy": "A view reported by Wikipedia as plausible",
+     "url": "https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Aristotle)"
+    },
+    {
+     "claim": "One of his students, or a group with his help",
+     "heldBy": "A view on the 158 constitutions reported by Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Aristotle)"
+    }
+   ]
+  },
+  "now": {
+   "question": "Who wrote the work?",
+   "positions": [
+    {
+     "claim": "Aristotle himself, since Athens was the most important case and he lived there at the time",
+     "heldBy": "A case set out by Wikipedia, which names no scholar for it",
+     "url": "https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Aristotle)"
+    },
+    {
+     "claim": "Not Aristotle: one or more of his students wrote it, perhaps under his guidance",
+     "heldBy": "Scholars who doubt his authorship, whom Wikipedia does not name",
+     "url": "https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Aristotle)"
+    }
+   ]
+  },
+  "why": "The second position was not stated as the denial that the page reports, and the holders were unclear.",
+  "url": "https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Aristotle)"
+ },
+ {
+  "region": "greece",
+  "id": "venetus-a / surprise",
+  "was": "It is also the best source for the lost poems about the rest of the Trojan War, which it summarises.",
+  "now": "It also holds summaries of lost poems about the rest of the Trojan War, and is by far the best source for most of them.",
+  "why": "The page says that the summary of the Cypria is not in this book; the text read as if all were.",
+  "url": "https://en.wikipedia.org/wiki/Venetus_A"
+ },
+ {
+  "region": "greece",
+  "id": "venetus-a / foundHow",
+  "was": "It lay little used in Venice until Villoison published the text and its notes in 1788.",
+  "now": "A few scholars used it in Venice about 1480 to 1550. Then it was largely forgotten until Villoison published the text and its notes in 1788.",
+  "why": "Phileticus and Fausto used it, as the page says.",
+  "url": "https://en.wikipedia.org/wiki/Venetus_A"
+ },
+ {
+  "region": "greece",
+  "id": "venetus-a / journey.1.what",
+  "was": "By now in the hands of Cardinal Bessarion, who gives his library to Venice.",
+  "now": "Cardinal Bessarion gives his library to Venice. This book is not in the list made then and seems to have come to Venice after his death.",
+  "why": "The catalogue entry in the volume says that the book is missing from the inventory of 1468 and came after the death of Bessarion.",
+  "url": "https://chs.harvard.edu/wp-content/uploads/2021/02/Recapturing_Homeric_Legacy.pdf"
+ },
+ {
+  "region": "greece",
+  "id": "venetus-a / survivedBy",
+  "was": "Cardinal Bessarion collected Greek books to save them after the fall of Constantinople and left his library to Venice.",
+  "now": "Cardinal Bessarion collected Greek books to save them after the fall of Constantinople and gave them to Venice. This one seems to have arrived there after his death.",
+  "why": "Same point as in the journey.",
+  "url": "https://chs.harvard.edu/wp-content/uploads/2021/02/Recapturing_Homeric_Legacy.pdf"
+ },
+ {
+  "region": "greece",
+  "id": "venetus-a / dispute.positions.1.heldBy",
+  "was": "LMU Munich, in a page for a general audience",
+  "now": "LMU Munich, in a short page for the public that also puts the notes in the 12th and 13th centuries",
+  "why": "The page is an outlier; its second date shows the reader how far it stands from the specialists.",
+  "url": "https://www.lmu.de/crossculturalphilology/en/discover-philology/game-script-challenge/challenge-14/solution-challenge-14/"
+ },
+ {
+  "region": "greece",
+  "id": "brothers-poem-papyrus / summary",
+  "was": "Five stanzas by Sappho about her brothers Charaxos and Larichos, unknown until 2014, with part of a second poem to Aphrodite. The poem is accepted as hers, but the papyrus has become a case study in hidden provenance.",
+  "now": "Five stanzas by Sappho about her brothers Charaxos and Larichos, unknown until 2014, with part of a second poem to Aphrodite. The poem is usually accepted as hers, but the papyrus has become a case study in hidden provenance.",
+  "why": "The page leaves open an ancient imitation and calls the poem likely genuine.",
+  "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+ },
+ {
+  "region": "greece",
+  "id": "brothers-poem-papyrus / surprise",
+  "was": "Before 2014 the names of her brothers were known only from other writers. Here she names them herself.",
+  "now": "Before 2014 the names of her brothers were known only from other writers. This is the only text under her name that has two of them.",
+  "why": "\"Here she names them herself\" states the authorship as certain.",
+  "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+ },
+ {
+  "region": "greece",
+  "id": "brothers-poem-papyrus / journey.1.what",
+  "was": "Police take the papyrus from storage at Christie's.",
+  "now": "Police take the papyrus from storage at Christie's. The place is assumed from the auction house.",
+  "why": "The page does not say where the storage was.",
+  "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+ },
+ {
+  "region": "greece",
+  "id": "brothers-poem-papyrus / dispute",
+  "was": {
+   "question": "Where does the papyrus come from?",
+   "positions": [
+    {
+     "claim": "From the Robinson papyri sold at Christie's in 2011",
+     "heldBy": "Dirk Obbink, in an account of 2015 that the editors of the volume retracted",
+     "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+    },
+    {
+     "claim": "The published accounts were made up to hide an undocumented origin.",
+     "heldBy": "Michael Sampson",
+     "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+    },
+    {
+     "claim": "It was probably smuggled out of Egypt about 2011.",
+     "heldBy": "Suggested by Hyland, and held by Roberta Mazza",
+     "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+    }
+   ]
+  },
+  "now": {
+   "question": "Where does the papyrus come from?",
+   "positions": [
+    {
+     "claim": "From the Robinson papyri sold at Christie's in 2011",
+     "heldBy": "Dirk Obbink, in an account of 2015 that the editors of the volume retracted",
+     "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+    },
+    {
+     "claim": "From the family collection of the Turkish dealer Yakup Eksioglu",
+     "heldBy": "Eksioglu himself; Theodore Nash thinks a link to him almost certain, while Hyland rejects the story of an old family collection",
+     "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+    },
+    {
+     "claim": "The accounts of 2014 and 2015 were made up to hide an undocumented origin.",
+     "heldBy": "Michael Sampson",
+     "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+    },
+    {
+     "claim": "It was probably smuggled out of Egypt about 2011.",
+     "heldBy": "Suggested by Hyland, and held by Roberta Mazza",
+     "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+    }
+   ]
+  },
+  "why": "The claim of the dealer, which the page treats at length, was missing; the third position concerns the accounts of 2014 and 2015.",
+  "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+ },
+ {
+  "region": "greece",
+  "id": "homer / dispute.positions.0.claim",
+  "was": "Homer was the poet of both epics; ancient authors disputed only his home and date.",
+  "now": "One poet, Homer, made both epics.",
+  "why": "The page does not say that ancient authors disputed \"only\" his home and date.",
+  "url": "https://en.wikipedia.org/wiki/Homer"
+ },
+ {
+  "region": "greece",
+  "id": "homer / dispute.positions.0.heldBy",
+  "was": "Most ancient writers",
+  "now": "Most ancient writers, by tradition",
+  "why": "Tradition marked as such.",
+  "url": "https://en.wikipedia.org/wiki/Homer"
+ },
+ {
+  "region": "greece",
+  "id": "eratosthenes / surprise",
+  "was": "Critics nicknamed him Beta, the second letter, because he was second best in everything.",
+  "now": "A Byzantine encyclopedia says that he was nicknamed Beta, the second letter, because he came second in every field.",
+  "why": "The nickname is known from the Suda, over a thousand years later; it stood as plain fact.",
+  "url": "https://en.wikipedia.org/wiki/Eratosthenes"
+ },
+ {
+  "region": "greece",
+  "id": "philip-ii / dispute.positions.1.heldBy",
+  "was": "The authors of a study of the bones, as reported by Wikipedia",
+  "now": "Two scientists in a study of 2015, as reported by Wikipedia; the Greek Ministry of Culture rejects it",
+  "why": "Holder was vague and the official rejection was left out.",
+  "url": "https://en.wikipedia.org/wiki/Philip_II_of_Macedon"
+ },
+ {
+  "region": "greece",
+  "id": "philip-ii / summary",
+  "was": "King who turned a weak Macedonia into the strongest power in Greece by reforming its army and marrying for alliances. His victory at Chaeronea in 338 BC ended the independence of the city-states, and he was murdered while preparing to attack Persia.",
+  "now": "King who turned a weak Macedonia into the strongest power in Greece by reforming its army and marrying for alliances. His victory at Chaeronea in 338 BC made him master of the Greek city-states, and he was murdered while preparing to attack Persia.",
+  "why": "Too sweeping: the cities stayed self-governing members of his league.",
+  "url": "https://en.wikipedia.org/wiki/Philip_II_of_Macedon"
+ },
+ {
+  "region": "greece",
+  "id": "phidias / surprise",
+  "was": "His workshop at Olympia was identified by excavation. It had survived because it was turned into a church.",
+  "now": "His workshop at Olympia was identified by excavation. In the 5th century AD it was turned into a church.",
+  "why": "The page does not say that the church was the reason for its survival.",
+  "url": "https://en.wikipedia.org/wiki/Phidias"
+ },
+ {
+  "region": "greece",
+  "id": "athenians / surprise",
+  "was": "After Marathon they put 192 fallen citizens under a mound on the battlefield, which still stands.",
+  "now": "After Marathon they buried their 192 dead on the battlefield instead of at home. That was unusual.",
+  "why": "Livius notes a view that the mound shown today is Roman; that it is the original one is not certain. The unusual burial is on the page.",
+  "url": "https://www.livius.org/articles/battle/marathon-490-bce/"
+ },
+ {
+  "region": "greece",
+  "id": "marathon / summary",
+  "was": "Plain on the coast of Attica where the Athenians beat a Persian landing force in 490 BC. The burial mound of the Athenians still stands in the fields.",
+  "now": "Plain on the coast of Attica where the Athenians beat a Persian landing force in 490 BC. A burial mound in the fields is shown as that of the Athenians, though one view makes it Roman.",
+  "why": "Livius: the date is unknown and a Roman date has been argued.",
+  "url": "https://www.livius.org/articles/battle/marathon-490-bce/"
+ },
+ {
+  "region": "greece",
+  "id": "battle-of-marathon--marathon--happened-at",
+  "was": {
+   "explanation": "The armies met in the coastal plain, where the mound of the Athenian dead still stands."
+  },
+  "now": {
+   "explanation": "The armies met in the coastal plain. A mound there is shown as the grave of the Athenian dead, though one view makes it Roman."
+  },
+  "why": "Livius reports a view that the mound is of the Roman age.",
+  "url": "https://www.livius.org/articles/battle/marathon-490-bce/"
+ },
+ {
+  "region": "greece",
+  "id": "delphi / surprise",
+  "was": "Priests showed a stone, the omphalos, as the navel of the world, the point where two eagles sent out by Zeus had met.",
+  "now": "A stone there, the omphalos, marked the navel of the world. In the myth two eagles sent out by Zeus had met at this point.",
+  "why": "That priests showed it is not on the page, and the myth is now marked as one.",
+  "url": "https://en.wikipedia.org/wiki/Delphi"
+ },
+ {
+  "region": "greece",
+  "id": "troy / dispute.positions.1.claim",
+  "was": "Mycenaean warriors from Greece besieged Troy in the 13th century BC, and Homer made it immortal.",
+  "now": "Spartan and Achaean warriors from Greece besieged Troy in the 13th or 12th century BC, and Homer made it immortal.",
+  "why": "The page gives both centuries and names the attackers so.",
+  "url": "https://whc.unesco.org/en/list/849"
+ },
+ {
+  "region": "greece",
+  "id": "palace-of-nestor / summary",
+  "was": "Best preserved Mycenaean palace, on a hill in Messenia, with throne room, bath and oil stores. More than a thousand clay tablets show how it managed land, people and bronze.",
+  "now": "Best preserved Mycenaean palace, on a hill in Messenia, with throne room, bath and oil stores. About a thousand clay tablets show how it managed land, people and bronze.",
+  "why": "The page gives about 1,000.",
+  "url": "https://en.wikipedia.org/wiki/Palace_of_Nestor"
+ },
+ {
+  "region": "greece",
+  "id": "palace-of-nestor / dispute",
+  "was": {
+   "question": "When did it burn down?",
+   "positions": [
+    {
+     "claim": "Around 1250 BC",
+     "heldBy": "Position reported by Wikipedia and in earlier studies discussed in the journal Ariadne",
+     "url": "https://en.wikipedia.org/wiki/Palace_of_Nestor"
+    },
+    {
+     "claim": "Early in the 12th century BC, as the latest pottery shows",
+     "heldBy": "Study of the pottery in the journal Ariadne",
+     "url": "https://ejournals.lib.uoc.gr/Ariadne/article/download/1872/1781/3534"
+    }
+   ]
+  },
+  "now": {
+   "question": "When did it burn down?",
+   "positions": [
+    {
+     "claim": "Around 1250 BC",
+     "heldBy": "Louis Godart, as reported by his critics Davis and Stocker; Wikipedia gives this date too",
+     "url": "https://ejournals.lib.uoc.gr/Ariadne/article/download/1872/1781/3534"
+    },
+    {
+     "claim": "Early in the 12th century BC, as the latest pottery shows",
+     "heldBy": "Jack Davis, Sharon Stocker and colleagues, who call this the date now generally accepted",
+     "url": "https://ejournals.lib.uoc.gr/Ariadne/article/download/1872/1781/3534"
+    }
+   ]
+  },
+  "why": "The pages name the holders; the record did not.",
+  "url": "https://ejournals.lib.uoc.gr/Ariadne/article/download/1872/1781/3534"
+ },
+ {
+  "region": "greece",
+  "id": "temple-of-artemis-ephesus / summary",
+  "was": "Huge marble temple counted among the Seven Wonders. King Croesus of Lydia paid for much of it, and after a fire in 356 BC the Ephesians built it anew on the same scale.",
+  "now": "Huge marble temple counted among the Seven Wonders. King Croesus of Lydia paid for at least part of it, and after a fire in 356 BC the Ephesians built an even larger one.",
+  "why": "The page says that the third temple was larger, and gives Croesus at least part.",
+  "url": "https://en.wikipedia.org/wiki/Temple_of_Artemis"
+ },
+ {
+  "region": "greece",
+  "id": "temple-of-artemis-ephesus / surprise",
+  "was": "Alexander offered to pay for the new temple. The Ephesians refused politely: one god should not build a temple to another.",
+  "now": "The story goes that Alexander offered to pay for the new temple. The Ephesians refused politely: one god should not build a temple to another.",
+  "why": "An anecdote told by later writers, given as fact.",
+  "url": "https://en.wikipedia.org/wiki/Temple_of_Artemis"
+ },
+ {
+  "region": "greece",
+  "id": "temple-of-apollo-delphi / summary",
+  "was": "Temple in which the Pythia spoke for Apollo. It burned down or collapsed more than once, and the whole Greek world paid for the new buildings.",
+  "now": "Temple in which the Pythia spoke for Apollo. It burned down or collapsed more than once, and money for new buildings was collected in many cities.",
+  "why": "Herodotus speaks of a collection from city to city; \"the whole Greek world\" is not on the page.",
+  "url": "https://topostext.org/work/22"
+ },
+ {
+  "region": "greece",
+  "id": "gortyn / dateLabel",
+  "was": "from the Neolithic to late antiquity",
+  "now": "from the Neolithic to about AD 828",
+  "why": "The page dates the destruction.",
+  "url": "https://en.wikipedia.org/wiki/Gortyn"
+ },
+ {
+  "region": "greece",
+  "id": "gortyn / endYear",
+  "was": null,
+  "now": 828,
+  "why": "The page dates the destruction by Arab invaders to about AD 828.",
+  "url": "https://en.wikipedia.org/wiki/Gortyn"
+ },
+ {
+  "region": "greece",
+  "id": "gortyn / dateBasis",
+  "was": "First finds of about 7000 BC. The end of the city is not closely dated here.",
+  "now": "First finds of about 7000 BC. Arab invaders destroyed the city about AD 828.",
+  "why": "The record said that no end date was known.",
+  "url": "https://en.wikipedia.org/wiki/Gortyn"
+ },
+ {
+  "region": "greece",
+  "id": "pithekoussai / summary",
+  "was": "Trading post of Euboean Greeks on the island of Ischia, the first Greek settlement in Italy. Greeks, Etruscans and Phoenicians lived there side by side.",
+  "now": "Trading post of Euboean Greeks on the island of Ischia, called the first Greek settlement in central Italy. Greeks, Etruscans and Phoenicians lived there side by side.",
+  "why": "Livius limits it to central Italy.",
+  "url": "https://www.livius.org/articles/place/pithecusae/"
+ },
+ {
+  "region": "greece",
+  "id": "pithekoussai / startYear",
+  "was": -770,
+  "now": -750,
+  "why": "Livius dates the finds to the mid-eighth century; 770 is on neither page.",
+  "url": "https://www.livius.org/articles/place/pithecusae/"
+ },
+ {
+  "region": "greece",
+  "id": "alice-kober / surprise",
+  "was": "She sorted signs on some 180,000 slips of scrap paper, kept in cigarette cartons.",
+  "now": "She sorted signs on some 180,000 slips of scrap paper, many of them kept in cigarette cartons.",
+  "why": "The finding aid has about 116,000 in cartons and 63,000 in a filing cabinet.",
+  "url": "https://sites.utexas.edu/scripts/wp-content/uploads/sites/3428/2016/11/Alice-E.-Kober-Papers-Finding-Aid.pdf"
+ },
+ {
+  "region": "greece",
+  "id": "athenian-tribute-lists--ephesus--names",
+  "was": {
+   "explanation": "Ephesus paid 7.5 talents a year, which shows how rich the port was.",
+   "evidence": "The entry for the Ephesians gives 7.5 talents.",
+   "startYear": null,
+   "endYear": null
+  },
+  "now": {
+   "explanation": "The list of 454/3 BC has the Ephesians with about 7.5 talents, a high sum.",
+   "evidence": "The entry for the Ephesians gives 7.5 talents. The site warns that its text does not show what is restored.",
+   "startYear": -454,
+   "endYear": -453
+  },
+  "why": "The figure belongs to one list, and the site warns against using its numbers.",
+  "url": "https://topostext.org/work/32"
+ },
+ {
+  "region": "greece",
+  "id": "athenian-tribute-lists--rhodes--names",
+  "was": {
+   "explanation": "The Rhodian town of Lindos appears with 8.45 talents. The city of Rhodes did not exist yet.",
+   "evidence": "The entry for the Lindians gives 8.45 talents.",
+   "startYear": null,
+   "endYear": null
+  },
+  "now": {
+   "explanation": "The Rhodian town of Lindos appears with about 8.5 talents in the list of 454/3 BC. The city of Rhodes did not exist yet.",
+   "evidence": "The entry for the Lindians gives 8.45 talents. The site warns that its text does not show what is restored.",
+   "startYear": -454,
+   "endYear": -453
+  },
+  "why": "Same.",
+  "url": "https://topostext.org/work/32"
+ },
+ {
+  "region": "greece",
+  "id": "athenian-tribute-lists--constantinople--names",
+  "was": {
+   "explanation": "Byzantium, the later Constantinople, is among the biggest payers with 15 talents.",
+   "evidence": "The entry for the Byzantines gives 15 talents.",
+   "startYear": null,
+   "endYear": null
+  },
+  "now": {
+   "explanation": "Byzantium, the later Constantinople, is among the biggest payers, with about 15 talents in the list of 454/3 BC.",
+   "evidence": "The entry for the Byzantines gives 15 talents. The site warns that its text does not show what is restored.",
+   "startYear": -454,
+   "endYear": -453
+  },
+  "why": "Same.",
+  "url": "https://topostext.org/work/32"
+ },
+ {
+  "region": "greece",
+  "id": "parian-marble--philip-ii--names",
+  "was": {
+   "explanation": "The accession and the death of Philip are both dated on the stone."
+  },
+  "now": {
+   "explanation": "The accession and the death of Philip are both on the stone, though parts of the entries are restored by editors."
+  },
+  "why": "Parts of both entries are restored by editors.",
+  "url": "https://topostext.org/work/119"
+ },
+ {
+  "region": "greece",
+  "id": "parian-marble--miletus--names",
+  "was": {
+   "explanation": "It dates the founding of Miletus by Neleus to the age of the kings of Athens.",
+   "strength": "documented"
+  },
+  "now": {
+   "explanation": "It tells how Neleus founded cities in Ionia. Editors restore the name of Miletus in this damaged entry.",
+   "strength": "scholarly-inference"
+  },
+  "why": "The name of Miletus is a restoration.",
+  "url": "https://topostext.org/work/119"
+ },
+ {
+  "region": "greece",
+  "id": "parian-marble--cyrus-the-great--names",
+  "was": {
+   "explanation": "It dates the capture of Sardis by Cyrus, the end of the kingdom of Croesus."
+  },
+  "now": {
+   "explanation": "It lists the capture of Sardis by Cyrus, the end of the kingdom of Croesus. The number of years is lost."
+  },
+  "why": "The number of years is lost on the stone.",
+  "url": "https://topostext.org/work/119"
+ },
+ {
+  "region": "greece",
+  "id": "parian-marble--memphis-egypt--names",
+  "was": {
+   "explanation": "It says that Alexander was buried in Memphis, before his tomb in Alexandria became famous."
+  },
+  "now": {
+   "explanation": "It says that Alexander was buried in Memphis."
+  },
+  "why": "The second half is not on the page.",
+  "url": "https://topostext.org/work/119"
+ },
+ {
+  "region": "greece",
+  "id": "gortyn-code--gortyn--kept-in",
+  "was": {
+   "explanation": "The wall can still be seen on the site, one of the few great inscriptions that never left home."
+  },
+  "now": {
+   "explanation": "The inscription can still be seen at the site."
+  },
+  "why": "The page says only that the code is still visible; the comparison was invented.",
+  "url": "https://sourcebooks.fordham.edu/ancient/450-gortyn.asp"
+ },
+ {
+  "region": "greece",
+  "id": "serpent-column--spartans--made-for",
+  "was": {
+   "explanation": "Sparta led the alliance that gave the monument, and its people stand first in the list."
+  },
+  "now": {
+   "explanation": "The allied Greeks gave the monument under the lead of Sparta, whose people stand first in the list."
+  },
+  "why": "The column was given by the allies; Sparta led them.",
+  "url": "https://www.livius.org/articles/place/constantinople-istanbul/constantinople-photos/constantinople-hippodrome/constantinople-hippodrome-serpent-column/"
+ },
+ {
+  "region": "greece",
+  "id": "pericles--athenians--belonged-to",
+  "was": {
+   "explanation": "He led Athens for some thirty years, although he was formally only one of ten generals."
+  },
+  "now": {
+   "explanation": "He was the leading politician of Athens after 451 BC and was elected general almost every year."
+  },
+  "why": "Livius does not speak of thirty years.",
+  "url": "https://www.livius.org/articles/person/pericles/"
+ },
+ {
+  "region": "greece",
+  "id": "seleucus-i--chandragupta-maurya--met",
+  "was": {
+   "explanation": "The two made peace: Seleucus gave up lands on the Indus and received 500 elephants.",
+   "evidence": "Livius mentions the treaty and the elephants, after Strabo.",
+   "url": "https://www.livius.org/articles/person/seleucus-i-nicator/"
+  },
+  "now": {
+   "explanation": "The two made a treaty about 303 BC: Seleucus gave up lands on the Indus and received 500 elephants. The source tells of a treaty and a marriage tie, not of a meeting.",
+   "evidence": "The article quotes Strabo on the lands, the marriage tie and the five hundred elephants.",
+   "url": "https://en.wikipedia.org/wiki/Seleucid%E2%80%93Mauryan_war"
+  },
+  "why": "The cited Livius page does not mention the lands. The personal meeting is not attested either, only a treaty.",
+  "url": "https://en.wikipedia.org/wiki/Seleucid%E2%80%93Mauryan_war"
+ },
+ {
+  "region": "greece",
+  "id": "seleucus-i--dura-europos--built",
+  "was": {
+   "explanation": "The fort on the Euphrates was one of his foundations.",
+   "evidence": "Livius lists Dura Europos among his foundations.",
+   "url": "https://www.livius.org/articles/person/seleucus-i-nicator/"
+  },
+  "now": {
+   "explanation": "The town on the Euphrates was founded about 303 BC by Macedonian settlers under his rule.",
+   "evidence": "Livius dates the foundation to about 303 BC.",
+   "url": "https://www.livius.org/articles/place/dura-europos/"
+  },
+  "why": "The cited page gives no date; the Livius page on the town does.",
+  "url": "https://www.livius.org/articles/place/dura-europos/"
+ },
+ {
+  "region": "greece",
+  "id": "eratosthenes--library-of-alexandria--lived-in",
+  "was": {
+   "endYear": -194
+  },
+  "now": {
+   "endYear": null
+  },
+  "why": "The page does not say that he kept the post until he died.",
+  "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/"
+ },
+ {
+  "region": "greece",
+  "id": "phaistos-disc--minoans--made-by",
+  "was": {
+   "explanation": "The disc was found in a Minoan palace and is usually taken as Minoan work, though its script is unread.",
+   "evidence": "The disc is dated to the middle or late Minoan age and was found in the palace of Phaistos."
+  },
+  "now": {
+   "explanation": "The disc was found in a Minoan palace and may be Minoan work, but where it was made is disputed and its script is unread.",
+   "evidence": "It is dated to the middle or late Minoan age; the article calls the original place of manufacture disputed."
+  },
+  "why": "The page says that the place of manufacture is disputed.",
+  "url": "https://en.wikipedia.org/wiki/Phaistos_Disc"
+ },
+ {
+  "region": "greece",
+  "id": "pericles--parthenon--built",
+  "was": {
+   "explanation": "He pushed the building programme on the Acropolis through the assembly.",
+   "evidence": "UNESCO describes the works on the Acropolis as his programme."
+  },
+  "now": {
+   "explanation": "The temple was part of his building plans for the Acropolis.",
+   "evidence": "UNESCO speaks of the ambitious plans of Pericles for the hill."
+  },
+  "why": "The debate in the assembly is not on the page.",
+  "url": "https://whc.unesco.org/en/list/404"
+ },
+ {
+  "region": "greece",
+  "id": "thucydides--syracuse--wrote-about",
+  "was": {
+   "explanation": "His account of the foundation and of the Athenian siege is the main source for both."
+  },
+  "now": {
+   "explanation": "He tells of the founding of the city and of the Athenian siege."
+  },
+  "why": "The page cites him for the founding only.",
+  "url": "https://www.livius.org/articles/place/syracuse/"
+ },
+ {
+  "region": "greece",
+  "id": "alexander-the-great--persepolis--destroyed",
+  "was": {
+   "explanation": "His army plundered and burned the palaces. Later he regretted it."
+  },
+  "now": {
+   "explanation": "He took the city early in 330 BC and had several palace buildings destroyed in April. Later he regretted it."
+  },
+  "why": "Livius: several buildings, in April; not all the palaces.",
+  "url": "https://www.livius.org/articles/place/persepolis/"
+ },
+ {
+  "region": "greece",
+  "id": "alexander-the-great--tomb-of-cyrus--built",
+  "was": {
+   "explanation": "He found the tomb of Cyrus robbed and had it repaired."
+  },
+  "now": {
+   "explanation": "He did not build the tomb but ordered its restoration in January 324 BC."
+  },
+  "why": "He restored the tomb and did not build it; the robbery is not on the page.",
+  "url": "https://www.livius.org/articles/place/pasargadae/"
+ },
+ {
+  "region": "greece",
+  "id": "arthur-evans--minoans--wrote-about",
+  "was": {
+   "explanation": "He gave the people of Bronze Age Crete their modern name, after King Minos."
+  },
+  "now": {
+   "explanation": "He made the modern name Minoans popular, after King Minos. He may have taken it from Karl Hoeck."
+  },
+  "why": "Wikipedia: he made the name popular, perhaps after Karl Hoeck.",
+  "url": "https://en.wikipedia.org/wiki/Minoan_civilization"
+ },
+ {
+  "region": "greece",
+  "id": "macedonians--battle-of-gaugamela--took-part-in",
+  "was": {
+   "explanation": "Their infantry and cavalry decided the battle."
+  },
+  "now": {
+   "explanation": "The Macedonian phalanx held the centre of the army of Alexander."
+  },
+  "why": "That they decided the battle is not on the page.",
+  "url": "https://www.livius.org/articles/battle/gaugamela-331-bce/"
+ },
+ {
+  "region": "greece",
+  "id": "galen--pergamon--lived-in",
+  "was": {
+   "explanation": "The physician was born here in AD 129. His father sent him to study medicine after a dream sent by Asclepius."
+  },
+  "now": {
+   "explanation": "The physician was born here in AD 129. He says that his father sent him to study medicine after a dream of Asclepius."
+  },
+  "why": "The dream is the account of Galen himself.",
+  "url": "https://en.wikipedia.org/wiki/Galen"
+ },
+ {
+  "region": "greece",
+  "id": "gauls--delphi--destroyed",
+  "was": {
+   "strength": "documented",
+   "explanation": "Celtic warriors sacked the sanctuary in 279 BC and moved on to Asia Minor.",
+   "evidence": "Livius reports the sack, after Pausanias."
+  },
+  "now": {
+   "strength": "tradition",
+   "explanation": "Ancient accounts tell of a Celtic raid in 279 BC. Whether the sanctuary was really plundered is told in different ways.",
+   "evidence": "Livius reports a sack, after Pausanias; other accounts say that the invaders were beaten back."
+  },
+  "why": "The pages disagree: Livius has a sack, Wikipedia in one place a raid of 278 and in another an invasion that was beaten back.",
+  "url": "https://www.livius.org/articles/place/delphi/"
+ },
+ {
+  "region": "greece",
+  "id": "phoenicians--pithekoussai--lived-in",
+  "was": {
+   "startYear": -770
+  },
+  "now": {
+   "startYear": -750
+  },
+  "why": "Livius dates the finds to the mid-eighth century.",
+  "url": "https://en.wikipedia.org/wiki/Pithecusae"
+ },
+ {
+  "region": "greece",
+  "id": "etruscans--pithekoussai--lived-in",
+  "was": {
+   "startYear": -770
+  },
+  "now": {
+   "startYear": -750
+  },
+  "why": "Same.",
+  "url": "https://en.wikipedia.org/wiki/Pithecusae"
+ },
+ {
+  "region": "greece",
+  "id": "minoans--gortyn--lived-in",
+  "was": {
+   "strength": "documented"
+  },
+  "now": {
+   "strength": "scholarly-inference"
+  },
+  "why": "Finds are evidence, the settlement is a conclusion.",
+  "url": "https://en.wikipedia.org/wiki/Gortyn"
+ },
+ {
+  "region": "greece",
+  "id": "mycenaeans--minoans--conquered",
+  "was": {
+   "from": "mycenaeans",
+   "type": "conquered",
+   "to": "minoans",
+   "explanation": "From about 1450 BC Greek speakers ruled at Knossos. How they gained power is debated.",
+   "strength": "scholarly-inference",
+   "startYear": -1450,
+   "endYear": -1450,
+   "evidence": "The article speaks of cultural and perhaps political domination.",
+   "url": "https://en.wikipedia.org/wiki/Minoan_civilization"
+  },
+  "now": null,
+  "why": "The page speaks only of cultural and perhaps political domination and gives no conquest. The relation of the Mycenaeans to Knossos stays.",
+  "url": "https://en.wikipedia.org/wiki/Minoan_civilization"
+ },
+ {
+  "region": "greece",
+  "id": "brothers-poem-papyrus--lesbos--made-in",
+  "was": {
+   "from": "brothers-poem-papyrus",
+   "type": "made-in",
+   "to": "lesbos",
+   "explanation": "The poem, not this copy, was composed on archaic Lesbos. The papyrus itself was written in Egypt centuries later.",
+   "strength": "scholarly-inference",
+   "startYear": null,
+   "endYear": null,
+   "evidence": "The article takes the poem to be at least a genuine work from archaic Lesbos.",
+   "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+  },
+  "now": null,
+  "why": "It was about the poem and not about the papyrus, which was not made on Lesbos.",
+  "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+ },
+ {
+  "region": "greece",
+  "id": "brothers-poem-papyrus--alexandria--made-in",
+  "was": null,
+  "now": {
+   "from": "brothers-poem-papyrus",
+   "type": "made-in",
+   "to": "alexandria",
+   "explanation": "The roll was probably written in Alexandria and then taken to the Fayum.",
+   "strength": "scholarly-inference",
+   "startYear": null,
+   "endYear": null,
+   "evidence": "The article says that the roll would have been produced in Alexandria and likely taken to the Fayum.",
+   "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+  },
+  "why": "Replaces the relation to Lesbos with what the page says about this copy.",
+  "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+ },
+ {
+  "region": "greece",
+  "id": "serpent-column--parian-marble--contradicts",
+  "was": {
+   "id": "serpent-column--parian-marble--contradicts",
+   "type": "contradicts",
+   "explanation": "The column names 31 communities with Sparta first. The marble calls Plataea a victory of the Athenians and does not mention Sparta."
+  },
+  "now": {
+   "id": "serpent-column--parian-marble--same-event",
+   "type": "same-event",
+   "explanation": "Both record the victory at Plataea. The column names 31 communities with Sparta first; the short entry on the marble speaks only of the Athenians."
+  },
+  "why": "Silence about Sparta is not a contradiction.",
+  "url": "https://topostext.org/work/119"
+ },
+ {
+  "region": "greece",
+  "id": "cup-of-nestor--venetus-a--corroborates",
+  "was": {
+   "explanation": "The Iliad describes a heavy cup of old Nestor, studded with gold. The verses on the clay cup seem to play with that story and show that it was known in Italy about 720 BC."
+  },
+  "now": {
+   "explanation": "The Iliad describes a heavy cup of old Nestor, studded with gold. If the verses on the clay cup play on it, the story was known in Italy by about 720 BC. Scholars disagree on this."
+  },
+  "why": "Whether the Nestor of the cup is the one of the Iliad is debated.",
+  "url": "https://en.wikipedia.org/wiki/Nestor%27s_Cup_(Pithekoussai)"
+ },
+ {
+  "region": "greece",
+  "id": "brothers-poem-papyrus--oxyrhynchus-papyri--same-text",
+  "was": {
+   "explanation": "A scrap from Oxyrhynchus published in 1951 has the edge of the same poem. Nobody could tell what it was until 2014."
+  },
+  "now": {
+   "explanation": "A scrap from Oxyrhynchus, published in 1951, has a small part of the same poem. The papyrus shown in 2014 made the text readable."
+  },
+  "why": "That nobody could tell is not on the page.",
+  "url": "https://en.wikipedia.org/wiki/Brothers_Poem"
+ },
+ {
+  "region": "greece",
+  "id": "knossos-linear-b-tablets--pylos-linear-b-tablets--same-way-of-survival",
+  "was": {
+   "evidence": "The Ashmolean says that the Knossos tablets were baked by accident in the fire of the palace."
+  },
+  "now": {
+   "evidence": "The Ashmolean says that the Knossos tablets were baked by accident in the fire of the palace. The palace at Pylos was destroyed by fire too."
+  },
+  "why": "The evidence covered only Knossos.",
+  "url": "https://sirarthurevans.ashmus.ox.ac.uk/collection/linearb/"
+ },
+ {
+  "region": "greece",
+  "id": "athenian-tribute-lists--serpent-column--same-genre",
+  "was": {
+   "explanation": "The column lists the cities that joined Sparta and Athens against Persia. The stones list those that later paid Athens for that war."
+  },
+  "now": {
+   "explanation": "The column lists the cities that joined Sparta and Athens against Persia. The stones list members of the league under Athens that was founded to carry on that war."
+  },
+  "why": "The payments were for the league that went on with the war, not for the war of 479.",
+  "url": "https://www.atticinscriptions.com/inscription/IGI3/259"
+ },
+ {
+  "region": "greece",
+  "id": "constitution-of-the-athenians-papyrus--herculaneum-papyri--same-person",
+  "was": {
+   "id": "constitution-of-the-athenians-papyrus--herculaneum-papyri--same-person",
+   "from": "constitution-of-the-athenians-papyrus",
+   "to": "herculaneum-papyri",
+   "type": "same-person",
+   "topic": "Aristotle and Plato's Academy",
+   "explanation": "The papyrus carries a work from the school of Aristotle. A scroll from Herculaneum tells the history of the Academy where he had studied.",
+   "evidence": "A scroll of Philodemus on the history of the Academy was studied anew in 2019.",
+   "strength": "scholarly-inference",
+   "url": "https://en.wikipedia.org/wiki/Philodemus"
+  },
+  "now": null,
+  "why": "The page does not mention Aristotle in the scroll on the Academy, so no shared person is shown.",
+  "url": "https://en.wikipedia.org/wiki/Philodemus"
+ }
+]

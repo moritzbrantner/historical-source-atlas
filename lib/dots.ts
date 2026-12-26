@@ -54,3 +54,22 @@ export function areaAround(dot: Point, others: readonly Point[], radius: number)
   }
   return area;
 }
+
+/** Moves sorted places on a line apart to at least `gap`, as little as possible, within the ends. */
+export function apart(places: readonly number[], gap: number, ends: readonly [number, number]) {
+  const at = [...places];
+  for (let round = 0; round < 200; round++) {
+    let moved = false;
+    for (let i = 0; i < at.length; i++) {
+      at[i] = Math.min(ends[1], Math.max(ends[0], at[i]!));
+      if (i === 0) continue;
+      const missing = gap - (at[i]! - at[i - 1]!);
+      if (missing <= 0.01) continue;
+      at[i - 1]! -= missing / 2;
+      at[i]! += missing / 2;
+      moved = true;
+    }
+    if (!moved) break;
+  }
+  return at;
+}

@@ -28,6 +28,10 @@ export default function Page() {
               {t.method.reviewLog}
             </External>
             {", "}
+            <External href={`${research}/2026-12-26-subject-review.json`}>
+              {t.method.subjectLog}
+            </External>
+            {", "}
             <External href={`${research}/2026-12-26-corrections.json`}>
               {t.method.corrections}
             </External>

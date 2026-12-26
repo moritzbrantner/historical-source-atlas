@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import { PageIntro } from "../../components/parts";
-import { SourceList } from "../../components/source-list";
+import { RecordList } from "../../components/record-list";
 import { sourceCards } from "../../lib/atlas";
 import { t } from "../../lib/text";
 
@@ -11,7 +11,7 @@ export default function Page() {
   return (
     <>
       <PageIntro title={t.sources.title}>{t.sources.lead}</PageIntro>
-      <SourceList sources={sourceCards()} />
+      <RecordList records={sourceCards()} section="sources" />
     </>
   );
 }

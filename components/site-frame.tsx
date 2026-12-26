@@ -14,6 +14,8 @@ import { TipLayer } from "./parts";
 const pages = [
   { label: t.nav.web, href: "/" },
   { label: t.nav.sources, href: "/sources/" },
+  { label: t.nav.subjects, href: "/people-and-places/" },
+  { label: t.nav.connections, href: "/connections/" },
   { label: t.nav.infographics, href: "/infographics/" },
   { label: t.nav.method, href: "/method/" },
 ];

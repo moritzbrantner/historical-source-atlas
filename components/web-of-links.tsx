@@ -1,10 +1,9 @@
 "use client";
 
 import { Button } from "@moritzbrantner/ui/components/stable/button";
-import { Input } from "@moritzbrantner/ui/components/stable/input";
 import { Switch } from "@moritzbrantner/ui/components/stable/switch";
 import Link from "next/link";
-import { type ReactNode, useId, useRef, useState } from "react";
+import { type CSSProperties, useRef } from "react";
 
 import type { SourceCard } from "../lib/atlas";
 import { WithQuery, oneOf, setQuery } from "../lib/query";
@@ -12,6 +11,7 @@ import type { LinkRecord, Thread } from "../lib/records";
 import { sourceHref } from "../lib/site";
 import { t } from "../lib/text";
 import { ArcDiagram } from "./arc-diagram";
+import { FindRecord } from "./find-record";
 import { LinkList } from "./link-list";
 import { LinkMap } from "./link-map";
 import { Choice, Legend, useWidth } from "./parts";
@@ -82,10 +82,19 @@ function Web({ sources, links, threads, query }: Props & { query: URLSearchParam
             />
             {t.web.documentedOnly}
           </label>
-          <FindSource sources={sources} onPick={pick} />
+          <FindRecord
+            label={t.web.find}
+            placeholder={t.web.findPlaceholder}
+            records={sources}
+            onPick={pick}
+          />
         </div>
         <Legend items={t.web.legend.map((label, i) => [`line c${i + 1}`, label] as const)} />
-        <div ref={stage} className="chart-space">
+        <div
+          ref={stage}
+          className="chart-space"
+          style={{ "--rows": sources.length } as CSSProperties}
+        >
           {width === null ? null : view === "map" ? (
             <LinkMap
               width={width}
@@ -133,48 +142,5 @@ function Web({ sources, links, threads, query }: Props & { query: URLSearchParam
         )}
       </section>
     </>
-  );
-}
-
-function FindSource({
-  sources,
-  onPick,
-}: {
-  sources: readonly WebSource[];
-  onPick: (id: string) => void;
-}): ReactNode {
-  const [text, setText] = useState("");
-  const list = useId();
-  const wanted = text.trim().toLowerCase();
-  return (
-    <form
-      className="control"
-      role="search"
-      onSubmit={(event) => {
-        event.preventDefault();
-        const found = wanted && sources.find(({ label }) => label.toLowerCase().includes(wanted));
-        if (found) onPick(found.id);
-      }}
-    >
-      <label htmlFor={`${list}-input`}>{t.web.find}</label>
-      <Input
-        id={`${list}-input`}
-        list={list}
-        value={text}
-        placeholder={t.web.findPlaceholder}
-        autoComplete="off"
-        onChange={(event) => {
-          setText(event.target.value);
-          const exact = event.target.value.trim().toLowerCase();
-          const found = sources.find(({ label }) => label.toLowerCase() === exact);
-          if (found) onPick(found.id);
-        }}
-      />
-      <datalist id={list}>
-        {sources.map(({ id, label }) => (
-          <option key={id} value={label} />
-        ))}
-      </datalist>
-    </form>
   );
 }

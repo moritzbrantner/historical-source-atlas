@@ -17,7 +17,7 @@ const view: Parameter = {
 
 export const screens: Record<string, Screen> = {
   "/": {
-    heading: "66 ancient sources and the 112 links between them",
+    heading: "104 ancient sources and the 185 links between them",
     parameters: {
       thread: {
         "": { button: "Rivals disagree", shows: "Rivals disagree: 4 links" },
@@ -31,6 +31,12 @@ export const screens: Record<string, Screen> = {
     parameters: { view: { "": { button: "Timeline" }, map: { button: "Map" } } },
   },
   "/sources/rosetta-stone/": { heading: "Rosetta Stone" },
+  "/people-and-places/": {
+    heading: "People, places, buildings and events",
+    parameters: { view: { "": { button: "Timeline" }, map: { button: "Map" } } },
+  },
+  "/people-and-places/babylon/": { heading: "Babylon" },
+  "/connections/": { heading: "How is one thing connected to another?" },
   "/method/": { heading: "How this was checked, and what it cannot show" },
   "/infographics/": { heading: "Seven questions the sources can answer" },
   "/infographics/rival-tellings/": {
@@ -71,9 +77,17 @@ export type Event =
 export const events: Event[] = [
   { type: "OPEN", link: "Web of links", to: "/" },
   { type: "OPEN", link: "Sources", to: "/sources/" },
+  { type: "OPEN", link: "People and places", to: "/people-and-places/" },
+  { type: "OPEN", link: "Connections", to: "/connections/" },
   { type: "OPEN", link: "Infographics", to: "/infographics/" },
   { type: "OPEN", link: "Method", to: "/method/" },
   { type: "OPEN", link: "Rosetta Stone", from: "/sources/", to: "/sources/rosetta-stone/" },
+  {
+    type: "OPEN",
+    link: "Babylon",
+    from: "/people-and-places/",
+    to: "/people-and-places/babylon/",
+  },
   ...["rival-tellings", "first-copies", "canon"].map((slug) => ({
     type: "OPEN" as const,
     link: screens[`/infographics/${slug}/`]!.heading,
@@ -129,7 +143,12 @@ const visit = {
     const { path, query } = here(context);
     if (event.type === "OPEN" && event.from && event.from !== path) return false;
     // The map has no source names to click.
-    if (event.type === "OPEN" && event.from === "/sources/" && query.view === "map") return false;
+    if (
+      event.type === "OPEN" &&
+      ["/sources/", "/people-and-places/"].includes(event.from ?? "") &&
+      query.view === "map"
+    )
+      return false;
     if (event.type === "PICK" && event.path !== path) return false;
     return address(next(context, event)) === address(here(context)) || context.at + 1 < depth;
   },
